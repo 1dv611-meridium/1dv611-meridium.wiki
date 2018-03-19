@@ -13,7 +13,7 @@
 
 ## Planering för veckorna: 
 ### Måndag: 
-Möte inom gruppen: koll av veckans arbetsuppgifter, föregående veckas arbetsuppgifter, handledning och arbete med projektet.
+Möte inom gruppen kl. 09:00: koll av veckans arbetsuppgifter, föregående veckas arbetsuppgifter, handledning kl.10:00 och arbete med projektet.
 
 ### Onsdag: 
 Arbete i projektet kl. 9-16. Start med ett möte om dagens arbetsuppgifter. 
