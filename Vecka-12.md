@@ -10,5 +10,3 @@
 3. Alla gör sitt bästa så får vi se vad slutbetyget blir. 
 
 4. För att lösa konflikter i vår grupp ska vi vara ärliga och öppna om saker och ting. 
-
-5. 
