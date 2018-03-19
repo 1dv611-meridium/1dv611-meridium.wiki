@@ -10,3 +10,16 @@
 3. Alla gör sitt bästa så får vi se vad slutbetyget blir. 
 
 4. För att lösa konflikter i vår grupp ska vi vara ärliga och öppna om saker och ting. 
+
+## Planering för veckorna: 
+### Måndag: 
+Möte inom gruppen: koll av veckans arbetsuppgifter, föregående veckas arbetsuppgifter, handledning och arbete med projektet.
+
+### Onsdag: 
+Arbete i projektet kl. 9-16. Start med ett möte om dagens arbetsuppgifter. 
+
+###Torsdag: 
+Arbete i projektet kl. 9-16. Start med ett möte om dagens arbetsuppgifter.
+
+###Fredag:
+Inlämning av tidsrapporter till projektledaren, ska ske innan klockan 16:00.  
