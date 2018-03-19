@@ -18,8 +18,8 @@ Möte inom gruppen: koll av veckans arbetsuppgifter, föregående veckas arbetsu
 ### Onsdag: 
 Arbete i projektet kl. 9-16. Start med ett möte om dagens arbetsuppgifter. 
 
-###Torsdag: 
+### Torsdag: 
 Arbete i projektet kl. 9-16. Start med ett möte om dagens arbetsuppgifter.
 
-###Fredag:
+### Fredag:
 Inlämning av tidsrapporter till projektledaren, ska ske innan klockan 16:00.  
