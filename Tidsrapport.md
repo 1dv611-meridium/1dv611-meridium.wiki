@@ -13,7 +13,7 @@
 |Gruppmöte|1|22 mars|
 |Förberedelser inför möte med Meridium|1.5|23 mars|
 |Möte med Meridium|1|23 mars|
-Totalt: 6.5 h
+|Totalt:| 6.5 h|
 
 [Rosa tidrapport](https://docs.google.com/document/d/1uoB3O9k6rtCJFNoH3hwgx3MykfRkE4KtevzGCnM4ECA)
 
