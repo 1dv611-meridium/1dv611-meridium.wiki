@@ -49,7 +49,11 @@
 |Gruppmöte över Skype|1|22 mars|	
 |Totalt:| 2 h|
 
-
+### Total tid
+|Frida|Robin|Simon|Alex|Rosa|
+|-------|----------:|-------|-------|-------|
+|6|2|6|6|5|	
+|Totalt: 25 h|
 
 [Rosa tidrapport](https://docs.google.com/document/d/1uoB3O9k6rtCJFNoH3hwgx3MykfRkE4KtevzGCnM4ECA)
 
