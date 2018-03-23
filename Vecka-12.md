@@ -23,3 +23,6 @@ Arbete i projektet kl. 9-16. Start med ett möte om dagens arbetsuppgifter.
 
 ### Fredag:
 Inlämning av tidsrapporter till projektledaren, ska ske innan klockan 16:00.  
+
+Rosas tidsplan
+https://docs.google.com/document/d/1uoB3O9k6rtCJFNoH3hwgx3MykfRkE4KtevzGCnM4ECA/edit#
