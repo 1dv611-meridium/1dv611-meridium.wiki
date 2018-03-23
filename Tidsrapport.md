@@ -33,6 +33,15 @@
 |Kundmöte|1|23 mars|
 |Totalt:| 5 h|
 
+### Frida
+|Uppgift|Verklig tid (h)|Datum|
+|-------|----------:|-------|
+|Introduktion och gruppmöte|2|19 mars|	
+|Gruppmöte på Skype|1|22 mars|
+|Förberedelser och kundmöte|2|23 mars|
+|Läsa igenom projekt från föregående år|1|23 mars|
+|Totalt:| 6 h|
+
 [Rosa tidrapport](https://docs.google.com/document/d/1uoB3O9k6rtCJFNoH3hwgx3MykfRkE4KtevzGCnM4ECA)
 
 [Simon tidrapport](https://docs.google.com/document/d/1mSdDwxFSem9wVAReXP2bLT2f3-qiFFrzFMFxfsE5mKU)
