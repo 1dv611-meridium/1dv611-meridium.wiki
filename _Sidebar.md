@@ -1,2 +1,2 @@
-* [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [Tidsrapport](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+* [Home](https://github.com/1dv611-meridium/1dv611-meridium/wiki)
+    * [Tidsrapport](https://github.com/1dv611-meridium/1dv611-meridium/wiki)
