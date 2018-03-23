@@ -6,6 +6,16 @@ Meridium
 ## Bakgrund
 Vad vill Meridium att vi ska göra?
 
+Vad är problemet?
+
+Vem/vilka grupper av slutanvändare finns det?
+
+Några specifika mätbara mål som kan formuleras?
+
+Finns det liknande system som man kan jämföra med?
+
+Vilka baskrav finns på applikationen som löser problemet för slutanvändarna på ett med hänsyn till liknande system är unika?
+
 ## Syfte
 
 ## Övergripande mål
