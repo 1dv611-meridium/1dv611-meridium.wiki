@@ -1,7 +1,3 @@
-# Tidsrapport
-
-## V.12
-
 #### Tidsrapport
 
 ### Rosa 
