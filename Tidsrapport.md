@@ -18,13 +18,20 @@
 ### Simon 
 |Uppgift|Verklig tid (h)|Datum|
 |-------|----------:|-------|
-|Introduktion|1|19 mars|
-|Gruppmöte|1|19 mars|	
-|Läsa två av fjolårets rapporter|1|22 mars|
-|Gruppmöte|1|22 mars|
-|Förberedelser inför möte med Meridium|1.5|23 mars|
-|Möte med Meridium|1|23 mars|
-|Totalt:| 6.5 h|
+|Introduktion och gruppmöte|2|19 mars|
+|Läst igenom projektrapport och undersökt kurshemsidan|1|21 mars|	
+|Gruppmöte på Skype|1|22 mars|
+|Gruppmöte och kundmöte|2|23 mars|
+|Totalt:| 6 h|
+
+### Alex
+|Uppgift|Verklig tid (h)|Datum|
+|-------|----------:|-------|
+|Introduktion och gruppmöte|2|19 mars|	
+|Gruppmöte på Skype|1|22 mars|
+|Förberedelser inför kundmöte|1|23 mars|
+|Kundmöte|1|23 mars|
+|Totalt:| 5 h|
 
 [Rosa tidrapport](https://docs.google.com/document/d/1uoB3O9k6rtCJFNoH3hwgx3MykfRkE4KtevzGCnM4ECA)
 
