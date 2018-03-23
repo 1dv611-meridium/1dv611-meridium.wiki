@@ -42,6 +42,15 @@
 |Läsa igenom projekt från föregående år|1|23 mars|
 |Totalt:| 6 h|
 
+### Robin
+|Uppgift|Verklig tid (h)|Datum|
+|-------|----------:|-------|
+|Introduktionsföreläsning|1|19 mars|
+|Gruppmöte över Skype|1|22 mars|	
+|Totalt:| 2 h|
+
+
+
 [Rosa tidrapport](https://docs.google.com/document/d/1uoB3O9k6rtCJFNoH3hwgx3MykfRkE4KtevzGCnM4ECA)
 
 [Simon tidrapport](https://docs.google.com/document/d/1mSdDwxFSem9wVAReXP2bLT2f3-qiFFrzFMFxfsE5mKU)
