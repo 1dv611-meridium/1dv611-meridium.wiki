@@ -2,6 +2,19 @@
 
 ## V.12
 
+#### Tidsrapport
+
+### Rosa 
+|Uppgift|Verklig tid (h)|Datum|
+|-------|----------:|-------|
+|Introduktion|1|19 mars|
+|Gruppmöte|1|19 mars|	
+|Läsa två av fjolårets rapporter|1|22 mars|
+|Gruppmöte|1|22 mars|
+|Förberedelser inför möte med Meridium|1.5|23 mars|
+|Möte med Meridium|1|23 mars|
+Totalt: 6.5 h
+
 [Rosa tidrapport](https://docs.google.com/document/d/1uoB3O9k6rtCJFNoH3hwgx3MykfRkE4KtevzGCnM4ECA)
 
 [Simon tidrapport](https://docs.google.com/document/d/1mSdDwxFSem9wVAReXP2bLT2f3-qiFFrzFMFxfsE5mKU)
