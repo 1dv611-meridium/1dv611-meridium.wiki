@@ -4,7 +4,7 @@
 * [Visionsdokument](Visionsdokument)
 * [Risklista](Risklista)
 * [To-Do](To-do)
-* Analys av Iterationer
+* Analys av iterationer
     * [Iteration 0](Iteration-0)
     * [Iteration 1](Iteration-1)
 
