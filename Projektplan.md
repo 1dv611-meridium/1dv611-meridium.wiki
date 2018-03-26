@@ -8,7 +8,13 @@ Vad vill Meridium att vi ska göra?
 
 Vad är problemet?
 
+Meridiums kunder har ofta krav på att på att säkerhetskopiera sina webbplatser. För att utföra detta använder Meridium på tredjepartsprodukt som heter HTTrack. Produkten skapar statiska html-filer av webbplatsen som sedan kan brännas på en DVD-skiva och skickas till kund. 
+
+Önskvärt scenario är att skapa en webbtjänst som kunder kan prenumerera på som automatiskt säkerhetskopierar deras webbplats. Webbtjänsten sparar säkerhetskopiorna i ett arkiv där kunden kan ladda ner dessa. 
+
 Vem/vilka grupper av slutanvändare finns det?
+
+Meridiums kunder
 
 Några specifika mätbara mål som kan formuleras?
 
