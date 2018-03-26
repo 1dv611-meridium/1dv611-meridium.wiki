@@ -3,8 +3,6 @@
 * [Project plan](Project-plan)
 * [Visionsdokument](Visionsdokument)
 * [Risklista](Risklista)
-* [Tidsrapport](#)
-    * [v. 12](Tidsrapport-v.12)
 * [To-Do](To-do)
 * [Iterationer](#)
     * [Iteration 0](Iteration-0)
