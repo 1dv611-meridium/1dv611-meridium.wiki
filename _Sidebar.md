@@ -15,7 +15,7 @@
 * [Testplan](Testplan)
 * [Testspecifikation](testspecifikation)
 
-## Application
-* [Source code](https://github.com/1dv611-meridium/1dv611-meridium)
+## Applikation
+* [Källköd](https://github.com/1dv611-meridium/1dv611-meridium)
 * [Kravspecifikation](kravspecifikation)
 * [Technical documentation](Technical-documentation)
