@@ -1,6 +1,6 @@
 |Risk|Beskrivning|Lösning|
 |----|-------|--------|
-|Sjukdom| Sjukdomar kan förekomma inom projektgruppen som kan förhindra att man lyckas med projektets uppgifter|Ha framförhållning så att det ska finnas lite tid över om något oväntat inträffar|
+|Sjukdom| Sjukdomar kan förekomma inom projektgruppen som kan förhindra att man lyckas med projektets uppgifter|Ha god planering från start|
 |Datakrash, programfel|Då vi jobbar med datorer finns det en risk för att programvara krånglar eller inte funkar som det ska.|Ha senaste version och uppdateringar på all hårdvara|
 |Frånvarande|folk i projektgruppen kommer vara bortresta under vissa iterationer som kan försvåra arbetet för de andra|den i projektgruppen som ska vara frånvarande meddelar resterande i gruppen så de kan planera iterationerna utefter det|
 |Kundkontakt|kan vara miss i kommunikation mellan utvecklare och kund, eller att kunden inte svarar alls|Ha jämn kontakt med kunden|
