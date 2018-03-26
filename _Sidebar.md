@@ -3,7 +3,7 @@
 * [Projektplan](projektplan)
 * [Visionsdokument](Visionsdokument)
 * [Risklista](Risklista)
-* [To-Do](To-do)
+* [Tidsplan](Tidsplan)
 * Analys av iterationer
     * [Iteration 0](Iteration-0)
     * [Iteration 1](Iteration-1)
