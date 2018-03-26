@@ -21,3 +21,17 @@ Lösning: Uppdatera kunden om projektets process.
 * Tidspress - allt från många röda dagar nu på våren till att projektet är under tidspress.
 
 Lösning: Planering. 
+
+|Risk|Lösning|
+|----|-------|
+|1 – Bilder får ID|Bilderna ska få ID och sparas i databasen|
+|2 - Bildfeed|Få bilderna att presenteras på rullande|
+|2 – Göra bilderna rörliga|Så man kan dra bilderna till mapparna|
+|3 – Ge mapparna namn|Användaren ska kunna ge mapparna namn|
+|4 – Ska kunna lägga in bilder i mapparna|Så mapparna kan användas som mappar|
+|5 - Kolla igenom föregående projekt och läsa om relevanta saker |Teori|
+|7 - Fixa med CSS | Design |
+|…|…|
+| | |
+| | |
+| | |
