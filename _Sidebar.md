@@ -7,8 +7,9 @@
     * [v. 12](Tidsrapport-v.12)
 * [To-Do](To-do)
 * [Risk assessment](Risk-assessment)
-* [Iteration 0](Iteration-0)
-* [Iteration 1](Iteration-1)
+* Iterationer
+    * [Iteration 0](Iteration-0)
+    * [Iteration 1](Iteration-1)
 
 ## Testing
 * [Test plan](Test-plan)
