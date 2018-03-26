@@ -3,7 +3,12 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
 
 Önskvärt scenario är att skapa en webbtjänst som kunder kan prenumerera på som automatiskt säkerhetskopierar deras webbplats. Webbtjänsten sparar säkerhetskopiorna i ett arkiv där kunden kan ladda ner dessa. 
 
-# Marknad
+Problem: 
+Lösning:
+Användargrupper: 
 
+
+# Marknad
+Konkurrerande och liknande system -[Archiwwe](https://archiwwwe.com/)
 
 # Teknik 
