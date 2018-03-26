@@ -1,7 +1,7 @@
 ## General
 * [Home](Home)
 * [Project plan](Project-plan)
-* [Visions document](Vision-document)
+* [Visions dokument](Vision-dokument)
 * [Risklista](Risklista)
 * [Tidsrapport](#)
     * [v. 12](Tidsrapport-v.12)
