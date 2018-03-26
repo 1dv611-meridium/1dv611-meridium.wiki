@@ -16,6 +16,6 @@
 * [Testspecifikation](testspecifikation)
 
 ## Applikation
-* [Källköd](https://github.com/1dv611-meridium/1dv611-meridium)
+* [Källkod](https://github.com/1dv611-meridium/1dv611-meridium)
 * [Kravspecifikation](kravspecifikation)
 * [Technical documentation](Technical-documentation)
