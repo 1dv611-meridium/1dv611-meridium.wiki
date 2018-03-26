@@ -11,11 +11,11 @@
     * [Iteration 0](Iteration-0)
     * [Iteration 1](Iteration-1)
 
-## Testing
-* [Test plan](Test-plan)
+## Testning
+* [Testplan](Testplan)
 * [Testspecifikation](testspecifikation)
 
 ## Application
 * [Source code](https://github.com/1dv611-meridium/1dv611-meridium)
-* [Requirements specification]()
+* [Kravspecifikation](kravspecifikation)
 * [Technical documentation](Technical-documentation)
