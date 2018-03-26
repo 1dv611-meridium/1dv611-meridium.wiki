@@ -1,4 +1,5 @@
-* [Home](https://github.com/1dv611-meridium/1dv611-meridium/wiki)
+## General
+* [Home](Home)
 * [Project plan](Project-plan)
 * [Risklista](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Risklista)
 * [Tidsrapport](#)
