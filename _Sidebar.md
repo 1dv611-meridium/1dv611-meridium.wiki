@@ -18,4 +18,4 @@
 ## Applikation
 * [Källkod](https://github.com/1dv611-meridium/1dv611-meridium)
 * [Kravspecifikation](kravspecifikation)
-* [Technical documentation](Technical-documentation)
+* [Teknisk dokumentation](teknisk-dokumentation)
