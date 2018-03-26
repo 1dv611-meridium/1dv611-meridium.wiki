@@ -7,3 +7,12 @@
 * [Att göra](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Att-göra)
 * [To-Do](To-do)
 * [Iteration 1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Iteration-1)
+
+## Testing
+* [Test plan](Test-plan)
+* [Test specification](Test-specifikation)
+
+## Application
+* [Source code](https://github.com/1dv611-meridium/1dv611-meridium)
+* [Requirements specification]()
+* [Technical documentation](Technical-documentation)
