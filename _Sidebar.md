@@ -1,5 +1,5 @@
 ## Generellt
-* [Hem](Home)
+* [Home](Home)
 * [Projektplan](projektplan)
 * [Visionsdokument](Visionsdokument)
 * [Risklista](Risklista)
