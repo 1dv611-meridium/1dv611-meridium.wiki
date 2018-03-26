@@ -1,10 +1,9 @@
 ## General
 * [Home](Home)
 * [Project plan](Project-plan)
-* [Risklista](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Risklista)
+* [Risklista](Risklista)
 * [Tidsrapport](#)
-    * [v. 12](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Tidsrapport-v.12)
-* [Att göra](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Att-göra)
+    * [v. 12](Tidsrapport-v.12)
 * [To-Do](To-do)
 * [Risk assessment](Risk-assessment)
 * [Iteration 1](Iteration-1)
