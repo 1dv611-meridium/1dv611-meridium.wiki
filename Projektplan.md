@@ -23,6 +23,8 @@ Meridiums kunder
 
 #### Finns det liknande system som man kan jämföra med?
 
+Meridium använder i nuläget verktyget HTTrack. En konkurrent att jämföra med är Archiwwwe. 
+
 #### Vilka baskrav finns på applikationen som löser problemet för slutanvändarna på ett med hänsyn till liknande system är unika?
 
 ## Syfte
@@ -42,7 +44,7 @@ JavaScript? Typ av databas? React? API?
 
 Hur ska vi kommunicera med Meridium?
 
-Möte varje vecka? Varannan vecka?
+Vi har tillsammans med Meridium bestämt att vi ska ha ett fysiskt möte varannan vecka. Resterande kommunikation tas via den gemensamma slackkanalen.
 
 ## Projektorganisation
 
