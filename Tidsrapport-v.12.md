@@ -27,7 +27,8 @@
 |Gruppmöte på Skype|1|22 mars|
 |Förberedelser inför kundmöte|1|23 mars|
 |Kundmöte|1|23 mars|
-|Totalt:| 5 h|
+|Läsa igenom projekt|1|23 mars|
+|Totalt:| 6 h|
 
 ### Frida
 |Uppgift|Verklig tid (h)|Datum|
@@ -48,8 +49,9 @@
 ### Total tid
 |Frida|Robin|Simon|Alex|Rosa|
 |-------|----------:|-------|-------|-------|
-|6|2|6|5|6.5|	
-|Totalt: 25.5 h|
+|6|2|6|6|6.5|	
+|Totalt: 26.5 h|
+|Total tid i projektet: 26.5 h|
 
 [Rosa tidrapport](https://docs.google.com/document/d/1uoB3O9k6rtCJFNoH3hwgx3MykfRkE4KtevzGCnM4ECA)
 
