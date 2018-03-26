@@ -1,6 +1,6 @@
-## General
+## Generellt
 * [Home](Home)
-* [Project plan](Project-plan)
+* [Projektplan](projektplan)
 * [Visionsdokument](Visionsdokument)
 * [Risklista](Risklista)
 * [To-Do](To-do)
