@@ -11,7 +11,7 @@
 
 ## Testing
 * [Test plan](Test-plan)
-* [Test specification](Test-specifikation)
+* [Testspecifikation](testspecifikation)
 
 ## Application
 * [Source code](https://github.com/1dv611-meridium/1dv611-meridium)
