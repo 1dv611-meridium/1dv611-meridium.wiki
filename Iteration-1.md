@@ -2,7 +2,11 @@
 
 |Krav|Uppgift|Ansvarig|Status|Skattad tid|Verklig tid|
 |----|-------|--------|------|----------:|----------:|
-|-|Test text|Status|Alla|3|-|
+|-|Handledarmöte|Alla|Inte påbörjad|1| |
+|-|Möte med Meridium|Alla|Inte påbörjad|2| |
+|-|Läs länkar från Meridium|Alla|Inte påbörjad|1| |
+|-|Påbörja teknisk dokumentation|Simon|Inte påbörjad|2| |
+|-|Strukturera wiki-sida, skapa mall till all dokumentation|Alla|Inte påbörjad|2| |
 | | | | | | |
 | | | |Summa|0|0|
 | | | |Tid sedan föregående iteration|0|0|
