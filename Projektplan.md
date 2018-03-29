@@ -42,7 +42,7 @@ JavaScript? Typ av databas? React? API?
 
 ## Kommunikationsplan
 
-Hur ska vi kommunicera med Meridium?
+#### Hur ska vi kommunicera med Meridium?
 
 Vi har tillsammans med Meridium bestämt att vi ska ha ett fysiskt möte varannan vecka. Resterande kommunikation tas via den gemensamma slackkanalen.
 
