@@ -21,27 +21,27 @@ Meridiums kunder
 
 #### Några specifika mätbara mål som kan formuleras?
 
-1 Som Meridium kunna via ett webbgränssnitt ange en URL som ska arkiveras
+* Som Meridium kunna via ett webbgränssnitt ange en URL som ska arkiveras
 
-2 Som användare av tjänsten kunna ladda hem tidigare arkiveringar
+* Som användare av tjänsten kunna ladda hem tidigare arkiveringar
 
-3 Som användare av tjänsten kunna ange särskilda inställningar för att anpassa "min" arkivering 
+* Som användare av tjänsten kunna ange särskilda inställningar för att anpassa "min" arkivering 
 
-4 Som extern (ny) kund kunna registrera sig på tjänsten för att arkivera sin webbplats 
+* Som extern (ny) kund kunna registrera sig på tjänsten för att arkivera sin webbplats 
 
-5 Som användare bli notifierad när en arkivering är färdig
+* Som användare bli notifierad när en arkivering är färdig
 
-6 Som användare av tjänsten kunna förhandsgranska en arkivering direkt i tjänsten
+* Som användare av tjänsten kunna förhandsgranska en arkivering direkt i tjänsten
 
-7 Som ägare av tjänsten kunna sätta upp olika "payment"-plans med olika features 
+* Som ägare av tjänsten kunna sätta upp olika "payment"-plans med olika features 
 
-8 Som användare av tjänsten kunna se historik över tidigare arkiveringar
+* Som användare av tjänsten kunna se historik över tidigare arkiveringar
 
-9 Som användare av tjänsten kunna radera tidigare arkiveringar
+* Som användare av tjänsten kunna radera tidigare arkiveringar
 
-10 Som användare av tjänsten kunna lägga till flera webbplatser som ska arkiveras
+* Som användare av tjänsten kunna lägga till flera webbplatser som ska arkiveras
 
-11 Som ägare av tjänsten kräva att användaren verifierar att de äger webbplatserna de vill arkivera 
+* Som ägare av tjänsten kräva att användaren verifierar att de äger webbplatserna de vill arkivera 
 
 
 För att se mer specifik backlog https://github.com/meridium/indigo-riot/issues 
