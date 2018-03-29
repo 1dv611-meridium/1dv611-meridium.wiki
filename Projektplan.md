@@ -35,8 +35,9 @@ Meridium använder i nuläget verktyget HTTrack. En konkurrent att jämföra med
 
 Vi är 5 personer i gruppen och vi ska lägga 180 timmar var. 180 * 5 = 900 timmar.
 
-Har Meridium några önskemål på tekniker som ska användas?  
-JavaScript? Typ av databas? React? API?
+Genom Meridium kommer vi att få tillgång till en Linuxserver.
+
+Tekniker som ska användas är Nodejs, JavaScript, HTTrack...
 
 ## Tidsplan med milstolpar
 
