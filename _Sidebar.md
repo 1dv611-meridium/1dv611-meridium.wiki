@@ -5,8 +5,8 @@
 * [Risklista](Risklista)
 * [Tidsplan](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE)
 * Analys av iterationer
-    * [Iteration 0](Iteration-0)
-    * [Iteration 1](Iteration-1)
+    * [Analys av iteration 0](Iteration-0)
+    * [Analys av iteration 1](Iteration-1)
 
 ## Testning
 * [Testplan](Testplan)
