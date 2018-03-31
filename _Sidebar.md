@@ -1,6 +1,6 @@
 ## Generellt
 * [Home](Home)
-* [Projektplan](projektplan)
+* [Projektplan](Projektplan)
 * [Visionsdokument](Visionsdokument)
 * [Risklista](Risklista)
 * [Tidsplan](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE)
@@ -10,9 +10,9 @@
 
 ## Testning
 * [Testplan](Testplan)
-* [Testspecifikation](testspecifikation)
+* [Testspecifikation](Testspecifikation)
 
 ## Applikation
 * [Källkod](https://github.com/1dv611-meridium/1dv611-meridium)
-* [Kravspecifikation](kravspecifikation)
-* [Teknisk dokumentation](teknisk-dokumentation)
+* [Kravspecifikation](Kravspecifikation)
+* [Mjukvaruarkitektur/Teknisk dokumentation](Mjukvaruarkitektur-Teknisk-Dokumentation)
