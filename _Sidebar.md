@@ -7,7 +7,7 @@
 * Analys av iterationer
     * [Analys av iteration 0](Iteration-0)
     * [Analys av iteration 1](Iteration-1)
-    * [Analys av iteration 1](Iteration-1)
+    * [Analys av iteration 2](Iteration-2)
 
 ## Testning
 * [Testplan](Testplan)
