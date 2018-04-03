@@ -58,6 +58,8 @@ Meridium använder i nuläget verktyget HTTrack. En konkurrent att jämföra med
 
 ## Övergripande mål
 
+Att vi ska leverera en applikation som kan arkivera webbsidor, samt kunna filtrera vad som ska arkiveras. 
+
 ## Resurser
 
 Vi är 5 personer i gruppen och vi ska lägga 180 timmar var. 180 * 5 = 900 timmar.
@@ -67,12 +69,15 @@ Genom Meridium kommer vi att få tillgång till en Linuxserver.
 Tekniker som ska användas är Nodejs, JavaScript, HTTrack...
 
 ## Tidsplan med milstolpar
+Gruppen jobbar i iterationer. Varje vecka är en iteration som börjar på måndag och slutar på fredag. Vi har även handledarmöten med vår handledare Tobias för att göra avstämningar eventuellt bolla idéer. 
+
+När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa hur långt, om vissa krav ska läggas på, ändras etc. Vi har ingen tidsplan med milstolpar av implementationen i dagsläget utan vi jobbar så långt vi hinner på två veckor och visar sedan upp det. Målet med projektet att få en så färdig applikation som möjligt, visionen är att ha en färdig applikation i slutet. 
 
 ## Kommunikationsplan
 
 #### Hur ska vi kommunicera med Meridium?
 
-Vi har tillsammans med Meridium bestämt att vi ska ha ett fysiskt möte varannan vecka. Resterande kommunikation tas via den gemensamma slackkanalen.
+Som redan nämnt ska har vi tillsammans med Meridium bestämt att vi ska ha ett fysiskt möte varannan vecka. Resterande kommunikation tas via den gemensamma slackkanalen.
 
 ## Projektorganisation
 
