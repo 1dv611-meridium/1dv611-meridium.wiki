@@ -28,3 +28,4 @@ Webcopy har svårt att ladda ner webbplatser som innehåller mycket Javascript. 
 
 * Webbtjänst
 
+_Frida Melin, Robin Nowakowski, Simon Österdahl, Rosa Ekström & Alex Naga Linnéuniversitetet_
