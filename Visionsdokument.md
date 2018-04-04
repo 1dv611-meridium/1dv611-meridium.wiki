@@ -7,7 +7,7 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
 
 * Lösning: För att underlätta både för kunden och Meridium, vill Meridium erbjuda kunden en webbtjänst där kunden kan arkivera sin webbplats själv. Eftersom kunden kommer att bestämma när den vill att arkiveringen ska ske kommer processen att ske per automatik och på grund av det - underlätta för Meridium och kunden. 
  
-* Användargrupper: Meridiums kunder.
+* Användargrupper: Meridiums kunder, från den offentliga sektorn. 
  
 # Baskrav
 1. Kund ska kunna arkivera sin webbplats
@@ -26,8 +26,5 @@ Webcopy har svårt att ladda ner webbplatser som innehåller mycket Javascript. 
 
 # Teknik 
 
-* Skriptspråk (JavaScript)
-* Plattformen Node.js
-* Ramverket Express.js  
-* Linux server
+* Webbtjänst
 
