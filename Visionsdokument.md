@@ -15,7 +15,7 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
 3. Användarhantering
 
 # Marknad
-och det systemet som Meridium använder sig utav idag: [HTTrack ](https://www.httrack.com/). 
+
 * [Archiwwwe](https://archiwwwe.com/): Archiwwwe är ett företag som fokuserar på arkivering av publika webbplatser. Tjänsten är en betaltjänst och går att använda löpande eller endast en gång. Archiwwwe erbjuder även tjänsten att kunna arkivera den egna delen av företagens sociala medier. 
 Väljer du som företag att arkivera din webbplats en gång kan du antingen spara den hos Archiwwwe eller får du en kopia i en fil som du kan läsa i din webbläsare. 
 
