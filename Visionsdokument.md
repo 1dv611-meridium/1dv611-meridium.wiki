@@ -10,9 +10,9 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
 * Användargrupper: Meridiums kunder.
  
 # Baskrav
-* Kund ska kunna arkivera sin webbplats
-* Arkiveringen sker genom schemaläggning från kunden
-* Användarhantering
+1. Kund ska kunna arkivera sin webbplats
+2. Arkiveringen sker genom schemaläggning från kunden
+3. Användarhantering
 
 # Marknad
 och det systemet som Meridium använder sig utav idag: [HTTrack ](https://www.httrack.com/). 
