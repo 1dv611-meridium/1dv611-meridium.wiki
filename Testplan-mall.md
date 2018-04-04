@@ -3,17 +3,20 @@ Info kolumnerna
 * Id: Testfall, 
 * Namn: Beskrivande namn
 * Datum: Datum då testet gjordes
-* 
-*
+* Status: Status senaste gången testen kördes
 * Åtgärd: Om testet ej gick igenom så skall en Issue skapas och länkas in här
 
-| Id | Namn | Datum | Förväntat resultat | Verkligt resultat | Åtgärd |
-|----|------|-------|--------------------|-------------------|--------|
-|    |      |       |                    |                   |        |
-|    |      |       |                    |                   |        |
-|    |      |       |                    |                   |        |
+| Id | Namn | Datum | Status | Åtgärd |
+|----|------|-------|--------|--------|
+|    |      |       |        |        |
+|    |      |       |        |        |
+|    |      |       |        |        |
+
+
+(Detta nedan är för varje testfall i test suiten.)
 
 ---
+
 
 ## Rubrik (Testfall #) 
 > Kort beskrivning
@@ -28,4 +31,10 @@ Info kolumnerna
 ### Instruktion
 1. Så här gör du.
 2. Sen trycker du här.
--
+
+
+### Förväntat resultat
+
+### Faktiskt resultat
+
+--
