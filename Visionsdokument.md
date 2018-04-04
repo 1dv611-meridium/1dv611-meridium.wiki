@@ -15,6 +15,8 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
 
 # Marknad
 Konkurrerande och liknande system -[Archiwwwe](https://archiwwwe.com/) och det systemet som Meridium använder sig utav idag: [HTTrack ](https://www.httrack.com/). 
+Archiwwwe: BESKRIV ARCHIWWWE 
+HTTrack: BESKRIV HTTRACK
 
 # Teknik 
 
