@@ -28,7 +28,6 @@ Webcopy har svårt att ladda ner webbplatser som innehåller mycket Javascript. 
 
 * Skriptspråk (JavaScript)
 * Plattformen Node.js
-* Ramverket Express.js 
-* CSS-ramverket Bulma
-* View engine, Handlebars 
+* Ramverket Express.js  
 * Linux server
+
