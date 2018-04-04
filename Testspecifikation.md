@@ -2,7 +2,7 @@ TODO: Testspecifikationen bör innehålla en testplan där testverktyg och din s
 TODO: Vilka delar av applikationen är eventuellt inte testad.    
 TODO: Beskriver allmänt vad som krävs för att genomföra olika systemtester, t.ex. installation/konfiguration av testmiljö.
 
-| Id | Namn | Beskrivning | Krav | Typ av test | Auto/Manuell | Test suit |
+| Id | Namn | Beskrivning | Referens till krav | Typ av test | Auto/Manuell | Test suit # |
 |----|------|-------------|------|-------------|--------------|-----------|
 |    |      |             |      |             |              |           |
 |    |      |             |      |             |              |           |
