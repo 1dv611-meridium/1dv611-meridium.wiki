@@ -5,16 +5,13 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
 
 * Problem: Idag sköter Meridium arkiveringen åt sina kunder vilket innebär att det tar upp tid för Meridium. 
 
-* Lösning: För att underlätta både för kunden och Meridium, vill Meridium erbjuda kunden en webbtjänst där kunden kan arkivera sin webbplats själv. 
+* Lösning: För att underlätta både för kunden och Meridium, vill Meridium erbjuda kunden en webbtjänst där kunden kan arkivera sin webbplats själv. Eftersom kunden kommer att bestämma när den vill att arkiveringen ska ske kommer processen att ske per automatik och på grund av det - underlätta för Meridium och kunden. 
  
 * Användargrupper: Meridiums kunder. 
 
 
 # Marknad
 Konkurrerande och liknande system -[Archiwwwe](https://archiwwwe.com/) och det systemet som Meridium använder sig utav idag: [HTTrack ](https://www.httrack.com/). 
-
-
-Eftersom Meridium är vana att använda HTTrack kommer vi därför att använda oss utav det också. Vi kommer dock att göra ett gränssnitt till det som gör att kunderna kan använda det lika lätt som en utvecklare. 
 
 # Teknik 
 
