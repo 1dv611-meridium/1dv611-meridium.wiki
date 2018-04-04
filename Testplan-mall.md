@@ -1,13 +1,19 @@
-### Rubrik (Test-suit) 
+## Rubrik (Test suit #) 
 > Kort beskrivning
 
 * [Eventuell länk till Postman-test]()
 
-`Eventuell kod`
+`Eventuell data som behövs i testet`
+### Förkrav
+1. Detta måste göras innan du kan köra det här testet.
+2. Det här också.
 
+### Instruktion
+1. Så här gör du.
+2. Sen trycker du här.
 ---
 Info kolumnerna
-* Id: Testfall
+* Id: Testfall, 
 * Namn: Beskrivande namn
 * Datum: Datum då testet gjordes
 * 
