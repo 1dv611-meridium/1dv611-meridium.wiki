@@ -11,6 +11,14 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
 
 
 # Marknad
-Konkurrerande och liknande system -[Archiwwwe](https://archiwwwe.com/) och det liknande systemet [HTTrack ](https://www.httrack.com/) som används utav Meridium idag
+Konkurrerande och liknande system -[Archiwwwe](https://archiwwwe.com/) och det systemet som Meridium använder sig utav idag: [HTTrack ](https://www.httrack.com/). 
+
+
+Eftersom Meridium är vana att använda HTTrack kommer vi därför att använda oss utav det också. Vi kommer dock att göra ett gränssnitt till det som gör att kunderna kan använda det lika lätt som en utvecklare. 
 
 # Teknik 
+
+* Programspråket Javascript
+* Plattformen Node.js
+* Ramverket Express 
+* View engine, Handlebars 
