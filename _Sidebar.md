@@ -10,7 +10,7 @@
     * [Analys av iteration 2](Iteration-2)
 
 ## Testning
-* [Testplan mall](Testplan mall)
+* [Testplan mall](Testplan-mall)
 * [Testplan](Testplan)
 * [Testspecifikation](Testspecifikation)
 
