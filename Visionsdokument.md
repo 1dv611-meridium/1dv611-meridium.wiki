@@ -12,15 +12,18 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
 # Baskrav
 * Kund ska kunna arkivera sin webbplats
 * Arkiveringen sker genom schemaläggning från kunden
+* Användarhantering
 
 # Marknad
 Konkurrerande och liknande system -[Archiwwwe](https://archiwwwe.com/) och det systemet som Meridium använder sig utav idag: [HTTrack ](https://www.httrack.com/). 
-Archiwwwe: BESKRIV ARCHIWWWE 
-HTTrack: BESKRIV HTTRACK
+* Archiwwwe: Archiwwwe är ett företag
+* HTTrack: BESKRIV HTTRACK
 
 # Teknik 
 
 * Programspråket Javascript
 * Plattformen Node.js
 * Ramverket Express 
+* Css-ramverk Bulma
 * View engine, Handlebars 
+* Linux server
