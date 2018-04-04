@@ -11,7 +11,7 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
  
 # Baskrav
 1. Kund ska kunna arkivera sin webbplats
-2. Arkiveringen sker genom schemaläggning från kunden
+2. Arkiveringen kan också ske genom schemaläggning
 3. Användarhantering
 4. Notifikationer
 
