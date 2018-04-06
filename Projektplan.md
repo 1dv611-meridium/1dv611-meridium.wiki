@@ -92,9 +92,3 @@ Som redan nämnt ska har vi tillsammans med Meridium bestämt att vi ska ha ett 
 
 ## Projektorganisation
 
-## Ansvarsfördelning
-
-Projektledare: Frida Melin   
-Testansvarig: Robin Nowakowski  
-Tekniskt-ansvarig: Simon Österdahl  
-Kund/Krav-ansvarig: Alex Naga och Rosa Ekström  
