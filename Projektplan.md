@@ -5,11 +5,11 @@ Meridium, niklas@meridium.se
 
 ### Uppdragstagare och kontaktuppgifter
 
-* Frida Melin, fm222gn@student.lnu.se || Projektledare
-* Simon Österdahl, so222et@student.lnu.se || Teknisk ansvarig
-* Robin Nowakowski, rn222hk@student.lnu.se || Testansvarig
-* Alex Naga, an222zd@student.lnu.se || Kund- och kravansvarig
-* Rosa Ekström, re222gr@student.lnu.se || Kund- och kravansvarig
+* Frida Melin, fm222gn@student.lnu.se
+* Simon Österdahl, so222et@student.lnu.se
+* Robin Nowakowski, rn222hk@student.lnu.se
+* Alex Naga, an222zd@student.lnu.se
+* Rosa Ekström, re222gr@student.lnu.se
 
 ## Bakgrund
 
