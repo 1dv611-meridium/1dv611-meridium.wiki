@@ -18,7 +18,7 @@ Meridiums kunder har ofta krav på att på att säkerhetskopiera sina webbplatse
 
 #### Vem/vilka grupper av slutanvändare finns det?
 
-Meridiums kunder
+Meridiums kunder i den offentliga sektorn. 
 
 #### Några specifika mätbara mål som kan formuleras?
 
@@ -51,7 +51,7 @@ För att se mer specifik backlog https://github.com/meridium/indigo-riot/issues
 
 #### Finns det liknande system som man kan jämföra med?
 
-Meridium använder i nuläget verktyget HTTrack. En konkurrent att jämföra med är Archiwwwe. 
+Vi nämner dessa system i vårt [visionsdokument](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument) under rubriken "Marknad". 
 
 #### Vilka baskrav finns på applikationen som löser problemet för slutanvändarna på ett med hänsyn till liknande system är unika?
 
