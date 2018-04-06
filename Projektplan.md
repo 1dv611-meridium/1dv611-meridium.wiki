@@ -1,9 +1,9 @@
-##  Projektnamn
+##  Meridium 
 
-## Kund
+### Kund
 Meridium, niklas@meridium.se
 
-## Uppdragstagare och kontaktuppgifter
+### Uppdragstagare och kontaktuppgifter
 
 * Frida Melin, fm222gn@student.lnu.se
 * Simon Österdahl, so222et@student.lnu.se
