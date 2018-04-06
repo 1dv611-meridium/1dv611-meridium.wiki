@@ -54,6 +54,7 @@ För att se mer specifik backlog https://github.com/meridium/indigo-riot/issues
 Vi nämner dessa system i vårt [visionsdokument](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument) under rubriken "Marknad". 
 
 #### Vilka baskrav finns på applikationen som löser problemet för slutanvändarna på ett med hänsyn till liknande system är unika?
+Vi nämner våra baskrav i vårt [visionsdokument](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument) under rubriken "Baskrav". 
 
 ## Syfte
 
