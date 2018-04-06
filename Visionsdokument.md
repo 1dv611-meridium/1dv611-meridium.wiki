@@ -1,4 +1,4 @@
-[Meridium har godkänt detta visionsdokument](files/MeridiumGodkant.pdf "MeridiumGodkant PDF")
+[Meridium har godkänt detta visionsdokument (pdf)](files/MeridiumGodkant.pdf "MeridiumGodkant PDF")
 
 # Bakgrund och problembeskrivning
 Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För att utföra detta använder Meridium en tredjepartsprodukt som heter HTTrack. Produkten skapar statiska HTML-filer av webbplatsen som sedan kan brännas på en DVD-skiva och skickas till kund. 
