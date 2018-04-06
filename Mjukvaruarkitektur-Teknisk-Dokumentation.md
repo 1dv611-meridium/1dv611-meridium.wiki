@@ -8,7 +8,7 @@ Vi kommer att bygga en webbapplikation som är tillgänglig genom en webbläsare
 
 ## Vilka tekniker kommer att användas?
 
-Vid val av teknik utgick vi från baskraven. Vi har försökt se till att samtliga baskrav är möjlig att implementeras med de teknikval vi gjort.
+Vid val av teknik utgick vi från baskraven. Vi har försökt se till att samtliga baskrav kan implementeras med de teknikval vi gjort.
 
 Vid val av teknik utgick vi också från den erfarenhet av tekniker vi hade sedan tidigare. Samtliga i gruppen har därför tidigare erfarenheter av de tekniker vi använder.
 
