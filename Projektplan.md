@@ -1,8 +1,7 @@
 ##  Projektnamn
 
 ## Kund
-Meridium
-niklas@meridium.se
+Meridium, niklas@meridium.se
 
 
 ## Bakgrund
