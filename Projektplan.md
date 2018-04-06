@@ -101,7 +101,14 @@ När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa
 
 #### Hur ska vi kommunicera med Meridium?
 
-Som redan nämnt ska har vi tillsammans med Meridium bestämt att vi ska ha ett fysiskt möte varannan vecka. Resterande kommunikation tas via den gemensamma slackkanalen.
+Som redan nämnt kommer vi att ha fysiska möten med Meridium varannan vecka. Resterande kommunikation tas via vår gemensamma slackkanal. 
 
 ## Projektorganisation
 
+## Ansvarsfördelning
+
+* Frida Melin, Projektledare
+* Simon Österdahl, Teknisk ansvarig
+* Robin Nowakowski, Testansvarig
+* Alex Naga, Kund- och kravansvarig
+* Rosa Ekström, Kund- och kravansvarig
