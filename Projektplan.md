@@ -2,7 +2,8 @@
 
 ## Kund
 Meridium
-lite mer info här. namn
+Epost till Niklas: niklas@meridium.se
+Slack: [Meridium](https://coursepress.slack.com/messages/C9UV42B28/convo/C3DTPB801-1519139720.000161/)
 
 ## Bakgrund
 
