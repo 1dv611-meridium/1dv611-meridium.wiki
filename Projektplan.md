@@ -1,7 +1,15 @@
-##  Projektnamn
+##  Meridium 
 
-## Kund
-Meridium
+### Kund
+Meridium, niklas@meridium.se
+
+### Uppdragstagare och kontaktuppgifter
+
+* Frida Melin, fm222gn@student.lnu.se
+* Simon Österdahl, so222et@student.lnu.se
+* Robin Nowakowski, rn222hk@student.lnu.se
+* Alex Naga, an222zd@student.lnu.se
+* Rosa Ekström, re222gr@student.lnu.se
 
 ## Bakgrund
 
@@ -17,7 +25,7 @@ Meridiums kunder har ofta krav på att på att säkerhetskopiera sina webbplatse
 
 #### Vem/vilka grupper av slutanvändare finns det?
 
-Meridiums kunder
+Meridiums kunder i den offentliga sektorn. 
 
 #### Några specifika mätbara mål som kan formuleras?
 
@@ -50,9 +58,10 @@ För att se mer specifik backlog https://github.com/meridium/indigo-riot/issues
 
 #### Finns det liknande system som man kan jämföra med?
 
-Meridium använder i nuläget verktyget HTTrack. En konkurrent att jämföra med är Archiwwwe. 
+Vi nämner dessa system i vårt [visionsdokument](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument) under rubriken "Marknad". 
 
 #### Vilka baskrav finns på applikationen som löser problemet för slutanvändarna på ett med hänsyn till liknande system är unika?
+Vi nämner våra baskrav i vårt [visionsdokument](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument) under rubriken "Baskrav". 
 
 ## Syfte
 
@@ -66,24 +75,41 @@ Vi är 5 personer i gruppen och vi ska lägga 180 timmar var. 180 * 5 = 900 timm
 
 Genom Meridium kommer vi att få tillgång till en Linuxserver.
 
-Tekniker som ska användas är Nodejs, JavaScript, HTTrack...
+Tekniker som ska användas tar vi upp i vår [tekniska dokumentation](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Mjukvaruarkitektur-Teknisk-Dokumentation)
 
 ## Tidsplan med milstolpar
-Gruppen jobbar i iterationer. Varje vecka är en iteration som börjar på måndag och slutar på fredag. Vi har även handledarmöten med vår handledare Tobias för att göra avstämningar eventuellt bolla idéer. 
+Gruppen jobbar i iterationer. Varje vecka är en iteration som börjar på måndag och slutar på fredag. Vi kommer att arbeta på campus måndag, onsdag och torsdag. Vi har även handledarmöten på måndagar med vår handledare Tobias för att göra avstämningar och eventuellt bolla idéer. 
 
 När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa hur långt, om vissa krav ska läggas på, ändras etc. Vi har ingen tidsplan med milstolpar av implementationen i dagsläget utan vi jobbar så långt vi hinner på två veckor och visar sedan upp det.
+
+|Vecka|Fas|
+|----|-------|
+|12|Uppstart|
+|13|Inception|
+|14|Inception|
+|15|Elaboration|
+|16|Elaboration|
+|17|Elaboration|
+|18|Construction|
+|19|Construction|
+|20|Construction|
+|21|Transition|
+|22|Transition|
+|23|Avslut|
 
 ## Kommunikationsplan
 
 #### Hur ska vi kommunicera med Meridium?
 
-Som redan nämnt ska har vi tillsammans med Meridium bestämt att vi ska ha ett fysiskt möte varannan vecka. Resterande kommunikation tas via den gemensamma slackkanalen.
+Som redan nämnt kommer vi att ha fysiska möten med Meridium varannan vecka. Resterande kommunikation tas via vår gemensamma slackkanal. 
 
 ## Projektorganisation
+Frida, Simon, Robin, Alex och Rosa.
 
 ## Ansvarsfördelning
 
-Projektledare: Frida Melin   
-Testansvarig: Robin Nowakowski  
-Tekniskt-ansvarig: Simon Österdahl  
-Kund/Krav-ansvarig: Alex Naga och Rosa Ekström  
+* Frida Melin, Projektledare
+* Simon Österdahl, Teknisk ansvarig
+* Robin Nowakowski, Testansvarig
+* Alex Naga, Kund- och kravansvarig
+* Rosa Ekström, Kund- och kravansvarig

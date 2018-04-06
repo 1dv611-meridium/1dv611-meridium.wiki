@@ -5,12 +5,28 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
 
 * Problem: Idag sköter Meridium arkiveringen åt sina kunder vilket innebär att det tar upp tid för Meridium. 
 
-* Lösning: För att underlätta både för kunden och Meridium, vill Meridium erbjuda kunden en webbtjänst där kunden kan arkivera sin webbplats själv. 
+* Lösning: För att underlätta både för kunden och Meridium, vill Meridium erbjuda kunden en webbtjänst där kunden kan arkivera sin webbplats själv. Eftersom kunden kommer att bestämma när den vill att arkiveringen ska ske kommer processen att ske per automatik och på grund av det - underlätta för Meridium och kunden. 
  
-* Användargrupper: Meridiums kunder. 
-
+* Användargrupper: Meridiums kunder, från den offentliga sektorn. 
+ 
+# Baskrav
+1. Kund ska kunna arkivera sin webbplats
+2. Arkiveringen kan också ske genom schemaläggning
+3. Användarhantering
+4. Notifikationer
 
 # Marknad
-Konkurrerande och liknande system -[Archiwwwe](https://archiwwwe.com/) och det liknande systemet [HTTrack ](https://www.httrack.com/) som används utav Meridium idag
+
+* [Archiwwwe](https://archiwwwe.com/): Archiwwwe är ett företag som fokuserar på arkivering av publika webbplatser. Tjänsten är en betaltjänst och går att använda löpande eller endast en gång. Archiwwwe erbjuder även tjänsten att kunna arkivera den egna delen av företagens sociala medier. 
+Väljer du som företag att arkivera din webbplats en gång kan du antingen spara den hos Archiwwwe eller får du en kopia i en fil som du kan läsa i din webbläsare. 
+
+* [Cyotek Webcopy](https://www.cyotek.com/cyotek-webcopy): Webcopy skannar igenom specificerad webbplats och laddar ner innehållet till din hårddisk. Länkar till resurser så som bilder eller andra sidor ändras så den passar den lokala sökvägen. Möjlighet att ändra inställningar i programmet finns, du kan bland annat bestämma vilka sidor som ska laddas ner och inte.
+Webcopy har svårt att ladda ner webbplatser som innehåller mycket Javascript. Webcopy laddar endast ner det som HTTP servern returnerar, inte källkoden. Tjänsten har svårt att skapa en funktionsduglig offline kopia av avancerade webbplatser. 
+
 
 # Teknik 
+
+* Webbtjänst
+
+_Frida Melin, Robin Nowakowski, Simon Österdahl, Rosa Ekström & Alex Naga,
+**Linnéuniversitetet**_

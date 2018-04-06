@@ -1,52 +1,59 @@
 # Mjukvaruarkitektur/Teknisk Dokumentation
 
+I denna dokumentation kommer det gå att läsa hur vår applikation är uppbyggd och vilka typer av tekniker vi har valt att arbeta med när vi utvecklat vår applikation.
+
 ## Vad kommer att byggas?
 
-Vi kommer att bygga en webbapplikation som är tillgänglig genom en webbläsare. Genom applikationen ska det vara möjligt att arkivera, schemalägga arkiveringar samt få notifikationer av arkiveringar. Applikationen ska även hantera användarhantering.
+Vi kommer att bygga en webbapplikation som är tillgänglig genom en webbläsare. Baskraven för applikationen är att det ska vara möjligt att arkivera, schemalägga arkivering, få notifikationer av arkivering samt användarhantering.
 
 ## Vilka tekniker kommer att användas?
 
+Vid val av teknik har vi utgått från baskraven och sett till att alla baskrav går att implementeras med våra teknikval. Vi anser alltså att samtliga baskrav är “arkitekturellt signifikanta”.
+
+Vi ansåg också att det är viktigt att alla i gruppen hade erfarenhet av och kände sig bekväma med de tekniker vi valde. Samtliga i gruppen har därför tidigare erfarenheter av de tekniker vi valt.
+
 ### Klient
 
-* HTML, CSS, JavaScript
+* HTML
+* CSS
+* JavaScript
 * Bulma - CSS-ramverk
 
 ### Server
 
 * Nodejs - plattform för att skapa backend
+* npm - pakethanterare för JavaScript
 * Express - ramverk för att skapa routes och API
+* MondoDB - databas
+* Handlebars - view engine
 * Httrack - verktyg för att arkivera webbsidor
-* 
 
 ## Hur ska teknikerna användas för att lösa baskraven?
 
+### Arkivering
+
 För att göra arkiveringen kommer verktyget Httrack att användas. Httrack är ett verktyg som arkiverar webbplatser och sparar statiska filer. Httrack finns tillgänglig till Windows, MacOS och Linux.
 
-Vi kommer att skapa ett webbapi som kommer vara ett lager ovanför Httrack.
+Vi kommer att skapa ett webapi som kommer vara ett lager ovanför Httrack. Vår webbapplikation kommer att använda detta api för att göra arkiveringar. Vårt httrack-webapi kommer att skapas med hjälp av Express.
 
-Webbapplikationen som vi ska bygga kommer att vara ett lager ovanför Httrack. 
+### Schemaläggning av arkivering
 
-Vi kommer att bygga applikationen med arkitekturmönstret Model-View-Controller.
+Arkiveringar som ska vara schemalagda kommer att ha arkiveringstider sparade i vår databas. För att utföra en schemalagd arkivering kommer vår Express-server att i vissa intervaller kolla i databasen om det finns några arkiveringar som ska utföras och sedan kommunicera med httrack-api för att utföra arkiveringar.
 
-Vi kommer att använda JavaScript tillsammans med Nodejs och Express.
+### Notifikationer
 
-## Klient
+När en arkivering är utförd ska en mejl-notifikation skickas. Det finns flera npm-paket som tillhandahåller denna funktionalitet.
 
-Klienten kommer vara en webbapplikation kodad i HTML och CSS. Handlebars kommer att använda som "view engine".
+### Användarhantering
 
-På klienten använder vi CSS-ramverket Bulma.
+Användarhantering kommer att ske genom att skapa routes i Express och spara användaruppgifter i databasen.
 
-Genom JavaScript kommer klienten att kommunicera med det API som kommer att skapas på servern.
+## Hur kommer jag igång med utvecklingsmiljön?
 
-## Server
+För att börja arbeta med applikationen lokalt på din dator går det att klona vårt git repo från Github.
 
-Servern kommer att byggas med Nodejs och ramverket Express.
+```
+git clone https://github.com/1dv611-meridium/1dv611-meridium.git
+```
 
-I Express skapas olika routes som hanteras av olika controllers.
-
-Controllers kommer använda sig av modeller. Mejl och Httrack kommer att wrappas i form av modeller. Dessa modeller kan sedan användas av controllers.
-
-Vi har valt att jobba pådet här sättet eftersom
-komme igång med utvmiljä
-tutprial
-så här lägger vi till en feature "här lägger man in den koden..."
+Följ sedan anvisningarna i README.md.
