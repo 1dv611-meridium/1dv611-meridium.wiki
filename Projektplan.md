@@ -104,6 +104,7 @@ När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa
 Som redan nämnt kommer vi att ha fysiska möten med Meridium varannan vecka. Resterande kommunikation tas via vår gemensamma slackkanal. 
 
 ## Projektorganisation
+Frida, Simon, Robin, Alex och Rosa.
 
 ## Ansvarsfördelning
 
