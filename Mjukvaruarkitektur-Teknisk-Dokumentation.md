@@ -10,7 +10,7 @@ Vi kommer att bygga en webbapplikation som är tillgänglig genom en webbläsare
 
 Vid val av teknik har vi utgått från baskraven och sett till att alla baskrav går att implementeras med våra teknikval. Vi anser alltså att samtliga baskrav är “arkitekturellt signifikanta”.
 
-Vi ansåg det också viktigt att alla i gruppen hade erfarenhet av och kände sig bekväma med de tekniker vi valde. Samtliga i gruppen har därför tidigare erfarenheter av de tekniker vi valt.
+Vi ansåg också att det är viktigt att alla i gruppen hade erfarenhet av och kände sig bekväma med de tekniker vi valde. Samtliga i gruppen har därför tidigare erfarenheter av de tekniker vi valt.
 
 ### Klient
 
