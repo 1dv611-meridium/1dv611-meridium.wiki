@@ -1,6 +1,6 @@
 # Analys av iteration 3
 
-Iteration 2 har vi gjort följande:
+Iteration 3 har vi gjort följande:
 * Opponerat en annans grupp dokumentation
 * Handledarmöte
 * Gruppmötn
