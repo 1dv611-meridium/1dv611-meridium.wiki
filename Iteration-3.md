@@ -1,0 +1,13 @@
+# Analys av iteration 3
+
+Iteration 2 har vi gjort följande:
+* Opponerat en annans grupp dokumentation
+* Handledarmöte
+* Gruppmötn
+* Lagt upp ett demo på rpi (raspberri pi)
+* Förberedelser inför möte med kund (Meridium)
+* Möte med kund
+
+// gå igenom 
+
+// sammanfattning 
