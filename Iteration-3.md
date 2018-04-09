@@ -6,7 +6,7 @@ Iteration 3 har vi gjort följande:
 * Gruppmötn
 * Lagt upp ett demo på rpi (raspberri pi)
 * Förberedelser inför möte med kund (Meridium)
-* Möte med kund
+* Möte med Meridium
 
 // gå igenom 
 
