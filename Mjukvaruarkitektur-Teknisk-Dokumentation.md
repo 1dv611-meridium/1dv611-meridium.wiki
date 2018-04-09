@@ -57,3 +57,7 @@ git clone https://github.com/1dv611-meridium/1dv611-meridium.git
 ```
 
 Följ sedan anvisningarna i README.md.
+
+## Versionshantering
+
+För versionshantering av källkod använder vi Git.
