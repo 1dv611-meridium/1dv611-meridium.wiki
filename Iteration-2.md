@@ -17,4 +17,6 @@ Iteration 2 har vi gjort följande:
 
 Den här iterationen blev både praktisk och mycket dokumentation.. Iterationen började med handledarmöte med vår handledare samt avstämning i gruppen vad som ska göras. Vi har även implementerat så användaren kan välja inställningar med arkiveringen på både front och back-end. 
 
-SAMMANFATTNING 
+Utöver det praktiska har gruppen ägnat sig åt färdigställning av dokumentationen då inception-fasen avslutades under denna iteration. Vi har även skickat in vårt visionsdokument till vår kund (Meridium) som även godkände den för att sedan skicka vidare hela dokumentationen till grupp 3 som ska opponera på den. Processen gick snabbt då Meridium godkände den inom 24 timmar.
+                           
+Alla i gruppen har jobbat med olika uppgifter, en del sitter mer på front-end och en del på back-end. Det har blivit mycket kodning i par som har gått väldigt bra men även enskilt arbete. Gruppen kommunicerar bra tack vare gruppmötena och avstämningar och det är en jämn arbetsfördelning. 
