@@ -15,7 +15,7 @@
 > - [x] Inmatningsfält för en startpunkt för arkiveringen
 > - [x] Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder   
 
-Webbtjänsten kan nås på http://dv-rpi2.lnu.se:3000/
+Webbtjänsten kan i skrivande stund nås externt på http://dv-rpi2.lnu.se:3000/ och har användarhantering.
 
 ### Instruktion
 1. Besök webbtjänsten.
