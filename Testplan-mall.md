@@ -1,6 +1,6 @@
 ## Överblick (Test suit #)
 Info kolumnerna
-* Id: Testfall, 
+* Id: Testfall
 * Namn: Beskrivande namn
 * Datum: Datum då testet gjordes
 * Status: Status senaste gången testen kördes
