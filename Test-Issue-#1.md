@@ -27,5 +27,8 @@ Webbtjänsten kan nås på http://dv-rpi2.lnu.se:3000/
 
 ### Förväntat resultat
 * Ett notifiering på webbplatsen som indikerar att en arkivering har startat.
-* När arkiveringen är klar skall-------------EJ KLAR
+* När arkiveringen är klar skall ett mail komma till den e-postadressen som var ifylld. Mailet innehåller en länk till en zip-fil som innehåller den surfbara statiska kopian.
+
 ### Faktiskt resultat
+
+Datum: resultat
