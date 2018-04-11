@@ -1,5 +1,4 @@
-## Test [Issue #1](https://github.com/meridium/indigo-riot/issues/1)
-
+## Test #1
 
 | Id | Namn | Datum | Status | Åtgärd |
 |----|------|-------|--------|--------|
@@ -8,12 +7,15 @@
 ---
 
 ### Test #1 Arkivering av url
-> [Issue #1](https://github.com/meridium/indigo-riot/issues/1)    
-> **Conditions of Acceptance**
-> - [x] Webbtjänst som kan göras åtkomlig internt. 
-> - [x] Ingen användarhantering. Alla som har åtkomst till tjänsten räknas som samma användare.
-> - [x] Inmatningsfält för en startpunkt för arkiveringen
-> - [x] Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder   
+
+> [Issue #1](https://github.com/meridium/indigo-riot/issues/1)  
+> * Webbtjänst som kan göras åtkomlig internt. 
+> * Ingen användarhantering. Alla som har åtkomst till tjänsten räknas som samma användare.
+> * Inmatningsfält för en startpunkt för arkiveringen
+> * Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder
+
+> [Issue #5](https://github.com/meridium/indigo-riot/issues/5)    
+> * Som användare bli notifierad när en arkivering är färdig
 
 Webbtjänsten kan i skrivande stund nås externt på http://dv-rpi2.lnu.se:3000/ och har användarhantering.
 
