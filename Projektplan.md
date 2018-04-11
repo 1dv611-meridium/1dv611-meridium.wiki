@@ -101,7 +101,10 @@ När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa
 
 #### Hur ska vi kommunicera med Meridium?
 
-Som redan nämnt kommer vi att ha fysiska möten med Meridium varannan vecka. Resterande kommunikation tas via vår gemensamma slackkanal. 
+Som redan nämnt kommer vi att ha fysiska möten med Meridium varannan vecka, mellan möten sker kommunikation via den gemensamma slackkanalen. 
+#### Hur ska vi kommunicera med varandra?
+
+På plats i skolan under det förbestämda dagarna och resterande tid via en gruppchat på Facebook. 
 
 ## Projektorganisation
 Frida, Simon, Robin, Alex och Rosa.
