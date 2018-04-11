@@ -16,7 +16,7 @@ Vi ansåg också att det är viktigt att alla i gruppen hade erfarenhet av och k
 
 * HTML
 * CSS
-* JavaScript
+* JavaScript - [LÄNK](https://github.com/1dv611-meridium/1dv611-meridium/blob/master/.eslintrc.json) till fil för hantering av kodstandard, kräver att tillägget ESLint installerat
 * Bulma - CSS-ramverk
 
 ### Server
