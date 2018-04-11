@@ -2,15 +2,16 @@
 Info kolumnerna
 * Id: Testfall
 * Namn: Beskrivande namn
+* Krav: Spårbarhet till vilket krav detta test tillhör
 * Datum: Datum då testet gjordes
 * Status: Status senaste gången testen kördes
 * Åtgärd: Om testet ej gick igenom så skall en Issue skapas och länkas in här
 
-| Id | Namn | Datum | Status | Åtgärd |
-|----|------|-------|--------|--------|
-| 1  |[Testnamn](#test-1)|       |        |        |
-|    |      |       |        |        |
-|    |      |       |        |        |
+| Id | Namn |Krav| Datum | Status | Åtgärd |
+|----|------|----|-------|--------|--------|
+| 1  |[Testnamn](#test-1)|    |       |        |        |
+|    |      |    |       |        |        |
+|    |      |    |       |        |        |
 
 
 (Detta nedan är för varje testfall i test suiten.)
