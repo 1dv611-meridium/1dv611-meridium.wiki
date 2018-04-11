@@ -1,0 +1,31 @@
+## Test [Issue #1](https://github.com/meridium/indigo-riot/issues/1)
+
+
+| Id | Namn | Datum | Status | Åtgärd |
+|----|------|-------|--------|--------|
+|1|[Arkivering av url](#test-1-arkivering-av-url) |2018-04-11|        |        |
+
+---
+
+### Test #1 Arkivering av url
+> [Issue #1](https://github.com/meridium/indigo-riot/issues/1)    
+> **Conditions of Acceptance**
+> - [x] Webbtjänst som kan göras åtkomlig internt. 
+> - [x] Ingen användarhantering. Alla som har åtkomst till tjänsten räknas som samma användare.
+> - [x] Inmatningsfält för en startpunkt för arkiveringen
+> - [x] Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder   
+
+Webbtjänsten kan nås på http://dv-rpi2.lnu.se:3000/
+
+### Instruktion
+1. Besök webbtjänsten.
+2. Registrera en användare eller logga in.
+3. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän_.
+4. Lämna fälten _Subdomän_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara defaultvärden.
+5. Fältet _E-post_ skall vara ifyllt med den e-postadressen du registrerade dig med.
+6. Klicka på knappen _Arkivera_.
+
+### Förväntat resultat
+* Ett notifiering på webbplatsen som indikerar att en arkivering har startat.
+* När arkiveringen är klar skall-------------EJ KLAR
+### Faktiskt resultat
