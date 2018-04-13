@@ -31,9 +31,9 @@
 | **Användarhantering**                                                                           |         | 3   |       |             |                              |
 | Endast autentiserade användare ska ha åtkomst till sina egna arkiveringar inkl. historik        | 3       | 3.1 | Medel | Ej påbörjad | 3.2                          |
 | Möjlighet att logga in en användare                                                             | 3       | 3.2 | Medel | Påbörjad    |                              |
-| Möjlighet att logga ut en användare                                                             | 3       | 3.3 | Låg   | Ej påbörjad | 3.2                          |
+| Möjlighet att logga ut en användare                                                             | 3       | 3.3 | Låg   | Klart | 3.2                          |
 | Möjlighet att radera en användare                                                               | 3       | 3.4 | Låg   | Ej påbörjad | 3.2                          |
-| Möjlighet att skapa en användare                                                                | 3       | 3.5 | Medel | Påbörjad    |                              |
-| Möjlighet att uppdatera kontoinformation                                                        | 3       | 3.6 | Låg   | Ej påbörjad | 3.2                          |
+| Möjlighet att skapa en användare                                                                | 3       | 3.5 | Medel | Klart    |                              |
+| Möjlighet att uppdatera kontoinformation                                                        | 3       | 3.6 | Låg   | Klart | 3.2                          |
 | **Arkivering**                                                                           |         | 3   |       |             |                              |
 | Verifiering av äganderätt av webbplats                                                          | 1       | 1.9 | Låg   | Ej påbörjad | 1.8, 3.2                     |
