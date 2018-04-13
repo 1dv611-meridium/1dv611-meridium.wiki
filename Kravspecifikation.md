@@ -6,7 +6,7 @@
 | Arkiveringen resulterar i en komprimerad fil                                                    | 1       | 1.1 | Hög   | Klart       | 1.2, 1.8, 1.9, 3.2           |
 | Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder | 1       | 1.2 | Hög   | Klart       | 1.8, 1.9, 3.2                |
 | Som användare av tjänsten kunna ange särskilda inställningar per arkivering                     | 1       | 1.3 | Hög   | Påbörjad    | 1.8, 1.9, 3.2                |
-| Som användare av tjänsten kunna förhandsgranska en arkivering direkt i tjänsten                 | 1       | 1.4 | Låg   | Ej påbörjad | 1.1, 1.2, 3.2                |
+| Som användare av tjänsten kunna förhandsgranska en arkivering direkt i tjänsten                 | 1       | 1.4 | Låg   |  Påbörjad | 1.1, 1.2, 3.2                |
 | Som användare av tjänsten kunna ladda hem tidigare arkiveringar                                 | 1       | 1.5 | Hög   | Påbörjad    | 1.1, 1.2, 3.2                |
 | Som användare av tjänsten kunna lägga till flera webbplatser som ska arkiveras                  | 1       | 1.6 | Medel | Påbörjad    | 1.3, 1.8, 1.9, 3.2           |
 | Som användare av tjänsten kunna radera tidigare arkiveringar                                    | 1       | 1.7 | Medel | Klart       | 3.2                          |
