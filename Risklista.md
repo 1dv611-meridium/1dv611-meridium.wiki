@@ -73,7 +73,7 @@ Var öppna och ärliga så man kan hjälpas åt om någon i gruppen har problem 
 * **Status:** Pågående under hela projektet
 
 ### ID 8: Deadline
-* **Beskrivning:** Att gruppen inte kommer hinna leverera en applikation som uppfyller alla krav i kravspecifikation och backlog.
+* **Beskrivning:** Att gruppen inte kommer hinna leverera en webbtjänst som uppfyller alla krav i kravspecifikation och backlog.
 
 * **Lösning:** Då gruppen jobbat på bra och hunnit en hel del betyder inte att vi kan gå hem bara för att man är klar just den här iterationen. Utan vi sitter som bestämt måndag, onsdag och torsdag 09-16 om inget annat sagts. Det är bättre att jobba på och i slutet få lite ledig tid än att skjuta på det och inse att slutleverans och rapport tog 10gr längre än väntat. 
 
