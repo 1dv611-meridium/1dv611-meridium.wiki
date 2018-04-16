@@ -12,20 +12,19 @@ Info kolumnerna
 
 | Id | Namn |Krav| Datum | Status | Åtgärd |
 |----|------|----|-------|--------|--------|
-| 1  |[Komprimerad fil](#test-1)|[1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|       |        |        |
-| 2  |[Surfbar statisk kopia](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|       |        |        |
-| 3  |[-](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
-| 4  |[-](#test-3)|[1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
-| 5  |[-](#test-3)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
-| 6  |[-](#test-3)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
-| 7  |[Radera tidigare arkiveringar](#test-3)|[1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|       |        |        |
-| 8  |[-](#test-3)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
+| 1  |[Ange en URL för arkivering via ett webbgränssnitt](#test-1)|[1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
+| 2  |[Komprimerad fil](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|       |        |        |
+| 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|       |        |        |
+| 4  |[-](#test-4)|[1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
+| 5  |[-](#test-5)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
+| 6  |[-](#test-6)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
+| 7  |[-](#test-7)|[1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
+| 8  |[Radera tidigare arkiveringar](#test-8)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|       |        |        |
+
 ---
-
-### Test #1 
-**Arkiveringen resulterar i en komprimerad fil**
-> Göra en arkivering, filen blir nedladdningsbar via en länk som skickas via e-post samt via en länk i en lista på webbsidan. 
-
+### Test #1
+**Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras**
+> Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
 
 ### Förkrav
 1. Besök webbtjänsten.
@@ -46,9 +45,9 @@ Info kolumnerna
 ### Faktiskt resultat
 
 ---
-### Test #2 
-**Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder**
-> Nedladdad zip-fil skall innehålla en vald hemsidas struktur och vara "surfbar", dvs alla lokala länkar, bilder och filer skall kunna nås i "offline-läge".
+### Test #2
+**Arkiveringen resulterar i en komprimerad fil**
+> Arkiveringsfilen blir nedladdningsbar via en länk som skickas via e-post samt via en länk i en lista på webbsidan. 
 
 
 ### Förkrav
@@ -57,8 +56,27 @@ Info kolumnerna
 
 ### Instruktion
 1. Ladda ner filen genom att trycka på nedladdningslänken i den mottagna e-posten eller genom länken i listan _Dina tidigare arkiveringar_.
-2. Packa upp filen till en ny mapp.
-3. Öppna mappen och klicka på startsidan (oftast index.html)
+2. Bekräfta att det är en komprimerad fil.
+
+
+### Förväntat resultat
+
+
+### Faktiskt resultat
+
+---
+### Test #3 
+**Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder**
+> Nedladdad zip-fil skall innehålla en vald hemsidas struktur och vara "surfbar", dvs alla lokala länkar, bilder och filer skall kunna nås i "offline-läge".
+
+
+### Förkrav
+1. [Test #2](#test-2)
+
+
+### Instruktion
+1. Packa upp filen till en ny mapp.
+2. Öppna mappen och klicka på startsidan (oftast index.html)
 
 
 ### Förväntat resultat
@@ -70,14 +88,14 @@ Info kolumnerna
 ### Faktiskt resultat
 
 ---
-### Test #7
+### Test #8
 **Som användare av tjänsten kunna radera sina tidigare arkiveringar**
-> Nedladdad zip-fil skall innehålla en vald hemsidas struktur och vara "surfbar", dvs alla lokala länkar, bilder och filer skall kunna nås i "offline-läge".
+> I listan _Dina tidigare arkiveringar_ innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
 
 
 ### Förkrav
 1. [Test #1](#test-1)
-2. Ladda om sidan efter slutförd arkivering.
+2. Ladda om sidan efter slutförd arkivering för att bekräfta att en arkivering är gjord, se om listan _Dina tidigare arkiveringar_ har filer.
 
 ### Instruktion
 1. I listan _Dina tidigare arkiveringar_, klicka på ikonen X för att radera ett arkiv.
@@ -91,3 +109,5 @@ Info kolumnerna
 ### Faktiskt resultat
 
 ---
+
+
