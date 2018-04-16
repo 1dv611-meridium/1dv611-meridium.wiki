@@ -9,7 +9,7 @@ Info kolumnerna
 
 | Id | Namn |Krav| Datum | Status | Åtgärd |
 |----|------|----|-------|--------|--------|
-| 1  |[Testnamn](#test-1)|    |       |        |        |
+| 1  |[Testnamn](#test-1)|[Länk till krav]()|       |        |        |
 |    |      |    |       |        |        |
 |    |      |    |       |        |        |
 
@@ -39,4 +39,4 @@ Info kolumnerna
 
 ### Faktiskt resultat
 
---
+---
