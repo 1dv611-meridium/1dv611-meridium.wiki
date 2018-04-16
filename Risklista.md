@@ -44,7 +44,7 @@ Den i projektgruppen som ska vara frånvarande meddelar resterande i gruppen så
 * **Beskrivning:** Då det är kunden och dess kravspecifikation är det extremt viktigt att hålla god kontakt, om det är något som är oklart i kraven, om man ska göra en leverans av projektet, hur ofta, på vilket sätt, hur många fysiska träffar kommer det behövas etc.
 
 * **Lösning:**
-Ha jämn kontakt med kunden, vi har kontakt flera gånger i veckan med vår kund via vår gemensamma Slack-kanal. Vidare har vi tillsammans med Meridium bestämt fysiska träffar varannan vecka med ett demo som ska visas upp.
+Ha jämn kontakt med kunden, vi har kontakt flera gånger i veckan med vår kund via vår gemensamma Slack-kanal. Vidare har vi tillsammans med Meridium bestämt fysiska träffar varannan vecka med ett demo som ska visas upp. Det bästa med Meridium är att de vill att vi lyckas, så vi kan så mycket hjälp som vi vill dvs. en kund som möts halvvägs och satsar på vårt projekt. 
 
 * **Status:** Eliminerad.
 
@@ -57,20 +57,20 @@ Uppdatera kunden om projektets process rutinmässigt, varannan vecka i vårt fal
 * **Status:** Eliminerad.
 
 ### ID 6: Tidsplanering
-* **Beskrivning:**
+* **Beskrivning:** Då det är ett kort men intensivt projekt spelar tiden en ganska stor roll. Utöver att det är "ont" om tid är det mycket som händer då projektet utspelar sig mars - juni, många röda dagar såsom Kristi Himmelsfärd, Valborg, påsk etc. Vår projektgrupp jobbar tre dagar i veckan och om en dag försvinner pga. en röd dag går plötsligt 33% av den iterationens arbetskapacitet bort. Vilket i slutet är väldigt mycket eftersom det är många röda dagar på våren.
 
 * **Lösning:**
-Planering
+Planering, man vet vilka datum det är röda dagar. Därför har vi tillsammans planerat hur vi ska hantera den förlorade arbetstiden. Ett alternativ som vi testat är att byta dagar, till exempel om det är en röd dag på måndag tar arbetar vi tisdag, onsdag, torsdag som en arbetsvecka istället för måndag, onsdag, torsdag.
 
-* **Status:**
+* **Status:** Eliminerad.
 
 
 ### ID 7: Kommunikation inom gruppen
-* **Beskrivning:**
+* **Beskrivning:** Kanske en av de viktigaste faktorerna i ett projektarbete. Hela projektet påverkas av den interna kommunikationen. Om det är bra mellan medlemmarna blir det ett bra arbete och tvärtom. 
 
 * **Lösning:**
-Var öppna och ärliga så man kan hjälpas åt om någon i gruppen har problem med något
+Var öppna och ärliga så man kan hjälpas åt om någon i gruppen har problem med något. Om det är något som behöver eller kan förbättras, så berättar man det. Då vi i gruppen känt varandra och gått i samma klass i knappt 2 år och nästan träffats varje dag känner vi varandra bra. På så sätt hoppar vi enkelt över FIRO-modellens alla faser. http://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/projektet/gruppdynamik/ 
 
-* **Status:** 
+* **Status:** Pågående under hela projektet
 
 Överlag // skriv lite översiktligt 
