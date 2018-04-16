@@ -39,7 +39,7 @@ Info kolumnerna
 
 ### Förväntat resultat
 * Efter ett par minuter skall en e-post ha skickats med en fungerande nedladdninslänk.
-* Vid omladdning av sidan skall en fil visas i listan "Dina 10 senaste arkiveringar".
+* Vid omladdning av sidan skall en fil visas i listan "Dina tidigare arkiveringar".
 
 ### Faktiskt resultat
 
