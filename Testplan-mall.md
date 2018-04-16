@@ -1,13 +1,11 @@
 ## Test Suite 1
 Baskrav Arkivering
 
-
-
 Info kolumnerna
 * Id: Testfall
 * Namn: Beskrivande namn
 * Krav: Spårbarhet till vilket krav detta test tillhör
-* Datum: Datum då testet gjordes
+* Datum: Datum då senaste testet gjordes
 * Status: Status senaste gången testen kördes
 * Åtgärd: Om testet ej gick igenom så skall en Issue skapas och länkas in här
 
