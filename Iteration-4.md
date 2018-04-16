@@ -1,1 +1,4 @@
-Iteration 4 tjoho
+Iteration 4 har vi gjort följande:
+
+* Handledarmöte
+* Gruppmöten
