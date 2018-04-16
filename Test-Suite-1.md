@@ -1,9 +1,8 @@
 
 
 ## Test Suite 1
-Baskrav Arkivering
 
-Info kolumnerna
+Info om kolumnerna i tabellen nedan
 * Id: Testfall
 * Namn: Beskrivande namn
 * Krav: Spårbarhet till vilket krav detta test tillhör
