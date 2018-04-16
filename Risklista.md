@@ -13,7 +13,7 @@
 |7|Kommunikation inom projektgruppen|Då man kan lätt missuppfatta eller är missnöjd med någon annans insats etc|Låg|Hög|
 |8|Deadline|Inte fixa implementationerna i tid|Låg|Hög|
 
-Spalterna "sannolikhet" och "konsekvens" i tabellerna ska berätta hur hög chans det är att risken kommer inträffa respektive hur stor konsekvens risken kommer att ge. Det finns tre alternativ låg, medel och hög. 
+Spalterna "sannolikhet" och "konsekvens" berättar hur hög chans det är att risken kommer inträffa respektive hur stor konsekvens risken kommer att ge. Det finns tre alternativ låg, medel och hög. 
 
 ### ID 1: Sjukdom
 * **Beskrivning:** Under de 9 veckorna projektet ligger på är det inte konstigt att någon av projektmedlemmarna blir sjuk. Därför är sannolikheten mycket hög då man inte kan styra över sjukdomar. Men det kommer även bli en låg konsekvens då det finns 1 övriga medlemmar som inte är sjuka och kan hjälpas åt.
