@@ -1,17 +1,15 @@
-## Test Suite 1
-Baskrav Arkivering
-
+## Överblick (Test suit #)
 Info kolumnerna
 * Id: Testfall
 * Namn: Beskrivande namn
 * Krav: Spårbarhet till vilket krav detta test tillhör
-* Datum: Datum då senaste testet gjordes
+* Datum: Datum då testet gjordes
 * Status: Status senaste gången testen kördes
 * Åtgärd: Om testet ej gick igenom så skall en Issue skapas och länkas in här
 
 | Id | Namn |Krav| Datum | Status | Åtgärd |
 |----|------|----|-------|--------|--------|
-| 1  |[Arkiveringen resulterar i en komprimerad fil](#test-1)|[1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation)|       |        |        |
+| 1  |[Testnamn](#test-1)|    |       |        |        |
 |    |      |    |       |        |        |
 |    |      |    |       |        |        |
 
@@ -22,8 +20,8 @@ Info kolumnerna
 
 
 ### Test #1 
-**Arkiveringen resulterar i en komprimerad fil**
-> Göra en arkivering, filen blir nedladdningsbar via en länk som skickas via e-post samt via en lista på hemsidan. 
+**Testnamn**
+> Kort beskrivning
 
 * [Eventuell länk till Postman-test]()
 
