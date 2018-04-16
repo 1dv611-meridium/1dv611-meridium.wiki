@@ -12,10 +12,14 @@ Info kolumnerna
 
 | Id | Namn |Krav| Datum | Status | Åtgärd |
 |----|------|----|-------|--------|--------|
-| 1  |[Komprimerad fil](#test-1)|[1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation)|       |        |        |
-| 2  |[Surfbar statisk kopia](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation)|       |        |        |
-|   |      |    |       |        |        |
-
+| 1  |[Komprimerad fil](#test-1)|[1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|       |        |        |
+| 2  |[Surfbar statisk kopia](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|       |        |        |
+| 3  |[-](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
+| 4  |[-](#test-3)|[1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
+| 5  |[-](#test-3)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
+| 6  |[-](#test-3)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
+| 7  |[Radera tidigare arkiveringar](#test-3)|[1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|       |        |        |
+| 8  |[-](#test-3)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
 ---
 
 ### Test #1 
@@ -65,4 +69,25 @@ Info kolumnerna
 
 ### Faktiskt resultat
 
---
+---
+### Test #7
+**Som användare av tjänsten kunna radera sina tidigare arkiveringar**
+> Nedladdad zip-fil skall innehålla en vald hemsidas struktur och vara "surfbar", dvs alla lokala länkar, bilder och filer skall kunna nås i "offline-läge".
+
+
+### Förkrav
+1. [Test #1](#test-1)
+2. Ladda om sidan efter slutförd arkivering.
+
+### Instruktion
+1. I listan _Dina tidigare arkiveringar_, klicka på ikonen X för att radera ett arkiv.
+2. Klicka på knappen _Radera_ i popuprutan.
+
+
+### Förväntat resultat
+* Popuprutan stängs ner och filen försvinner från listan.
+* Ladda om sidan för att bekräfta att filen är raderad.
+
+### Faktiskt resultat
+
+---
