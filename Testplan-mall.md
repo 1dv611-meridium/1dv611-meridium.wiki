@@ -1,4 +1,8 @@
-## Överblick (Test suit #)
+## Test Suite 1
+Baskrav Arkivering
+
+
+
 Info kolumnerna
 * Id: Testfall
 * Namn: Beskrivande namn
@@ -9,7 +13,7 @@ Info kolumnerna
 
 | Id | Namn |Krav| Datum | Status | Åtgärd |
 |----|------|----|-------|--------|--------|
-| 1  |[Testnamn](#test-1)|    |       |        |        |
+| 1  |[Arkiveringen resulterar i en komprimerad fil](#test-1)|[1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation)|       |        |        |
 |    |      |    |       |        |        |
 |    |      |    |       |        |        |
 
@@ -20,8 +24,8 @@ Info kolumnerna
 
 
 ### Test #1 
-**Testnamn**
-> Kort beskrivning
+**Arkiveringen resulterar i en komprimerad fil**
+> Göra en arkivering, filen blir nedladdningsbar via en länk som skickas via e-post samt via en lista på hemsidan. 
 
 * [Eventuell länk till Postman-test]()
 
