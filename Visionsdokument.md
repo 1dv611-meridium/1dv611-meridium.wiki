@@ -12,7 +12,7 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
 * Användargrupper: Meridiums kunder, från den offentliga sektorn. 
  
 # Baskrav
-1. Kund ska kunna arkivera sin webbplats
+1. Kund ska själv kunna arkivera sin webbplats
 2. Arkiveringen kan också ske genom schemaläggning
 3. Användarhantering
 4. Notifikationer
