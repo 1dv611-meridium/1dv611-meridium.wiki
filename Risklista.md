@@ -11,8 +11,7 @@
 |5|Kravändringar|Kraven kan ändras under projektets gång|Låg|Hög|
 |6|Tidsplanering|Allt från många röda dagar nu på våren till att projektet är under tidspress|Medel|Hög|
 |7|Kommunikation inom projektgruppen|Då man kan lätt missuppfatta eller är missnöjd med någon annans insats etc|Låg|Hög|
-
-//fixar inte implementationerna i tid
+|8|Deadline|Inte fixa implementationerna i tid|Låg|Hög|
 
 Spalterna "sannolikhet" och "konsekvens" i tabellerna ska berätta hur hög chans det är att risken kommer inträffa respektive hur stor konsekvens risken kommer att ge. Det finns tre alternativ låg, medel och hög. 
 
@@ -66,11 +65,18 @@ Planering, man vet vilka datum det är röda dagar. Därför har vi tillsammans 
 
 
 ### ID 7: Kommunikation inom gruppen
-* **Beskrivning:** Kanske en av de viktigaste faktorerna i ett projektarbete. Hela projektet påverkas av den interna kommunikationen. Om det är bra mellan medlemmarna blir det ett bra arbete och tvärtom. 
+* **Beskrivning:** Kanske en av de viktigaste faktorerna i ett projektarbete. Hela projektet påverkas av den interna kommunikationen. Om det är bra mellan medlemmarna blir det ett resultatet bra och tvärtom. 
 
 * **Lösning:**
-Var öppna och ärliga så man kan hjälpas åt om någon i gruppen har problem med något. Om det är något som behöver eller kan förbättras, så berättar man det. Då vi i gruppen känt varandra och gått i samma klass i knappt 2 år och nästan träffats varje dag känner vi varandra bra. På så sätt hoppar vi enkelt över FIRO-modellens alla faser. http://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/projektet/gruppdynamik/ 
+Var öppna och ärliga så man kan hjälpas åt om någon i gruppen har problem med något. Om det är något som behöver eller kan förbättras, så berättar man det. Då vi i gruppen känt varandra och gått i samma klass i knappt 2 år och nästan träffats varje dag. På så sätt hoppar vi enkelt över FIRO-modellens alla faser. http://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/projektet/gruppdynamik/ 
 
 * **Status:** Pågående under hela projektet
 
-Överlag // skriv lite översiktligt 
+### ID 8: Deadline
+* **Beskrivning:** Att gruppen inte kommer hinna leverera en applikation som uppfyller alla krav i kravspecifikation och backlog.
+
+* **Lösning:** Då gruppen jobbat på bra och hunnit en hel del betyder inte att vi kan gå hem bara för att man är klar just den här iterationen. Utan vi sitter som bestämt måndag, onsdag och torsdag 09-16 om inget annat sagts. Det är bättre att jobba på och i slutet få lite ledig tid än att skjuta på det och inse att slutleverans och rapport tog 10gr längre än väntat. 
+
+* **Status:** Pågående under hela projektet
+
+Överlag så går många risker hand-i-hand. Om man reser bort måste man meddela det till de andra medlemmarna och måste planera och samarbeta efter det. Nyckelord för att eliminera de mest konsekventa riskerna är: kommunikation och planering. 
