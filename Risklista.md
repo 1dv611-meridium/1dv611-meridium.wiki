@@ -68,7 +68,7 @@ Planering, man vet vilka datum det är röda dagar. Därför har vi tillsammans 
 * **Beskrivning:** Kanske en av de viktigaste faktorerna i ett projektarbete. Hela projektet påverkas av den interna kommunikationen. Om det är bra mellan medlemmarna blir det ett resultatet bra och tvärtom. 
 
 * **Lösning:**
-Var öppna och ärliga så man kan hjälpas åt om någon i gruppen har problem med något. Om det är något som behöver eller kan förbättras, så berättar man det. Då vi i gruppen känt varandra och gått i samma klass i knappt 2 år och nästan träffats varje dag. På så sätt hoppar vi enkelt över FIRO-modellens alla faser. http://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/projektet/gruppdynamik/ 
+Var öppna och ärliga så man kan hjälpas åt om någon i gruppen har problem med något. Om det är något som behöver eller kan förbättras, så berättar man det. Då vi i gruppen känt varandra och gått i samma klass i knappt 2 år och nästan träffats varje dag. På så sätt hoppar vi enkelt över FIRO-modellens alla faser. http://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/projektet/gruppdynamik/ Teoretiskt om vi inte skulle känt varandra men framförallt om det skulle vara ett riktigt projekt är ett alternativ att ha "konfliktkontrakt". Dvs. alla projektmedlemmar skriver på ett avtal som inkluderar uppförande, planerade träffar, komma i tid, kommunikation etc. 
 
 * **Status:** Pågående under hela projektet
 
