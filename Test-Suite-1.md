@@ -1,3 +1,4 @@
+
 ## Test Suite 1
 Baskrav Arkivering
 
@@ -11,35 +12,56 @@ Info kolumnerna
 
 | Id | Namn |Krav| Datum | Status | Åtgärd |
 |----|------|----|-------|--------|--------|
-| 1  |[Arkiveringen resulterar i en komprimerad fil](#test-1)|[1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation)|       |        |        |
-|    |      |    |       |        |        |
-|    |      |    |       |        |        |
+| 1  |[Komprimerad fil](#test-1)|[1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation)|       |        |        |
+| 2  |[Surfbar statisk kopia](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation)|       |        |        |
+|   |      |    |       |        |        |
 
 ---
 
-
 ### Test #1 
 **Arkiveringen resulterar i en komprimerad fil**
-> Göra en arkivering, filen blir nedladdningsbar via en länk som skickas via e-post samt via en lista på hemsidan. 
+> Göra en arkivering, filen blir nedladdningsbar via en länk som skickas via e-post samt via en länk i en lista på webbsidan. 
 
-* [Eventuell länk till Postman-test]()
 
-`Eventuell data som behövs i testet`
 ### Förkrav
 1. Besök webbtjänsten.
 2. Registrera en användare eller logga in.
 
 
 ### Instruktion
-1. Ange en url till en webbplats som skall arkiveras i fältet Huvuddomän.
-2. Lämna fälten Subdomän och Sidor att exkludera tomma, resten av inställningarna kan vara defaultvärden.
-3. Fältet E-post skall vara ifyllt med den e-postadressen du registrerade dig med.
-4. Klicka på knappen Arkivera.
+1. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän att arkivera_.
+2. Lämna fälten _Subdomän att arkivera_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara defaultvärden.
+3. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
+4. Klicka på knappen _Arkivera_.
 
 
 ### Förväntat resultat
-* Efter ett par minuter skall en e-post ha skickats med en fungerande nedladdninslänk.
-* Vid omladdning av sidan skall en fil visas i listan "Dina tidigare arkiveringar".
+* Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
+* Vid omladdning av webbsidan skall en ny fil visas i listan _Dina tidigare arkiveringar_.
+
+### Faktiskt resultat
+
+---
+### Test #2 
+**Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder**
+> Nedladdad zip-fil skall innehålla en vald hemsidas struktur och vara "surfbar", dvs alla lokala länkar, bilder och filer skall kunna nås i "offline-läge".
+
+
+### Förkrav
+1. [Test #1](#test-1)
+
+
+### Instruktion
+1. Ladda ner filen genom att trycka på nedladdningslänken i den mottagna e-posten eller genom länken i listan _Dina tidigare arkiveringar_.
+2. Packa upp filen till en ny mapp.
+3. Öppna mappen och klicka på startsidan (oftast index.html)
+
+
+### Förväntat resultat
+* Alla lokala länkar skall fungera lokalt (se adressfältet).
+* Bilder skall visas som på orginalsidan.
+* Eventuella filer skall gå att laddas ner.
+* Externa länkar skall gå till externa webbsidor (se adressfältet).
 
 ### Faktiskt resultat
 
