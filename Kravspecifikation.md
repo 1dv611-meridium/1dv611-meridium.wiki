@@ -1,7 +1,9 @@
 ## Inledning
 **Bakgrund**
 
-Meridium:)
+När Meridium arkiverar sina kunders webbplatser har de använt något som heter HTTrack. Arkiveringen innebär att Meridium manuellt går in och arkiverar kundens webbplats med en avtalad tidsintervall. Meridium vill därför göra en webbtjänst där schemaläggningen för arkivering sker automatiskt och bestäms utav kunden. 
+
+Webbtjänstens vision är att man ska kunna skapa en användare som kan logga in, autentisera att kunden äger webbplatsen, fylla i inställningar för just denna arkivering, välja vilket tidsintervall webbplatsen ska arkiveras. Samt genomföra arkiveringen på egen hand genom att skicka iväg formuläret.
 
 ### **Funktionella krav**
 
@@ -99,12 +101,11 @@ Projektet ska enligt LNU och vår handledare Tobias vara klart den .... och det 
 ### Roller och behörighet
 ||Administratör|Kund|
 |---|-----|-----|
-|**Arkivering**|||
-|Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras|||
-||||
-||||
-
-|**Användarkonto**|||
-|Skapa konto|x|x|
+|**Skapa konto**|x|x|
+|**Logga in**|x|x|
+|**Byta lösenord**|x|x|
+|**Logga ut**|x|x|
+|**Arkivera med standardinställningar**|x|x|
+|**Arkivera med avancerade inställningar**|x||
 ||||
 
