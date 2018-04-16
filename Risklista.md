@@ -2,16 +2,16 @@
 
 ## Riskspecifikationer
 
-|ID|Risk|Beskrivning|Sannolikhet|Konsekvens|
-|------|----|-------|--------|-----|
-|1|Sjukdom| Sjukdomar kan förekomma inom projektgruppen som kan förhindra att man lyckas med projektets uppgifter|Hög|Låg|
-|2|Datorfel|Då vi jobbar med datorer finns det en risk för att programvara krånglar eller inte funkar som det ska.|Hög|Låg|
-|3|Frånvarande|Folk i projektgruppen kommer vara bortresta under vissa iterationer som kan försvåra arbetet för de andra|Hög|Medel|
-|4|Kundkontakt|Kan vara miss i kommunikation mellan utvecklare och kund, eller att kunden inte svarar alls|Låg|Hög|
-|5|Kravändringar|Kraven kan ändras under projektets gång|Låg|Hög|
-|6|Tidsplanering|Allt från många röda dagar nu på våren till att projektet är under tidspress|Medel|Hög|
-|7|Kommunikation inom projektgruppen|Då man kan lätt missuppfatta eller är missnöjd med någon annans insats etc|Låg|Hög|
-|8|Deadline|Inte fixa implementationerna i tid|Låg|Hög|
+|ID|Risk|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
+|------|----|-------|--------|-----|----|
+|1|Sjukdom| Sjukdomar kan förekomma inom projektgruppen som kan förhindra att man lyckas med projektets uppgifter|Hög|Låg|Låg|
+|2|Datorfel|Då vi jobbar med datorer finns det en risk för att programvara krånglar eller inte funkar som det ska.|Hög|Låg|Låg|
+|3|Frånvarande|Folk i projektgruppen kommer vara bortresta under vissa iterationer som kan försvåra arbetet för de andra|Hög|Medel|Medel|
+|4|Kundkontakt|Kan vara miss i kommunikation mellan utvecklare och kund, eller att kunden inte svarar alls|Låg|Hög|Hög|
+|5|Kravändringar|Kraven kan ändras under projektets gång|Låg|Hög|Hög|
+|6|Tidsplanering|Allt från många röda dagar nu på våren till att projektet är under tidspress|Medel|Hög|Medel|
+|7|Kommunikation inom projektgruppen|Då man kan lätt missuppfatta eller är missnöjd med någon annans insats etc|Låg|Hög|Hög|
+|8|Deadline|Inte fixa implementationerna i tid|Låg|Hög|Hög|
 
 Spalterna "sannolikhet" och "konsekvens" berättar hur hög chans det är att risken kommer inträffa respektive hur stor konsekvens risken kommer att ge. Det finns tre alternativ låg, medel och hög. 
 
@@ -79,4 +79,4 @@ Var öppna och ärliga så man kan hjälpas åt om någon i gruppen har problem 
 
 * **Status:** Pågående under hela projektet
 
-Överlag så går många risker hand-i-hand. Om man reser bort måste man meddela det till de andra medlemmarna och måste planera och samarbeta efter det. Nyckelord för att eliminera de mest risker med de mest allvarliga konsekvenser är: kommunikation och planering. 
+Överlag så går många risker hand-i-hand. Om man reser bort måste man meddela det till de andra medlemmarna och måste planera och samarbeta efter det. Nyckelord för att eliminera de mest risker med de mest allvarliga konsekvenser är: kommunikation och planering. Samma gäller med prioriterings-spalten. 
