@@ -1,4 +1,5 @@
 
+
 ## Test Suite 1
 Baskrav Arkivering
 
@@ -12,7 +13,7 @@ Info kolumnerna
 
 | Id | Namn |Krav| Datum | Status | Åtgärd |
 |----|------|----|-------|--------|--------|
-| 1  |[Ange en URL för arkivering via ett webbgränssnitt](#test-1)|[1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
+| 1  |[Ange en URL för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 4.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
 | 2  |[Komprimerad fil](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|       |        |        |
 | 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|       |        |        |
 | 4  |[-](#test-4)|[1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||
@@ -23,7 +24,8 @@ Info kolumnerna
 
 ---
 ### Test #1
-**Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras**
+* **Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras**
+* **Som användare bli notifierad via email när en arkivering är färdig**
 > Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
 
 ### Förkrav
