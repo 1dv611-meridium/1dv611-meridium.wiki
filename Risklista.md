@@ -32,8 +32,8 @@ Ha senaste version och uppdateringar på all hårdvara och meddela när man pull
 
 * **Status:** Pågående under hela projektet
 
-### ID 3: Frånvarande, kan vara allt från bortrest, annat planerat, dubbelbokad till strömavbrott.
-* **Beskrivning:**
+### ID 3: Frånvarande
+* **Beskrivning:** Kan vara allt från bortrest, annat planerat, dubbelbokad till strömavbrott.
 
 * **Lösning:**
 Den i projektgruppen som ska vara frånvarande meddelar resterande i gruppen så tidigt som möjligt så de kan planera iterationerna utefter det planerar just den specifika iterationen. Grupparbetet ska inte påverkas i helhet bara för en person inte är närvarande under en iteration.
@@ -41,20 +41,20 @@ Den i projektgruppen som ska vara frånvarande meddelar resterande i gruppen så
 * **Status:** Pågående under hela projektet
 
 ### ID 4: Kundkontakt
-* **Beskrivning:** 
+* **Beskrivning:** Då det är kunden och dess kravspecifikation är det extremt viktigt att hålla god kontakt, om det är något som är oklart i kraven, om man ska göra en leverans av projektet, hur ofta, på vilket sätt, hur många fysiska träffar kommer det behövas etc.
 
 * **Lösning:**
-Ha jämn kontakt med kunden
+Ha jämn kontakt med kunden, vi har kontakt flera gånger i veckan med vår kund via vår gemensamma Slack-kanal. Vidare har vi tillsammans med Meridium bestämt fysiska träffar varannan vecka med ett demo som ska visas upp.
 
-* **Status:**
+* **Status:** Eliminerad.
 
 ### ID 5: Kravändringar
-* **Beskrivning:**
+* **Beskrivning:** Finns risk att kunden ändrar sina åsikter om vilka krav som ska uppfyllas och möjligen hur de ska uppfyllas också. Väldigt viktig då projektet jobbar emot just kravspecifikationen och om den ändras så är projektet "felaktigt" om projektgruppen inte blir informerade om detta. Därför är det viktigt att fråga kunden om det ser bra ut ex. vid leverans av demo. 
 
 * **Lösning:**
-Uppdatera kunden om projektets process
+Uppdatera kunden om projektets process rutinmässigt, varannan vecka i vårt fall. Då Meridium gjort kanban backlog med spalter såsom: Backlog --> Planned --> In Progress --> QA --> UAT --> Done flyttar vi issuesarna beroende vilken spalt den är i processen. Den här backlogen delas med Meridium och på så sätt kan de se vår process i nästan mikrosteg. Länk till backlogen: https://github.com/meridium/indigo-riot/projects/1 
 
-* **Status:**
+* **Status:** Eliminerad.
 
 ### ID 6: Tidsplanering
 * **Beskrivning:**
