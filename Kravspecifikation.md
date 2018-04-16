@@ -1,3 +1,8 @@
+## Inledning
+**Bakgrund**
+
+Meridium:)
+
 ### **Funktionella krav**
 
 | [Baskrav](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument#baskrav)      | Baskrav | ID  | Prio  | Status      | Beroenden                    | Test case |
@@ -36,4 +41,70 @@
 | Möjlighet att uppdatera kontoinformation                                                        | 3       | 3.6 | Låg   | Klart | 3.2                          |
 |                                                                                                 |         |     |       |             |                              |
 | **Arkivering**                                                                           |         | 3   |       |             |                              |
-| Verifiering av äganderätt av webbplats                                                          | 1       | 1.9 | Låg   | Ej påbörjad | 1.8, 3.2                     |
+| Verifiering av äganderätt av webbplats                                                          | 1       | 1.9 | Låg   | Ej påbörjad | 1.8, 3.2
+
+
+**Baskrav 1 - Arkivering**
+
+En användare ska kunna arkivera en eller webbplatser genom att fylla er arkiveringsformuläret.
+Arkiveringsformuläret innehåller input för följande:
+
+**Standardinställningar**
+* En huvuddomän att arkivera
+* En subdomän att arkivera
+* Sidor som ska exkluderas
+* Inställningar för robots.txt och meta-taggar
+* Sidstruktur (hur man vill att arkiveringsstrukturen ska se ut)
+
+**Avancerade inställningar**
+
+* Rådata
+
+Här kan man som användare välja om man ska ha standardinställningar eller avancerade inställningar. På standardinställningar får man val och fylla i vad man vill ha och inte. Det är en mall för folk som inte är så insatta. För den erfarne programmeraren kan man istället välja avancerade inställningar där man skickar in "rådata" som hen självmant väljer.
+
+* E-post 
+
+Man behöver fylla i e-post vare sig man väljer standardinställningar eller avancerade inställningar. 
+
+
+**Baskrav 2 - Schemaläggning**
+
+Användaren ska kunna schemalägga hur ofta arkiveringen av den valda webbplats ska ske.
+
+**Baskrav 3 - Användarhantering**
+
+Användaren ska kunna 
+* Skapa en användare
+* Logga in med den användaren
+* Ändra lösenord
+* Få ett återställningsmejl om man glömt lösenord
+
+**Baskrav 4 - Notifikationer**
+Användaren ska få ett mejl till den angivna e-post-adressen att arkivering av den valda webbplatsen är klar. 
+
+### Användarvänlighet
+
+Webbtjänsten ska vara så minimalistisk som möjligt och gränssnittet ska vara okomplicerad och enkel för användaren att förstå.
+
+### Stil
+Meridium har inga krav på stilmall eller liknande. Gruppen använder sig dock av css-ramverket Bulma.
+
+### Dokumentation
+Efter projektet ska Meridium enkelt kunna fortsätta underhålla webbtjänsten på egen hand och därför bör koden vara strukturerad, minimalisk och tydlig med kommentarer, block och namn som är relaterade till vad den gör.
+
+### Leveransvillkor
+Projektet ska enligt LNU och vår handledare Tobias vara klart den .... och det innebär att samma slutdatum gäller för slutleveransen till Meridium.
+
+
+### Roller och behörighet
+||Administratör|Kund|
+|---|-----|-----|
+|**Arkivering**|||
+|Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras|||
+||||
+||||
+
+|**Användarkonto**|||
+|Skapa konto|x|x|
+||||
+
