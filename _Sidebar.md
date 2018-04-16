@@ -13,7 +13,6 @@
 
 ## Testning
 * [Testplan mall](Testplan-mall)
-* [Testplan](Testplan)
 * [Testspecifikation](Testspecifikation)
 * [Test suite 1](Test-suite-1)
 ## Applikationen
