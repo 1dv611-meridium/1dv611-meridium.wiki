@@ -15,7 +15,6 @@
 | **Schemaläggning**                                                                              |         | 2   |       |             |                              |
 | Som användare av tjänsten kunna schemalägga sina arkiveringar                                   | 2       | 2.1 | Hög   | Ej påbörjad | 1.3, 1.8, 1.9, 3.2           |
 |                                                                                                 |         |     |       |             |                              |
-|                                                                                                 |         |     |       |             |                              |
 | **Notifikationer**                                                                              |         | 4   |       |             |                              |
 | Som användare bli notifierad via email när en arkivering är färdig                              | 4       | 4.1 | Medel | Klart       | 1.1, 1.2, 1.3, 1.8, 1.9, 3.2 |
 |                                                                                                 |         |     |       |             |                              |
@@ -35,5 +34,6 @@
 | Möjlighet att radera en användare                                                               | 3       | 3.4 | Låg   | Ej påbörjad | 3.2                          |
 | Möjlighet att skapa en användare                                                                | 3       | 3.5 | Medel | Klart    |                              |
 | Möjlighet att uppdatera kontoinformation                                                        | 3       | 3.6 | Låg   | Klart | 3.2                          |
+|                                                                                                 |         |     |       |             |                              |
 | **Arkivering**                                                                           |         | 3   |       |             |                              |
 | Verifiering av äganderätt av webbplats                                                          | 1       | 1.9 | Låg   | Ej påbörjad | 1.8, 3.2                     |
