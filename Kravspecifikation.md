@@ -1,7 +1,7 @@
 ### **Funktionella krav**
 
-| [Baskrav](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument#baskrav)      | Baskrav | ID  | Prio  | Status      | Beroenden                    |
-|-------------------------------------------------------------------------------------------------|---------|-----|-------|-------------|------------------------------|
+| [Baskrav](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument#baskrav)      | Baskrav | ID  | Prio  | Status      | Beroenden                    | Test case |
+|-------------------------------------------------------------------------------------------------|---------|-----|-------|-------------|------------------------------|----|
 | **Arkivering**                                                                                  |         | 1   |       |             |                              |
 | Arkiveringen resulterar i en komprimerad fil                                                    | 1       | 1.1 | Hög   | Klart       | 1.2, 1.8, 1.9, 3.2           |
 | Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder | 1       | 1.2 | Hög   | Klart       | 1.8, 1.9, 3.2                |
@@ -26,8 +26,8 @@
 ### **Kvalitétskrav**
 **Säkerhet**
 
-| [Baskrav](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument#baskrav)      | Baskrav | ID  | Prio  | Status      | Beroenden                    |
-|-------------------------------------------------------------------------------------------------|---------|-----|-------|-------------|------------------------------|
+| [Baskrav](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument#baskrav)      | Baskrav | ID  | Prio  | Status      | Beroenden                    | Test case |
+|-------------------------------------------------------------------------------------------------|---------|-----|-------|-------------|------------------------------|----|
 | **Användarhantering**                                                                           |         | 3   |       |             |                              |
 | Endast autentiserade användare ska ha åtkomst till sina egna arkiveringar inkl. historik        | 3       | 3.1 | Medel | Ej påbörjad | 3.2                          |
 | Möjlighet att logga in en användare                                                             | 3       | 3.2 | Medel | Påbörjad    |                              |
