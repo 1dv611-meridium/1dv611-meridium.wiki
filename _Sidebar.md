@@ -9,6 +9,7 @@
     * [Analys av iteration 1](Iteration-1)
     * [Analys av iteration 2](Iteration-2)
     * [Analys av iteration 3](Iteration-3)
+    * [Analys av iteration 4](Iteration-4)
 
 ## Testning
 * [Testplan mall](Testplan-mall)
