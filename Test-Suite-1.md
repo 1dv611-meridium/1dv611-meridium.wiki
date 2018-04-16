@@ -1,7 +1,3 @@
-
-
-## Test Suite 1
-
 Info om kolumnerna i tabellen nedan
 * Id: Testfall
 * Namn: Beskrivande namn
