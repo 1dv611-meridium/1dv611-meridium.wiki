@@ -1,5 +1,10 @@
 # Risklista för Meridium Indio Riot-projektet
 
+## Inledning 
+
+Överlag så går många risker hand-i-hand. Om man reser bort måste man meddela det till de andra medlemmarna och måste planera och samarbeta efter det. Nyckelord för att eliminera de mest risker med de mest allvarliga konsekvenser är: kommunikation och planering. Samma gäller med prioriterings-spalten. 
+
+
 ## Riskspecifikationer
 
 |ID|Risk|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
@@ -79,4 +84,3 @@ Var öppna och ärliga så man kan hjälpas åt om någon i gruppen har problem 
 
 * **Status:** Pågående under hela projektet
 
-Överlag så går många risker hand-i-hand. Om man reser bort måste man meddela det till de andra medlemmarna och måste planera och samarbeta efter det. Nyckelord för att eliminera de mest risker med de mest allvarliga konsekvenser är: kommunikation och planering. Samma gäller med prioriterings-spalten. 
