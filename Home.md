@@ -12,8 +12,7 @@
     * [Analys av iteration 4](Iteration-4)
 
 ## Testning
-* [Testplan mall](Testplan-mall)
-* [Testplan](Testplan)
+* [Testplan](Testplan-mall)
 * [Testspecifikation](Testspecifikation)
 
 ## Applikationen
