@@ -80,7 +80,7 @@ Tekniker som ska användas tar vi upp i vår [tekniska dokumentation](https://gi
 ## Tidsplan med milstolpar
 Gruppen jobbar i iterationer. Varje vecka är en iteration som börjar på måndag och slutar på fredag. Vi kommer att arbeta på campus måndag, onsdag och torsdag. Vi har även handledarmöten på måndagar med vår handledare Tobias för att göra avstämningar och eventuellt bolla idéer. 
 
-När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa hur långt, om vissa krav ska läggas på, ändras etc. Vi har ingen tidsplan med milstolpar av implementationen i dagsläget utan vi jobbar så långt vi hinner på två veckor och visar sedan upp det.
+När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa hur långt, om vissa krav ska läggas på, ändras etc. Vi följer kursens planering och milstolpar. 
 
 |Vecka|Fas|
 |----|-------|
