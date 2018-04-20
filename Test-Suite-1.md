@@ -20,8 +20,8 @@ Info om kolumnerna i tabellen nedan
 
 ---
 ### Test #1
-* **Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras**
-* **Som användare bli notifierad via email när en arkivering är färdig**
+**Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras**  
+**Som användare bli notifierad via email när en arkivering är färdig**
 > Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
 
 ### Förkrav
