@@ -14,7 +14,7 @@
 ## Testning
 * [Testplan mall](Testplan-mall)
 * [Testspecifikation](Testspecifikation)
-* [Test suite 1](Test-suite-1)
+* [Test suite 1](Test-Suite-1)
 ## Applikationen
 * [Källkod](https://github.com/1dv611-meridium/1dv611-meridium)
 * [Kravspecifikation](Kravspecifikation)
