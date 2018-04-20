@@ -1,4 +1,4 @@
-# Risklista för Meridium Indio Riot-projektet
+# Risklista för Meridium Indigo Riot-projektet
 
 ## Inledning 
 
