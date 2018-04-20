@@ -3,7 +3,7 @@ Info om kolumnerna i tabellen nedan
 * Id: Testfall
 * Namn: Beskrivande namn
 * Krav: Spårbarhet till vilket krav detta test tillhör
-* Typ av test: T.ex. Negativ/Explorativ/Stresstestning
+* Typ: Typ av test t.ex. Negativ/Explorativ/Stresstestning
 * Auto/Manuell: Om testet är ett automatiskt test eller kräver full interaktion från användaren
 * Datum: Datum då senaste testet gjordes
 * Status: Status senaste gången testen kördes
