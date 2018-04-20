@@ -1,3 +1,4 @@
+
 Info om kolumnerna i tabellen nedan
 * Id: Testfall
 * Namn: Beskrivande namn
