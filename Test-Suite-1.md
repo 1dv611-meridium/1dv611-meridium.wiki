@@ -19,7 +19,7 @@ Info om kolumnerna i tabellen nedan
 | 6  |Ladda ner tidigare arkiveringar[](#test-6)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||||
 | 7  |Kunna ange flera webbplatser för arkivering[](#test-7)|[1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||||
 | 8  |[Radera tidigare arkiveringar](#test-8)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||||
-
+| 9  |Verifiering av äganderätt av webbplats[](#test-9)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)||||||
 ---
 ### Test #1
 **Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras**  
