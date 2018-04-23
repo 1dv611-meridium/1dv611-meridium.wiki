@@ -117,6 +117,24 @@ På webbplatsens startsida (inloggad) finns det en lista över ens tidigare arki
 ### Faktiskt resultat
 
 ---
+### Test #7
+**Kunna ange flera webbplatser som skall arkiveras**
+> Detta och schemaläggningsfunktionen bygger på att man kan spara sina inställningar per arkivering, på så vis kunna ha flera olika startpunkter för arkivering.
+
+### Förkrav
+1. -
+
+
+### Instruktion
+1. -
+
+
+### Förväntat resultat
+* -
+
+### Faktiskt resultat
+
+---
 ### Test #8
 **Som användare av tjänsten kunna radera sina tidigare arkiveringar**
 > I listan _Dina tidigare arkiveringar_ innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
