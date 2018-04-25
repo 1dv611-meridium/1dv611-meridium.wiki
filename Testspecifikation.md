@@ -12,7 +12,7 @@ Utöver en körbar version av applikationen behövs
 |:--:|------|-------------|:------------------:|:---------:|
 | 1  | Arkivering | Tester kring arkivering och hantering av tidigare arkiveringar | [Krav 1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation) | [#1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1) |
 | 2  | Schemaläggning | Tester kring schemaläggning av arkiveringar | [Krav 2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation) | [#2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2) |
-| 3  | Användarhantering |             |                    |           |
+| 3  | Användarhantering | Tester kring registrera, logga in och andra användarspecifika uppgifter | [Krav 3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation) | [#3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3) |
 | 4  | Notifikationer |             |                    |           |
 | 5  | Övrigt |             |                    |           |
 
