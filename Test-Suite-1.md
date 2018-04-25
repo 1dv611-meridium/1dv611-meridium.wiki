@@ -28,8 +28,7 @@ Info om kolumnerna i tabellen nedan
 
 ### Förkrav
 1. Besök webbtjänsten.
-2. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
-3. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+2. Registrera en användare eller logga in.
 
 
 ### Instruktion
@@ -51,7 +50,7 @@ Info om kolumnerna i tabellen nedan
 > Arkiveringsfilen blir nedladdningsbar via en länk som skickas via e-post samt via en länk i en lista på webbsidan. 
 
 ### Förkrav
-1. [Arkivering Test #1 - Arkivering](#test-1)
+1. [Test #1](#test-1)
 
 ### Instruktion
 1. Ladda ner filen genom att trycka på nedladdningslänken i den mottagna e-posten eller genom länken i listan _Dina tidigare arkiveringar_.
@@ -67,7 +66,7 @@ Info om kolumnerna i tabellen nedan
 > Nedladdad zip-fil skall innehålla en vald hemsidas struktur och vara "surfbar", dvs alla lokala länkar, bilder och filer skall kunna nås i "offline-läge".
 
 ### Förkrav
-1. [Arkivering Test #2 - Arkiveringen resulterar i en komprimerad fil](#test-2)
+1. [Test #2](#test-2)
 
 ### Instruktion
 1. Packa upp filen till en ny mapp.
@@ -87,8 +86,8 @@ Info om kolumnerna i tabellen nedan
 > Subdomäner, sidor att exkludera, följa robots.txt, sidstruktur på den färdiga arkiveringen
 
 ### Förkrav
-1. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
-2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+1. Besök webbtjänsten.
+2. Registrera en användare eller logga in.
 
 ### Instruktion
 1. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän att arkivera_.
@@ -106,7 +105,7 @@ Som administratör skall man se filken _Avancerade inställningar_ där man kan 
 > Tidigare arkiveringar skall finnas tillgängliga att ladda ner genom en historik-del på hemsidan. 
 
 ### Förkrav
-1. [Arkivering Test #1 - Arkivering](#test-1)
+1. [Test #1](#test-1)
 
 ### Instruktion
 På webbplatsens startsida (inloggad) finns det en lista över ens tidigare arkiveringar.
@@ -141,7 +140,7 @@ På webbplatsens startsida (inloggad) finns det en lista över ens tidigare arki
 > I listan _Dina tidigare arkiveringar_ innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
 
 ### Förkrav
-1. [Arkivering Test #1 - Arkivering](#test-1)
+1. [Test #1](#test-1)
 2. Ladda om sidan efter slutförd arkivering för att bekräfta att en arkivering är gjord, se om listan _Dina tidigare arkiveringar_ har filer.
 
 ### Instruktion
