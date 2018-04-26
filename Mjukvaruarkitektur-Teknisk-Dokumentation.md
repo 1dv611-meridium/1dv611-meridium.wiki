@@ -1,10 +1,12 @@
 # Mjukvaruarkitektur/Teknisk Dokumentation
 
-I denna dokumentation kommer det gå att läsa hur vår applikation är uppbyggd och vilka typer av tekniker vi har valt att arbeta med när vi utvecklat vår applikation.
+I denna dokumentation kommer det gå att läsa hur vår applikation är uppbyggd och vilka tekniker vi har valt att arbeta med när vi utvecklat vår applikation.
 
 ## Vad kommer att byggas?
 
 Vi kommer att bygga en webbapplikation som är tillgänglig genom en webbläsare. Baskraven för applikationen är att det ska vara möjligt att arkivera, schemalägga arkivering, få notifikationer av arkivering samt användarhantering.
+
+Se [Projektplan](Projektplan) och [Visionsdokument](Visionsdokument) för mer information om bakgrund och baskrav.
 
 ## Vilka tekniker kommer att användas?
 
@@ -15,38 +17,53 @@ Vi ansåg också att det är viktigt att alla i gruppen hade erfarenhet av och k
 ### Klient
 
 * HTML
-* CSS
-* JavaScript - [LÄNK](https://github.com/1dv611-meridium/1dv611-meridium/blob/master/.eslintrc.json) till fil för hantering av kodstandard, kräver att tillägget ESLint installerat
-* Bulma - CSS-ramverk
+* CSS - CSS kommer att användas för att skapa utseendet på webbplatsen
+* Bulma - ramverk för CSS
+* JavaScript - JavaScript kommer att användas för att skapa viss front-end funktionalitet
 
 ### Server
 
-* Nodejs - plattform för att skapa backend
+* Raspberry Pi - utvecklingsserver och hårdvara som ska användas för att köra applikationen under utvecklingen
+* Linux - operativsystem för att köra applikationen
+* Nodejs - plattform för att skapa applikationen
+* Express - ramverk för att skapa applikationen
+* MondoDB - databas för att spara användare, arkiveringsinställningar och schemaläggningar
+* Handlebars - för att hantera och rendera vyer kommmer Handlebars att användas som "view engine". För att undivka att kod upprepas ska kod delas upp i partials.
+* Httrack - verktyg för att arkivera webbplatser
+
+### Övrigt
+
 * npm - pakethanterare för JavaScript
-* Express - ramverk för att skapa routes och API
-* MondoDB - databas
-* Handlebars - view engine
-* Httrack - verktyg för att arkivera webbsidor
+* Kodstandard - För att få en enhetligt kod används en kodstandard. [Denna fil](https://github.com/1dv611-meridium/1dv611-meridium/blob/master/.eslintrc.json) beskriver kodstandarden.
+* Git - för versionshantering av källkod kommer Git att användas
 
 ## Hur ska teknikerna användas för att lösa baskraven?
 
-### Arkivering
+### Arkivering av webbplats
 
-För att göra arkiveringen kommer verktyget Httrack att användas. Httrack är ett verktyg som arkiverar webbplatser och sparar statiska filer. Httrack finns tillgänglig till Windows, MacOS och Linux.
+För att göra arkiveringen kommer verktyget [Httrack](https://www.httrack.com/) att användas. Httrack finns tillgänglig till Windows, MacOS och Linux. Httrack har en mängd inställningsmöjligheter som gör det möjligt att anpassa hur arkiveringen ska ske och hur de resulterande statiska filerna ska vara strukturerade.
 
-Vi kommer att skapa ett webapi som kommer vara ett lager ovanför Httrack. Vår webbapplikation kommer att använda detta api för att göra arkiveringar. Vårt httrack-webapi kommer att skapas med hjälp av Express.
+Efter att ha experimenterat med Httrack kan vi konstatera att det är stor variation på storleken på de resulterande statiska filerna. Vår utvecklingsserver har 8 GB i lagringkapacitet vilket vi anser vara tillräckligt under utvecklingen av applikationen.
+
+Httrack kommer att installeras lokalt på vår utvecklingsserver. Genom Nodejs och [Child Processes](https://nodejs.org/api/child_process.html) är det sedan möjligt att kommunicera med Httrack. Vi kommer att bygga en "httrack-wrapper" som kommer vara ett gränssnitt som applikationen kan använda för att göra arkiveringar.
 
 ### Schemaläggning av arkivering
 
-Arkiveringar som ska vara schemalagda kommer att ha arkiveringstider sparade i vår databas. För att utföra en schemalagd arkivering kommer vår Express-server att i vissa intervaller kolla i databasen om det finns några arkiveringar som ska utföras och sedan kommunicera med httrack-api för att utföra arkiveringar.
+Arkiveringar som ska vara schemalagda kommer att ha arkiveringstider sparade i vår databas. För att utföra en schemalagd arkivering kommer vår Express-server att i vissa intervaller kolla i databasen om det finns några arkiveringar som ska utföras och sedan kommunicera med httrack-gränssnitt för att utföra arkiveringar.
 
-### Notifikationer
-
-När en arkivering är utförd ska en mejl-notifikation skickas. Det finns flera npm-paket som tillhandahåller denna funktionalitet.
+För att göra schemaläggningen har vi valt att använda npm-paketet [node-schedule](https://www.npmjs.com/package/node-schedule). Schemaläggning sker i intervallerna varje dag, varje vecka eller varje månad. Varje dag klockan 03.00 kommer applikationen utföra de arkiveringar som är schemalagda.
 
 ### Användarhantering
 
-Användarhantering kommer att ske genom att skapa routes i Express och spara användaruppgifter i databasen.
+I applikationen ska det vara möjligt att registrera och logga in en användare.
+
+När en användare registrerar sig på webbplatsen kommer användaruppgifter sparas i MongoDB.
+
+När en användare loggar in kommer sessionsdata om användaren sparas i en cookie på klienten. Denna cookie kommer sedan användas för att identifiera om användaren är inloggad eller ej. Npm-paketet [cookie-session](https://www.npmjs.com/package/cookie-session) kommer att användas för att hantera sessionen.
+
+### Notifikationer
+
+När en arkivering är utförd ska en mejl-notifikation skickas. För att skicka mejl kommer npm-paketet [nodemailer](https://www.npmjs.com/package/nodemailer) användas.
 
 ## Hur kommer jag igång med utvecklingsmiljön?
 
@@ -57,7 +74,3 @@ git clone https://github.com/1dv611-meridium/1dv611-meridium.git
 ```
 
 Följ sedan anvisningarna i README.md.
-
-## Versionshantering
-
-För versionshantering av källkod använder vi Git.
