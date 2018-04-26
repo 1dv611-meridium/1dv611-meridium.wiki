@@ -6,6 +6,8 @@ TODO: Beskriver allmänt vad som krävs för att genomföra olika systemtester, 
 Utöver en körbar version av applikationen behövs
 
 * [Postman](https://www.getpostman.com/) - Smidigt verktyg att göra API frågor med möjligheten att skapa tester.
+* [Postman test collection](https://github.com/1dv611-meridium/1dv611-meridium/blob/master/Arkivdium.postman_collection.json) - En kollektion av tester som kan köras igång snabbt och smidigt.  
+Minimal konfiguration krävs. Importera, redigera kollektionens variabler och kör igång!
 
 
 | Id | Namn | Beskrivning | Referens till krav | Test suit |
