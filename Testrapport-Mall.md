@@ -18,8 +18,8 @@ Status godkänd/icke godkänd
 * **Datum:** 2018-04-26 
 * **Systemversion:** -
 * **Test:** [Arkivering 1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)
-* **Status:** -
 * **Beskrivning av testmiljö:** -
+* **Status:** -
 * **Analys** -  
 (med en beskrivning av känslan av systemet, känns det stabilt, skakigt, vilka delar är bra, vad behöver förbätras.)
 
