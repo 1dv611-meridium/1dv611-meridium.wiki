@@ -13,7 +13,8 @@
     * [Analys av iteration 5](Iteration-5)
 
 ## Testning
-* [Testplan mall](Testplan-mall)
+* [Test Suite mall](Test-Suite-mall)
+* [Testrapport mall](Testrapport-mall)
 * [Testspecifikation](Testspecifikation)
 * [Test Suite 1 - Arkivering](Test-Suite-1)
 * [Test Suite 2 - Schemaläggning](Test-Suite-2)
