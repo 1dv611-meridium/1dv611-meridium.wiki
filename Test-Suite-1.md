@@ -4,27 +4,29 @@ Info om kolumnerna i tabellen nedan
 * Namn: Beskrivande namn
 * Krav: Spårbarhet till vilket krav detta test tillhör
 * Typ: Typ av test t.ex. Negativ/Explorativ/Stresstestning
-* Auto/Manuell: Om testet är ett automatiskt test eller kräver full interaktion från användaren
 * Datum: Datum då senaste testet gjordes
 * Status: Status senaste gången testen kördes
 * Åtgärd: Om testet ej gick igenom så skall en Issue skapas och länkas in här
 
-| Id | Namn | Krav | Typ av test | Auto/Manuell | Datum | Status | Åtgärd |
-|:--:|------|------|-------------|--------------|-------|--------|--------|
-| 1  |[Ange en URL för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 4.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||||
-| 2  |[Komprimerad fil](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||||
-| 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||||
-| 4  |[Ange särskilda inställningar per arkivering](#test-4)|[1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||||
-| 5  |Förhandsgranska arkiveringar[](#test-5)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||||
-| 6  |[Ladda ner tidigare arkiveringar](#test-6)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||||
-| 7  |Kunna ange flera webbplatser för arkivering[](#test-7)|[1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||||
-| 8  |[Radera tidigare arkiveringar](#test-8)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||||
-| 9  |Verifiering av äganderätt av webbplats[](#test-9)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)||||||
+| Id | Namn | Krav | Typ av test | Datum | Status | Åtgärd |
+|:--:|------|------|-------------|-------|--------|--------|
+| 1  |[Ange en URL för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 4.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 2  |[Komprimerad fil](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 4  |[Ange särskilda inställningar per arkivering](#test-4)|[1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 5  |Förhandsgranska arkiveringar[](#test-5)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 6  |[Ladda ner tidigare arkiveringar](#test-6)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 7  |Kunna ange flera webbplatser för arkivering[](#test-7)|[1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 8  |[Radera tidigare arkiveringar](#test-8)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 9  |Verifiering av äganderätt av webbplats[](#test-9)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)|||||
 ---
 ### Test #1
+Skapad: 2018-04-26  
+Uppdaterad: 2018-04-26  
 **Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras**  
 **Som användare bli notifierad via email när en arkivering är färdig**
 > Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
+
 
 ### Förkrav
 1. Besök webbtjänsten.
@@ -47,6 +49,8 @@ Info om kolumnerna i tabellen nedan
 
 ---
 ### Test #2
+Skapad: 2018-04-26  
+Uppdaterad: 2018-04-26  
 **Arkiveringen resulterar i en komprimerad fil**
 > Arkiveringsfilen blir nedladdningsbar via en länk som skickas via e-post samt via en länk i en lista på webbsidan. 
 
@@ -63,6 +67,8 @@ Info om kolumnerna i tabellen nedan
 
 ---
 ### Test #3 
+Skapad: 2018-04-26  
+Uppdaterad: 2018-04-26  
 **Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder**
 > Nedladdad zip-fil skall innehålla en vald hemsidas struktur och vara "surfbar", dvs alla lokala länkar, bilder och filer skall kunna nås i "offline-läge".
 
@@ -83,6 +89,8 @@ Info om kolumnerna i tabellen nedan
 
 ---
 ### Test #4
+Skapad: 2018-04-26  
+Uppdaterad: 2018-04-26  
 **Ange särskilda inställningar per arkivering**
 > Subdomäner, sidor att exkludera, följa robots.txt, sidstruktur på den färdiga arkiveringen
 
@@ -102,6 +110,8 @@ Som administratör skall man se filken _Avancerade inställningar_ där man kan 
 
 ---
 ### Test #6
+Skapad: 2018-04-26  
+Uppdaterad: 2018-04-26  
 **Ladda ner tidigare arkiveringar**
 > Tidigare arkiveringar skall finnas tillgängliga att ladda ner genom en historik-del på hemsidan. 
 
@@ -119,6 +129,8 @@ På webbplatsens startsida (inloggad) finns det en lista över ens tidigare arki
 
 ---
 ### Test #7
+Skapad: 2018-04-26  
+Uppdaterad: 2018-04-26  
 **Kunna ange flera webbplatser som skall arkiveras**
 > Detta och schemaläggningsfunktionen bygger på att man kan spara sina inställningar per arkivering, på så vis kunna ha flera olika startpunkter för arkivering.
 
@@ -137,6 +149,8 @@ På webbplatsens startsida (inloggad) finns det en lista över ens tidigare arki
 
 ---
 ### Test #8
+Skapad: 2018-04-26  
+Uppdaterad: 2018-04-26  
 **Som användare av tjänsten kunna radera sina tidigare arkiveringar**
 > I listan _Dina tidigare arkiveringar_ innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
 
