@@ -1,5 +1,4 @@
 TODO: Testspecifikationen bör innehålla en testplan där testverktyg och din strategi för hur applikationen testas gås igenom.     
-TODO: Beskriver allmänt vad som krävs för att genomföra olika systemtester, t.ex. installation/konfiguration av testmiljö.
 
 ## Installation och konfiguration av testmiljö
 
