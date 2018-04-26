@@ -4,24 +4,24 @@ Info kolumnerna
 * Namn: Beskrivande namn
 * Krav: Spårbarhet till vilket krav detta test tillhör
 * Typ: Typ av test t.ex. Negativ/Explorativ/Stresstestning
-* Auto/Manuell: Om testet är ett automatiskt test eller kräver full interaktion från användaren
 * Datum: Datum då senaste testet gjordes
 * Status: Status senaste gången testen kördes
 * Åtgärd: Om testet ej gick igenom så skall en Issue skapas och länkas in här
 
-| Id | Namn | Krav | Typ | Auto/Manuell | Datum | Status | Åtgärd |
-|:--:|------|------|-------------|--------------|-------|--------|--------|
-| 1  |[Testnamn](#test-1)|[Länk till krav]()|       |        |             |       |        |
-|    |      |    |       |        |             |       |        |        |
-|    |      |    |       |        |             |       |        |        |
+| Id | Namn | Krav | Typ | Datum | Status | Åtgärd |
+|:--:|------|------|-----|-------|--------|--------|
+| 1  |[Testnamn](#test-1)|[Länk till krav]()|       |        |             |       |
+|    |      |    |       |        |             |       |        |
+|    |      |    |       |        |             |       |        | 
 
 
 (Detta nedan är för varje testfall i test suiten.)
 
 ---
 
-
 ### Test #1 
+Skapad: 2018-04-26  
+Uppdaterad: 2018-04-26  
 **Testnamn**
 > Kort beskrivning
 
