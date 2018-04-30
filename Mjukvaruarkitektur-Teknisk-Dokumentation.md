@@ -17,18 +17,18 @@ Vi ansåg också att det är viktigt att alla i gruppen hade erfarenhet av och k
 ### Klient
 
 * HTML
-* CSS - CSS kommer att användas för att skapa utseendet på webbplatsen
+* CSS - används för att skapa struktur och utseendet på webbplatsen
 * Bulma - ramverk för CSS
-* JavaScript - JavaScript kommer att användas för att skapa viss front-end funktionalitet
+* JavaScript - används för att skapa viss front-end funktionalitet
 
 ### Server
 
 * Raspberry Pi - utvecklingsserver och hårdvara som ska användas för att köra applikationen under utvecklingen
-* Linux - operativsystem för att köra applikationen
+* Linux - operativsystem som körs på Raspberry Pi och används för att köra applikationen
 * Nodejs - plattform för att skapa applikationen
 * Express - ramverk för att skapa applikationen
-* MondoDB - databas för att spara användare, arkiveringsinställningar och schemaläggningar
-* Handlebars - för att hantera och rendera vyer kommmer Handlebars att användas som "view engine". För att undivka att kod upprepas ska kod delas upp i partials.
+* MondoDB - databas för att spara användarinformation, arkiveringsinställningar och schemaläggningar
+* Handlebars - används för att hantera och rendera vyer ("view engine"). För att undivka att kod upprepas ska kod delas upp i partials.
 * Httrack - verktyg för att arkivera webbplatser
 
 ### Övrigt
@@ -36,6 +36,12 @@ Vi ansåg också att det är viktigt att alla i gruppen hade erfarenhet av och k
 * npm - pakethanterare för JavaScript
 * Kodstandard - För att få en enhetligt kod används en kodstandard. [Denna fil](https://github.com/1dv611-meridium/1dv611-meridium/blob/master/.eslintrc.json) beskriver kodstandarden.
 * Git - för versionshantering av källkod kommer Git att användas
+
+### Varför valde vi Httrack?
+
+Som tidigare sagt har alla i gruppen tidigare erfarenhet av de tekniker vi valt. Att arkivera webbsidor är dock nytt för oss allihopa och ingen av oss har därför någon tidigare erfarenhet av arkiveringsverktyg. Vår kund har inget krav på vilket arkiveringsverktyg vi ska använda.
+
+Anledningen till att vi valde Httrack för att utföra arkiveringar är att det är det verktyg som vår kund använder sig av idag. Genom att använda Httrack kommer kunden därför ha en bättre förståelse för hur arkiveringen sker och vilka inställningsmöjligheter som finns. Att använda Httrack ger oss dessutom möjlighet att fråga vår kund om vi behöver hjälp angående Httrack.
 
 ## Hur ska teknikerna användas för att lösa baskraven?
 
