@@ -82,8 +82,8 @@ Användaren ska kunna schemalägga hur ofta arkiveringen av den valda webbplats 
 Användaren ska kunna 
 * Skapa en användare
 * Logga in med den användaren
-* Ändra lösenord
-* Få ett återställningsmejl om man glömt lösenord
+* Ändra lösenord (när man ändrar lösenord klickar man på min profil, skriver in sitt gamla och nya lösenord två gånger samt klicka på knappen uppdatera.
+* Få ett återställningsmejl om man glömt lösenord - klickar på "glömt lösenord?", skriver in din registrerade mejladress, får ett mejl med en återställningslänk, klickar på den (OBS! Endast individuell) fyller i nytt lösenord två gånger och sedan bekräftar det genom att klicka på "uppdatera".
 
 **Baskrav 4 - Notifikationer**
 
