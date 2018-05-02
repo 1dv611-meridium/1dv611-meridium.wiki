@@ -1,6 +1,6 @@
-# Mjukvaruarkitektur/Teknisk Dokumentation
+# Teknisk Dokumentation
 
-I denna dokumentation kommer det gå att läsa hur vår applikation är uppbyggd och vilka tekniker vi har valt att arbeta med när vi utvecklat vår applikation.
+I detta dokument går det att läsa vilka tekniker vi har valt att arbeta när vi utvecklat vår dokumentation.
 
 ## Vad kommer att byggas?
 
@@ -111,21 +111,3 @@ När en användare loggar in kommer sessionsdata om användaren sparas i en cook
 ### Baskrav #4: Notifikationer
 
 När en arkivering är utförd ska en mejl-notifikation skickas. För att skicka mejl kommer npm-paketet [nodemailer](https://www.npmjs.com/package/nodemailer) användas.
-
-## Flöden i applikationen
-
-### Huvudflöde
-
-Denna bild beskriver hur de olika subsystemen i applikationen kommunicerar med varandra.
-
-[[/images/flow.png|Huvudflöde]]
-
-## Hur kommer jag igång med utvecklingsmiljön?
-
-För att börja arbeta med applikationen lokalt på din dator går det att klona vårt git repo från Github.
-
-```
-git clone https://github.com/1dv611-meridium/1dv611-meridium.git
-```
-
-Följ sedan anvisningarna i README.md.

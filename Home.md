@@ -13,6 +13,7 @@
     * [Analys av iteration 5](Iteration-5)
     * [Analys av iteration 6](Iteration-6)
 
+
 ## Testning
 * [Test Suite mall](Test-Suite-mall)
 * [Testrapport mall](Testrapport-mall)
@@ -23,4 +24,5 @@
 ## Applikationen
 * [Källkod](https://github.com/1dv611-meridium/1dv611-meridium)
 * [Kravspecifikation](Kravspecifikation)
-* [Mjukvaruarkitektur/Teknisk dokumentation](Mjukvaruarkitektur-Teknisk-Dokumentation)
+* [Teknisk dokumentation](Teknisk-Dokumentation)
+* [Mjukvaruarkitektur](Mjukvaruarkitektur)
