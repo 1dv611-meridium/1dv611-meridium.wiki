@@ -28,7 +28,7 @@ Webcopy har svårt att ladda ner webbplatser som innehåller mycket Javascript. 
 
 # Teknik 
 Meridium satte inga krav på någon teknik förutom att det skulle vara en webbtjänst. 
-För att se våra tekniska val läs gärna vårt LÄNK TILL TEKNISK DOKUMENTATION!
+För att se vilka tekniska val vi gjorde, läs gärna vårt LÄNK TILL TEKNISK DOKUMENTATION!
 
 _Frida Melin, Robin Nowakowski, Simon Österdahl, Rosa Ekström & Alex Naga,
 **Linnéuniversitetet**_
