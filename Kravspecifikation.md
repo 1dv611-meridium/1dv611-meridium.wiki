@@ -13,15 +13,24 @@ Webbtjänstens vision är att man ska kunna skapa en användare som kan logga in
 | Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras            | 1       | 1.1 | Hög   | Klart       | 3.2                          |
 | Arkiveringen resulterar i en komprimerad fil                                                    | 1       | 1.2 | Hög   | Klart       | 1.2, 1.8, 1.9, 3.2           |
 | Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder | 1       | 1.3 | Hög   | Klart       | 1.8, 1.9, 3.2                |
-| Som användare av tjänsten kunna ange särskilda inställningar per arkivering                     | 1       | 1.4 | Hög   | Påbörjad    | 1.8, 1.9, 3.2                |
-| Som användare av tjänsten kunna förhandsgranska en arkivering direkt i tjänsten                 | 1       | 1.5 | Låg   |  Påbörjad | 1.1, 1.2, 3.2                |
-| Som användare av tjänsten kunna ladda hem tidigare arkiveringar                                 | 1       | 1.6 | Hög   | Påbörjad    | 1.1, 1.2, 3.2                |
-| Som användare av tjänsten kunna lägga till flera webbplatser som ska arkiveras                  | 1       | 1.7 | Medel | Påbörjad    | 1.3, 1.8, 1.9, 3.2           |
+| Som användare av tjänsten kunna ange särskilda inställningar per arkivering                     | 1       | 1.4 | Hög   | Klart    | 1.8, 1.9, 3.2                |
+| Som användare av tjänsten kunna förhandsgranska en arkivering direkt i tjänsten                 | 1       | 1.5 | Låg   | Klart | 1.1, 1.2, 3.2                |
+| Som användare av tjänsten kunna ladda hem tidigare arkiveringar                                 | 1       | 1.6 | Hög   | Klart    | 1.1, 1.2, 3.2                |
+| Som användare av tjänsten kunna lägga till flera webbplatser som ska arkiveras                  | 1       | 1.7 | Medel | Klart    | 1.3, 1.8, 1.9, 3.2           |
 | Som användare av tjänsten kunna radera tidigare arkiveringar                                    | 1       | 1.8 | Medel | Klart       | 3.2                          |
-|                                                                                                 |         |     |       |             |                              |
+| Verifiering av äganderätt av webbplats                                                          | 1       | 1.9 | Låg   | Ej påbörjad | 1.8, 3.2  
+|             |                              |
 | **Schemaläggning**                                                                              |         | 2   |       |             |                              |
 | Som användare av tjänsten kunna schemalägga sina arkiveringar                                   | 2       | 2.1 | Hög   | Ej påbörjad | 1.3, 1.8, 1.9, 3.2           |
-|                                                                                                 |         |     |       |             |                              |
+|                                                                                                 |         |     |  
+| **Användarhantering**                                                                           |         | 3   |       |             |                              |
+| Endast autentiserade användare ska ha åtkomst till sina egna arkiveringar inkl. historik        | 3       | 3.1 | Medel | Klart | 3.2                          |
+| Möjlighet att logga in en användare                                                             | 3       | 3.2 | Medel | Klart    |                              |
+| Möjlighet att logga ut en användare                                                             | 3       | 3.3 | Låg   | Klart | 3.2                          |
+| Möjlighet att radera en användare                                                               | 3       | 3.4 | Låg   | Ej påbörjad | 3.2                          |
+| Möjlighet att skapa en användare                                                                | 3       | 3.5 | Medel | Klart    |                              |
+| Möjlighet att uppdatera kontoinformation                                                        | 3       | 3.6 | Låg   | Klart | 3.2                          |
+|                                                                                                 |         |     |       |             |                              |     |             |                              |
 | **Notifikationer**                                                                              |         | 4   |       |             |                              |
 | Som användare bli notifierad via email när en arkivering är färdig                              | 4       | 4.1 | Medel | Klart       | 1.1, 1.2, 1.3, 1.8, 1.9, 3.2 |
 |                                                                                                 |         |     |       |             |                              |
@@ -30,21 +39,14 @@ Webbtjänstens vision är att man ska kunna skapa en användare som kan logga in
 
 
 ### **Kvalitétskrav**
-**Säkerhet**
 
-| [Baskrav](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument#baskrav)      | Baskrav | ID  | Prio  | Status      | Beroenden                    | Test case |
+|      | Baskrav | ID  | Prio  | Status      | Beroenden                    | Test case |
 |-------------------------------------------------------------------------------------------------|---------|-----|-------|-------------|------------------------------|----|
-| **Användarhantering**                                                                           |         | 3   |       |             |                              |
-| Endast autentiserade användare ska ha åtkomst till sina egna arkiveringar inkl. historik        | 3       | 3.1 | Medel | Ej påbörjad | 3.2                          |
-| Möjlighet att logga in en användare                                                             | 3       | 3.2 | Medel | Påbörjad    |                              |
-| Möjlighet att logga ut en användare                                                             | 3       | 3.3 | Låg   | Klart | 3.2                          |
-| Möjlighet att radera en användare                                                               | 3       | 3.4 | Låg   | Ej påbörjad | 3.2                          |
-| Möjlighet att skapa en användare                                                                | 3       | 3.5 | Medel | Klart    |                              |
-| Möjlighet att uppdatera kontoinformation                                                        | 3       | 3.6 | Låg   | Klart | 3.2                          |
-|                                                                                                 |         |     |       |             |                              |
-| **Arkivering**                                                                           |         | 3   |       |             |                              |
-| Verifiering av äganderätt av webbplats                                                          | 1       | 1.9 | Låg   | Ej påbörjad | 1.8, 3.2
-
+| **Design**                                                                                      |         | 6   |       |             |                              |
+| Enkel design                 | -       | 6.1 | Låg   | Påbörjad |                           |
+|             |                              |
+| **Tester**                                                                                      |         | 7   |       |             |                              |
+| Se till att det finns tester för alla usecases                  | -       | 7.1 | Låg   | Påbörjad |                          
 
 **Baskrav 1 - Arkivering**
 
@@ -62,7 +64,9 @@ Arkiveringsformuläret innehåller input för följande:
 
 * Rådata
 
-Här kan man som användare välja om man ska ha standardinställningar eller avancerade inställningar. På standardinställningar får man val och fylla i vad man vill ha och inte. Det är en mall för folk som inte är så insatta. För den erfarne programmeraren kan man istället välja avancerade inställningar där man skickar in "rådata" som hen självmant väljer.
+Här kan man som användare välja om man ska ha standardinställningar eller avancerade inställningar. På standardinställningar får man val och fylla i vad man vill ha och inte. Det är en mall för folk som inte är så insatta. För den erfarne programmeraren kan man istället välja avancerade inställningar där man skickar in "rådata" som hen självmant väljer. Senare är tanken att endast administratören ska kunna använda sig av rådata alternativet.
+
+**För båda**
 
 * E-post 
 
@@ -82,9 +86,10 @@ Användaren ska kunna
 * Få ett återställningsmejl om man glömt lösenord
 
 **Baskrav 4 - Notifikationer**
+
 Användaren ska få ett mejl till den angivna e-post-adressen att arkivering av den valda webbplatsen är klar. 
 
-### Användarvänlighet
+**ID 6 - Användarvänlighet**
 
 Webbtjänsten ska vara så minimalistisk som möjligt och gränssnittet ska vara okomplicerad och enkel för användaren att förstå.
 
