@@ -2,8 +2,8 @@
 
 # Meridium
 Företaget som vi arbetar tillsammans med heter Meridium och finns i Kalmar och Stockholm. Meridium skapar digitala tjänster åt sina kunder som främst finns i den offentliga sektorn.
- 
-[Läs mer!](https://www.meridium.se/)
+
+[Här kan du läsa mer!](https://www.meridium.se/)
 
 
 # Bakgrund och problembeskrivning
