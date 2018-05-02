@@ -112,6 +112,14 @@ När en användare loggar in kommer sessionsdata om användaren sparas i en cook
 
 När en arkivering är utförd ska en mejl-notifikation skickas. För att skicka mejl kommer npm-paketet [nodemailer](https://www.npmjs.com/package/nodemailer) användas.
 
+## Flöden i applikationen
+
+### Huvudflöde
+
+Denna bild beskriver hur de olika subsystemen i applikationen kommunicerar med varandra.
+
+[[/images/flow.png|Huvudflöde]]
+
 ## Hur kommer jag igång med utvecklingsmiljön?
 
 För att börja arbeta med applikationen lokalt på din dator går det att klona vårt git repo från Github.
