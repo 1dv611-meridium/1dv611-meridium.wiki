@@ -80,6 +80,8 @@ Som vi skrev ovan har alla i gruppen tidigare erfarenhet av de tekniker vi valt.
 
 Anledningen till att vi valde Httrack för att utföra arkiveringar är att det är det verktyg som vår kund använder sig av idag. Genom att använda Httrack kommer kunden därför ha en bättre förståelse för hur arkiveringen sker och vilka inställningsmöjligheter som finns. Att använda Httrack ger oss dessutom möjlighet att fråga vår kund om vi behöver hjälp angående Httrack.
 
+För att lära oss hur Httrack fungerar kommer vi att läsa dess [dokumentation](https://www.httrack.com/html/index.html) och utföra testarkiveringar.
+
 ## Hur ska teknikerna användas för att lösa baskraven?
 
 ### Baskrav #1: Arkivering av webbplats
