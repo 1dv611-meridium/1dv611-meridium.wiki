@@ -8,11 +8,7 @@ Vi kommer att bygga en webbapplikation som är tillgänglig genom en webbläsare
 
 Se [Projektplan](Projektplan) och [Visionsdokument](Visionsdokument) för mer information om bakgrund och baskrav.
 
-## Vilka tekniker kommer att användas?
-
-Vid val av teknik har vi utgått från baskraven och sett till att alla baskrav går att implementeras med våra teknikval. Vi anser alltså att samtliga baskrav är “arkitekturellt signifikanta”.
-
-Vi ansåg också att det är viktigt att alla i gruppen hade erfarenhet av och kände sig bekväma med de tekniker vi valde. Samtliga i gruppen har därför tidigare erfarenheter av de tekniker vi valt.
+## Vilka tekniker kommer att användas?.
 
 ### Klient
 
@@ -23,25 +19,44 @@ Vi ansåg också att det är viktigt att alla i gruppen hade erfarenhet av och k
 
 ### Server
 
-* Raspberry Pi - utvecklingsserver och hårdvara som ska användas för att köra applikationen under utvecklingen
-* Raspbian  
-Version: April 2018  
-Operativsystem som körs på Raspberry Pi och används för att köra applikationen
-* Nodejs - plattform för att skapa applikationen
-* Express - ramverk för att skapa applikationen
-* MondoDB - databas för att spara användarinformation, arkiveringsinställningar och schemaläggningar
+#### Raspberry Pi
+_Modell: Raspberry Pi 3 Model B_  
+Utvecklingsserver och hårdvara som ska användas för att köra och testa applikationen under utvecklingen.
+
+#### Raspbian
+_Version: April 2018_  
+Operativsystem till Raspberry Pi som används för att köra applikationen.
+
+#### Node.js
+_Version: 8.11.1_  
+Plattform för att skapa applikationen.
+
+#### Express
+_Version: ^4.16.3_  
+Ramverk för att skapa applikationen.
+
+#### MondoDB
+_Version: 3.6_  
+MongoDB kommer att användas som databas för att spara användarinformation, arkiveringsinställningar och schemaläggningar.
+
 * Handlebars - används för att hantera och rendera vyer ("view engine"). För att undivka att kod upprepas ska kod delas upp i partials.
 * Httrack - verktyg för att arkivera webbplatser
 
-### Övrigt
+### Övriga tekniker
 
-* npm - pakethanterare för JavaScript
+* npm - pakethanterare för JavaScript. Se package.json för en lista av alla paket som används i applikationen.
 * Kodstandard - För att få en enhetligt kod används en kodstandard. [Denna fil](https://github.com/1dv611-meridium/1dv611-meridium/blob/master/.eslintrc.json) beskriver kodstandarden.
 * Git - för versionshantering av källkod kommer Git att användas
 
+### Hur resonerade vi vid val av tekniker?
+
+Vår kund har inga krav på de tekniker som ska användas. Vid val av teknik har vi utgått från baskraven och sett till att alla baskrav går att implementeras med våra teknikval. Vi anser alltså att samtliga baskrav är “arkitekturellt signifikanta”.
+
+Vi ansåg också att det är viktigt att alla i gruppen hade erfarenhet av och kände sig bekväma med de tekniker vi valde. Samtliga i gruppen har därför tidigare erfarenheter av de tekniker vi valt
+
 ### Varför valde vi Httrack?
 
-Som tidigare sagt har alla i gruppen tidigare erfarenhet av de tekniker vi valt. Att arkivera webbsidor är dock nytt för oss allihopa och ingen av oss har därför någon tidigare erfarenhet av arkiveringsverktyg. Vår kund har inget krav på vilket arkiveringsverktyg vi ska använda.
+Som vi skrev ovan har alla i gruppen tidigare erfarenhet av de tekniker vi valt. Att arkivera webbsidor är dock nytt för oss allihopa och ingen av oss har därför någon tidigare erfarenhet av arkiveringsverktyg. Vår kund har inget krav på vilket arkiveringsverktyg vi ska använda.
 
 Anledningen till att vi valde Httrack för att utföra arkiveringar är att det är det verktyg som vår kund använder sig av idag. Genom att använda Httrack kommer kunden därför ha en bättre förståelse för hur arkiveringen sker och vilka inställningsmöjligheter som finns. Att använda Httrack ger oss dessutom möjlighet att fråga vår kund om vi behöver hjälp angående Httrack.
 
