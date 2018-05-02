@@ -21,8 +21,6 @@ Meridium, niklas@meridium.se
 
 Meridiums kunder har ofta krav på att på att säkerhetskopiera sina webbplatser. För att utföra detta använder Meridium på tredjepartsprodukt som heter HTTrack. Produkten skapar statiska html-filer av webbplatsen som sedan kan brännas på en DVD-skiva och skickas till kund. Meridium vill ha en egen applikation med samma funktionalitet. 
 
-
-
 #### Vem/vilka grupper av slutanvändare finns det?
 
 Meridiums kunder i den offentliga sektorn. 
@@ -53,7 +51,6 @@ Meridiums kunder i den offentliga sektorn.
 
 
 För att se mer specifik backlog https://github.com/meridium/indigo-riot/issues 
-
 
 
 #### Finns det liknande system som man kan jämföra med?
@@ -96,6 +93,8 @@ När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa
 |21|Transition||
 |22|Transition||
 |23|Avslut||
+
+### Arbetsrutiner
 
 ## Kommunikationsplan
 
