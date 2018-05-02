@@ -77,7 +77,7 @@ Tekniker som ska användas tar vi upp i vår [tekniska dokumentation](https://gi
 ## Tidsplan med milstolpar
 Gruppen jobbar i iterationer. Varje vecka är en iteration som börjar på måndag och slutar på fredag. Vi kommer att arbeta på campus måndag, onsdag och torsdag. Vi har även handledarmöten på måndagar med vår handledare Tobias för att göra avstämningar och eventuellt bolla idéer. 
 
-När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa hur långt vi kommit, om vissa krav ska läggas på, ändras eller liknande. Vi planerar att följa kursens milstolpar som ni ser här nedan. Vi har som mål att arbeta bort så mycket som möjligt varje vecka. Vi sätter upp mål varje dag, se gärna vår [tidsplan.](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE/edit#gid=0) Det kan då innebära att vi ligger före kursens planering. Tabellen nedan visar upp kursens tänkta planering i kolumnen "Fas" och vart vi egentligen ligger i kolumnen "Verklig fas". 
+När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa hur långt vi kommit, om vissa krav ska läggas på, ändras eller liknande. Vi planerar att följa kursens milstolpar som ni ser här nedan. Vi har som mål att arbeta bort så mycket som möjligt varje vecka, vi sätter därför upp nya mål varje dag, se gärna vår [tidsplan.](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE/edit#gid=0) Det kan då innebära att vi ligger före kursens planering. Tabellen nedan visar upp kursens tänkta planering i kolumnen "Fas" och vart vi egentligen ligger i kolumnen "Verklig fas". 
 
 |Vecka|Fas|Verklig fas|
 |----|-------|---------|
