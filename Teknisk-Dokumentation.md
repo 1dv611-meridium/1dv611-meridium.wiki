@@ -1,6 +1,6 @@
 # Teknisk Dokumentation
 
-I detta dokument går det att läsa vilka tekniker vi har valt att arbeta när vi utvecklat vår dokumentation.
+I detta dokument går det att läsa vilka tekniker vi har valt att arbeta med när vi utvecklat vår applikation.
 
 ## Vad kommer att byggas?
 
