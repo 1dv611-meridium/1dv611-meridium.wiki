@@ -20,8 +20,12 @@ Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För 
 # Baskrav
 1. Kund ska själv kunna arkivera sin webbplats
 2. Arkiveringen kan också ske genom schemaläggning
-3. Användarhantering
-4. Notifikationer
+3. Användarhantering*
+4. Notifikationer**
+
+*_I ett senare skede kommer Meridium vilja ta betalt av sina användare och då krävs det bland annat att man sparar användarnas uppgifter. Meridium kommer även vilja att användaren kan visa att det är den som "äger" webbsidan den ska arkivera. Därför har vi lagt in **Användarhantering **som ett baskrav. _
+
+**_Eftersom arkiveringarna går att schemalägga ska användaren på något sätt bli notifierad när en arkivering har skett._
 
 # Marknad
 
