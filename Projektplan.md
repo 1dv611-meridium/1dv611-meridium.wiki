@@ -94,7 +94,8 @@ När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa
 |22|Transition||
 |23|Avslut||
 
-### Arbetsrutiner
+#### Arbetsrutiner
+När vi i gruppen upptäcker buggar eller saker som vi glömt skapar vi en Issue. 
 
 ## Kommunikationsplan
 
