@@ -95,7 +95,7 @@ När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa
 |23|Avslut||
 
 #### Arbetsrutiner
-När vi i gruppen upptäcker buggar eller saker som vi glömt skapar vi en Issue. 
+När vi i gruppen upptäcker buggar eller saker som vi glömt skapar vi en Issue här på Github. Vill man börja arbeta med en issue tilldelar man den till sig, det eliminerar risken av att två gruppmedlemmar arbetar med samma issue. 
 
 ## Kommunikationsplan
 
