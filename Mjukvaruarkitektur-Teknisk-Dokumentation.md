@@ -8,7 +8,7 @@ Vi kommer att bygga en webbapplikation som är tillgänglig genom en webbläsare
 
 Se [Projektplan](Projektplan) och [Visionsdokument](Visionsdokument) för mer information om bakgrund och baskrav.
 
-## Vilka tekniker kommer att användas?.
+## Vilka tekniker kommer att användas?
 
 ### Klient
 
