@@ -24,7 +24,9 @@ Vi ansåg också att det är viktigt att alla i gruppen hade erfarenhet av och k
 ### Server
 
 * Raspberry Pi - utvecklingsserver och hårdvara som ska användas för att köra applikationen under utvecklingen
-* Raspbian - version April 2018 - operativsystem som körs på Raspberry Pi och används för att köra applikationen
+* Raspbian  
+Version: April 2018  
+Operativsystem som körs på Raspberry Pi och används för att köra applikationen
 * Nodejs - plattform för att skapa applikationen
 * Express - ramverk för att skapa applikationen
 * MondoDB - databas för att spara användarinformation, arkiveringsinställningar och schemaläggningar
