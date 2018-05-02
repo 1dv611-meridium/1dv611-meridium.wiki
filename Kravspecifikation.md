@@ -53,20 +53,20 @@ Webbtjänstens vision är att man ska kunna skapa en användare som kan logga in
 En användare ska kunna arkivera en eller webbplatser genom att fylla er arkiveringsformuläret.
 Arkiveringsformuläret innehåller input för följande:
 
-**Standardinställningar**
+*Standardinställningar*
 * En huvuddomän att arkivera
 * En subdomän att arkivera
 * Sidor som ska exkluderas
 * Inställningar för robots.txt och meta-taggar
 * Sidstruktur (hur man vill att arkiveringsstrukturen ska se ut)
 
-**Avancerade inställningar**
+*Avancerade inställningar*
 
 * Rådata
 
 Här kan man som användare välja om man ska ha standardinställningar eller avancerade inställningar. På standardinställningar får man val och fylla i vad man vill ha och inte. Det är en mall för folk som inte är så insatta. För den erfarne programmeraren kan man istället välja avancerade inställningar där man skickar in "rådata" som hen självmant väljer. Senare är tanken att endast administratören ska kunna använda sig av rådata alternativet.
 
-**För båda**
+*För båda*
 
 * E-post 
 
@@ -91,10 +91,7 @@ Användaren ska få ett mejl till den angivna e-post-adressen att arkivering av 
 
 **ID 6 - Användarvänlighet**
 
-Webbtjänsten ska vara så minimalistisk som möjligt och gränssnittet ska vara okomplicerad och enkel för användaren att förstå.
-
-### Stil
-Meridium har inga krav på stilmall eller liknande. Gruppen använder sig dock av css-ramverket Bulma.
+Webbtjänsten ska vara så minimalistisk som möjligt och gränssnittet ska vara okomplicerad och enkel för användaren att förstå. Meridium har inga krav på stilmall eller liknande. Gruppen använder sig dock av css-ramverket Bulma.
 
 ### Dokumentation
 Efter projektet ska Meridium enkelt kunna fortsätta underhålla webbtjänsten på egen hand och därför bör koden vara strukturerad, minimalisk och tydlig med kommentarer, block och namn som är relaterade till vad den gör.
