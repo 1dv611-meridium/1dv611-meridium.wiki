@@ -82,11 +82,11 @@ När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa
 |Vecka|Fas|Verklig fas|Kund|
 |----|-------|---------|---------|
 |12|Uppstart|Uppstart||
-|13|Inception|Inception + construction|Informationsmöte med kund|
+|13|Inception|Inception + construction|Informationsmöte|
 |14|Inception|Inception + construction||
-|15|Elaboration|Elaboration + construction|Leverans till kund|
+|15|Elaboration|Elaboration + construction|Leverans|
 |16|Elaboration|Elaboration + construction||
-|17|Elaboration|Elaboration + construction|Leverans till kund|
+|17|Elaboration|Elaboration + construction|Leverans|
 |18|Construction|Construction||
 |19|Construction|||
 |20|Construction|||
