@@ -79,20 +79,20 @@ Gruppen jobbar i iterationer. Varje vecka är en iteration som börjar på månd
 
 När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa hur långt vi kommit, om vissa krav ska läggas på, ändras eller liknande. Vi planerar att följa kursens milstolpar som ni ser här nedan. Vi har som mål att arbeta bort så mycket som möjligt varje vecka, vi sätter därför upp nya mål varje dag, se gärna vår [tidsplan.](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE/edit#gid=0) Det kan då innebära att vi ligger före kursens planering. Tabellen nedan visar upp kursens tänkta planering i kolumnen "Fas" och vart vi egentligen ligger i kolumnen "Verklig fas". 
 
-|Vecka|Fas|Verklig fas|
-|----|-------|---------|
-|12|Uppstart|Uppstart|
-|13|Inception|Inception + construction|
-|14|Inception|Inception + construction|
-|15|Elaboration|Elaboration + construction|
-|16|Elaboration|Elaboration + construction|
-|17|Elaboration|Elaboration + construction|
-|18|Construction|Construction|
-|19|Construction||
-|20|Construction||
-|21|Transition||
-|22|Transition||
-|23|Avslut||
+|Vecka|Fas|Verklig fas|Kund|
+|----|-------|---------|---------|
+|12|Uppstart|Uppstart||
+|13|Inception|Inception + construction|Informationsmöte med kund|
+|14|Inception|Inception + construction||
+|15|Elaboration|Elaboration + construction|Leverans till kund|
+|16|Elaboration|Elaboration + construction||
+|17|Elaboration|Elaboration + construction|Leverans till kund|
+|18|Construction|Construction||
+|19|Construction|||
+|20|Construction|||
+|21|Transition|||
+|22|Transition|||
+|23|Avslut|||
 
 #### Arbetsrutiner
 När vi i gruppen upptäcker buggar eller saker som vi glömt skapar vi en Issue [här](https://github.com/1dv611-meridium/1dv611-meridium/issues). Vill man börja arbeta med en issue tilldelar man den till sig, det eliminerar risken av att två gruppmedlemmar arbetar med samma issue. 
