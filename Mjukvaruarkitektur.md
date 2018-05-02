@@ -10,7 +10,7 @@ Vi har valt att arbeta med en MVC-liknande arkitektur. MVC ger en bra uppdelning
 
 ### Huvudflöde
 
-Denna bild beskriver hur de olika subsystemen i applikationen kommunicerar med varandra.
+Denna bild beskriver ett huvudflöde över hur de olika subsystemen i applikationen kommunicerar med varandra.
 
 [[/images/flow.png|Huvudflöde]]
 
