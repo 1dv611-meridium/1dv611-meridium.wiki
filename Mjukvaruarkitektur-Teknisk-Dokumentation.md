@@ -12,9 +12,11 @@ Se [Projektplan](Projektplan) och [Visionsdokument](Visionsdokument) för mer in
 
 ### Klient
 
-#### HTML5
+#### HTML
+_Version: HTML5_  
 
-#### CSS3
+#### CSS
+_Version: CSS3_  
 Används för att skapa struktur och utseendet på webbplatsen.
 
 #### Bulma
