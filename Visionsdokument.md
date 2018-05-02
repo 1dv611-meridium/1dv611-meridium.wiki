@@ -1,5 +1,10 @@
 [Meridium har godkänt detta visionsdokument (pdf)](files/MeridiumGodkant.pdf "MeridiumGodkant PDF")
 
+# Meridium
+Företaget som vi arbetar tillsammans med heter Meridium och finns i Kalmar och Stockholm. Meridium skapar digitala tjänster åt sina kunder som främst finns i den offentliga sektorn. 
+[Här är deras webbsida!](https://www.meridium.se/)
+
+
 # Bakgrund och problembeskrivning
 Meridiums kunder har ofta krav på att säkerhetskopiera sina webbplatser. För att utföra detta använder Meridium en tredjepartsprodukt som heter HTTrack. Produkten skapar statiska HTML-filer av webbplatsen som sedan kan brännas på en DVD-skiva och skickas till kund. 
 
