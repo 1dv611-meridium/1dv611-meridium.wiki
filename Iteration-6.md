@@ -20,7 +20,7 @@ Inför kommande iteration försöker vi även bestämma datum för möte med kun
 
 Något som inte heller blev av på grund av  klämdagar/röda dagar är handledarmötet. Tack vare att gruppen var bra på att kommunicera och resonera visste vi ändå vad som bör prioriteras.
 
-Vi har även lagt till vad som ska fokuseras på i tidsplanen. Till exempel i iteration 6 har vi lagt till en mening i mitten längst upp där det står "Mål: issues och dokumentation" vilket är huvudfokuset i iterationen. Kommande iterationer kommer se ungefär likadana förutom att dokumentation ersätts med rapportskrivning. 
+Vi har även lagt till vad som ska fokuseras på i tidsplanen. Till exempel i iteration 6 har vi lagt till en mening i mitten längst upp där det står "Mål: issues och dokumentation" vilket är huvudfokuset i iterationen. Kommande iterationer kommer se ungefär likadana förutom att dokumentation ersätts med rapportskrivning, testning och fortsatt refaktorisering. 
 
 Överlag så har gruppen fått mycket gjort trots att vi inte fått hela dagar då andra saker kommit i vägen. Det har varit effektivt arbete och bra kommunikation då vi alla sitter tillsammans. 
 
