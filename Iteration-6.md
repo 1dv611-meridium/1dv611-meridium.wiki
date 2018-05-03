@@ -1,3 +1,17 @@
+Iteration 6 har vi gjort följande:
+
+* Haft gruppmöten
+* Fått opponering på vår elaborationfas
+* Gjort opponering på en annan grupps elaborationfas
+* Förberett presentation av elaborationfas
+* Genomfört presentation av elaborationfas
+* Uppdaterat vår dokumentation efter opponeringen
+* Jobba med issues
+* Faktorisera all kod
+
+Nyckelorden för denna iteration är issues och dokumentation. I början av iterationen fick vi en opponering av vår egna dokumentation och mycket tid gick åt att fylla på dokumentationen. Övrig tid har gått åt att jobba med issues och förbereda presentation av elaboration-fasen i slutet av iterationen. Sedan har även gruppen refaktoriserat all kod i hela projektet för att alla ska vara med på vad som händer överallt. Men framförallt att vi använder samma syntaxes, skriver på samma sätt, strukturen etc.  
+
+
 Presentation
 
 https://docs.google.com/presentation/d/1YRsMQko5mlfGLlBEGetehV-HdrommHQ_JA4XdR9Ngdk/edit?usp=sharing
