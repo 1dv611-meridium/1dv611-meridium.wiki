@@ -18,6 +18,8 @@ Länk till alla issues https://github.com/1dv611-meridium/1dv611-meridium/issues
 För att utnyttja dagarna till fullo har vi även valt att jobba ons, tors, fre istället för mån, ons, tors då det inte längre passar alla. Andra faktorer såsom parallellkurs, jobb, röda dagar talade också för att byta måndag till torsdag.
 Inför kommande iteration försöker vi även bestämma datum för möte med kund + leverans. Då det är klämdagar nästkommande iteration ser det inte ut att vi kommer hitta ett datum både vi och vår kund kan så det kommer nog bli uppskjutet till iterationen efter.   
 
+Något som inte heller blev av på grund av  klämdagar/röda dagar är handledarmötet. Tack vare att gruppen var bra på att kommunicera och resonera visste vi ändå vad som bör prioriteras.
+
 Vi har även lagt till vad som ska fokuseras på i tidsplanen. Till exempel i iteration 6 har vi lagt till en mening i mitten längst upp där det står "Mål: issues och dokumentation" vilket är huvudfokuset i iterationen. Kommande iterationer kommer se ungefär likadana förutom att dokumentation ersätts med rapportskrivning. 
 
 Överlag så har gruppen fått mycket gjort trots att vi inte fått hela dagar då andra saker kommit i vägen. Det har varit effektivt arbete och bra kommunikation då vi alla sitter tillsammans. 
