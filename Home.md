@@ -12,6 +12,7 @@
     * [Analys av iteration 4](Iteration-4)
     * [Analys av iteration 5](Iteration-5)
     * [Analys av iteration 6](Iteration-6)
+    * [Analys av iteration 7](Iteration-7)
 
 
 ## Testning
