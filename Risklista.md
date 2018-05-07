@@ -1,3 +1,6 @@
+TODO
+* Lägg till tekniska risker
+
 # Risklista för Meridium Indigo Riot-projektet
 
 ## Inledning 
