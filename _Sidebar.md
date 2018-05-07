@@ -18,6 +18,11 @@
 ## Testning
 * [Test Suite mall](Test-Suite-mall)
 * [Testrapport mall](Testrapport-mall)
+* [Testrapport FRIDA]
+* [Testrapport SIMON]
+* [Testrapport ROSA]
+* [Testrapport ROBIN]
+* [Testrapport ALEX]
 * [Testspecifikation](Testspecifikation)
 * [Test Suite 1 - Arkivering](Test-Suite-1)
 * [Test Suite 2 - Schemaläggning](Test-Suite-2)
