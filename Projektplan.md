@@ -88,7 +88,7 @@ När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa
 |16|Elaboration|Elaboration + construction||
 |17|Elaboration|Elaboration + construction|Leverans|
 |18|Construction|Construction||
-|19|Construction|||
+|19|Construction|Construction||
 |20|Construction|||
 |21|Transition|||
 |22|Transition|||
