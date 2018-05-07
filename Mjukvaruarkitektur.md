@@ -1,3 +1,7 @@
+TODO
+* Förklara filstrukturen
+* Lägg till fler bilder för flöden
+
 # Mjukvaruarkitektur
 
 I detta dokument går det att läsa vilken arkitektur vi har valt att arbeta med, hur vår applikation är uppbyggd och hur våra subsystem i applikationen kommunicerar med varandra.
