@@ -23,9 +23,10 @@ Spalterna sannolikhet, konsekvens och prioritet berättar hur hög chans det är
 ## Tekniska riskspecifikationer
 |ID|Risk|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
 |------|----|-------|--------|-----|----|
-|9|Npm-paket| Ett npm paket vi inte har full koll över|Hög|Hög|Hög|
-|9|Npm-paket| Ett npm paket vi inte har full koll över|Hög|Hög|Hög|
-|9|Npm-paket| Ett npm paket vi inte har full koll över|Hög|Hög|Hög|
+|9|Npm-paket| Npm-paket vi inte har full koll över|Hög|Hög|Hög|
+|9.1|HTTrack| Ett npm-paket vi inte har full koll över|Hög|Hög|Hög|
+|9.2|Nodeschedule| Ett npm-paket vi inte har full koll över|Hög|Hög|Hög|
+|9.3|Nodemailer| Ett npm-paket vi inte har full koll över|Hög|Hög|Hög|
 
 
 ### ID 1: Sjukdom
@@ -98,6 +99,27 @@ Var öppna och ärliga så man kan hjälpas åt om någon i gruppen har problem 
 **Lösning:** Eliminera baskraven så tidigt som möjligt i arbetet (där npm-paketen ingår). 
 
 **Status:** Pågående under hela projektet.
+
+### ID 9.1: HTTrack
+* **Beskrivning:** Ett av de största riskerna i projektet. HTTrack byggs vår webbtjänst runt om. Det är det paketet som arkiverar. Vårt baskrav 1 handlar just om HTTrack och dess funktionalitet. Det mesta av hindret är överkommet men det är några saker som inte är eliminerad än.  
+
+**Lösning:** Eliminera baskravet så tidigt som möjligt i arbetet (där npm-paketet ingår). 
+
+**Status:** Pågående.
+
+### ID 9.2: Nodeschedule
+* **Beskrivning:** Ett av de största riskerna i projektet. Baskrav 2 är att kunna schemalägga arkiveringar. Nodeschedule är ett npm-paket som ser till att schemalägga arkiveringen vid begäran. 
+
+**Lösning:** Eliminera baskravet så tidigt som möjligt i arbetet (där npm-paketet ingår). 
+
+**Status:** Eliminerad.
+
+### ID 9.3: Nodemailer
+* **Beskrivning:** Ett av de största riskerna i projektet. När en arkivering skett ska ett mejl från servern skickas för att informera användaren. Nodemailer löser den funktionaliteten men som tidigare nämnt, ett npm-paket vi ej kan ha full kontroll över. 
+
+**Lösning:** Eliminera baskravet så tidigt som möjligt i arbetet (där npm-paketet ingår). 
+
+**Status:** Eliminerad.
 
 
 
