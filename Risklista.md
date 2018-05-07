@@ -7,33 +7,33 @@
 
 ## Riskspecifikationer
 
-Spalterna sannolikhet, konsekvens och prioritet berättar hur hög chans det är att risken kommer inträffa, hur stor konsekvens risken kommer att ge samt hur mycket det ska prioriteras. Det finns fem alternativ (1-5) där 1 är lägst och 5 är högst. Prioritetsspalten är ett resultat av sannolikhet och konsekvens. Prioritet = Sannolikhet * Konsekvens.
+Spalterna sannolikhet, konsekvens och prioritet berättar hur hög chans det är att risken kommer inträffa, hur stor konsekvens risken kommer att ge samt hur mycket det ska prioriteras. Det finns fem alternativ (1-5) där 1 är lägst och 5 är högst. Prioritetsspalten är ett resultat av sannolikhet och konsekvens. Prioritet = Sannolikhet och Konsekvens
 
 |ID|Risk|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
 |------|----|-------|--------|-----|----|
-|1|Sjukdom| Sjukdomar kan förekomma inom projektgruppen som kan förhindra att man lyckas med projektets uppgifter|Hög|Låg|Låg|
-|2|Datorfel|Då vi jobbar med datorer finns det en risk för att programvara krånglar eller inte funkar som det ska.|Hög|Låg|Låg|
-|3|Frånvarande|Folk i projektgruppen kommer vara bortresta under vissa iterationer som kan försvåra arbetet för de andra|Hög|Medel|Medel|
-|4|Kundkontakt|Kan vara miss i kommunikation mellan utvecklare och kund, eller att kunden inte svarar alls|Låg|Hög|Hög|
-|5|Kravändringar|Kraven kan ändras under projektets gång|Låg|Hög|Hög|
-|6|Tidsplanering|Allt från många röda dagar nu på våren till att projektet är under tidspress|Medel|Hög|Medel|
-|7|Kommunikation inom projektgruppen|Då man kan lätt missuppfatta eller är missnöjd med någon annans insats etc|Låg|Hög|Hög|
-|8|Deadline|Inte fixa implementationerna i tid|Låg|Hög|Hög|
+|1|Sjukdom| Sjukdomar kan förekomma inom projektgruppen som kan förhindra att man lyckas med projektets uppgifter|5|1|2|
+|2|Datorfel|Då vi jobbar med datorer finns det en risk för att programvara krånglar eller inte funkar som det ska.|5|3|4|
+|3|Frånvarande|Folk i projektgruppen kommer vara bortresta under vissa iterationer som kan försvåra arbetet för de andra|5|3|4|
+|4|Kundkontakt|Kan vara miss i kommunikation mellan utvecklare och kund, eller att kunden inte svarar alls|1|5|5|
+|5|Kravändringar|Kraven kan ändras under projektets gång|2|5|5|
+|6|Tidsplanering|Allt från många röda dagar nu på våren till att projektet är under tidspress|5|2|3|
+|7|Kommunikation inom projektgruppen|Då man kan lätt missuppfatta eller är missnöjd med någon annans insats etc|3|5|5|
+|8|Deadline|Inte fixa implementationerna i tid|1|4|4|
 
 ## Tekniska riskspecifikationer
 |ID|Risk|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
 |------|----|-------|--------|-----|----|
-|9|Npm-paket| Npm-paket vi inte har full koll över|Hög|Hög|Hög|
-|9.1|HTTrack| Ett npm-paket vi inte har full koll över|Hög|Hög|Hög|
-|9.2|Nodeschedule| Ett npm-paket vi inte har full koll över|Hög|Hög|Hög|
-|9.3|Nodemailer| Ett npm-paket vi inte har full koll över|Hög|Hög|Hög|
+|9|Npm-paket| Npm-paket vi inte har full koll över|1|5|5|
+|9.1|HTTrack| Ett npm-paket vi inte har full koll över|1|5|5|
+|9.2|Nodeschedule| Ett npm-paket vi inte har full koll över|1|5|5|
+|9.3|Nodemailer| Ett npm-paket vi inte har full koll över|1|5|5|
 
 
 ### ID 1: Sjukdom
 * **Beskrivning:** Under de 9 veckorna projektet ligger på är det inte konstigt att någon av projektmedlemmarna blir sjuk. Därför är sannolikheten mycket hög då man inte kan styra över sjukdomar. Men det kommer även bli en låg konsekvens då det finns 1 övriga medlemmar som inte är sjuka och kan hjälpas åt.
 
 * **Lösning:**
-Ha god planering från start och kommunicera trots att en medlem inte är på plats. 
+Ha god planering från start och kommunicera trots att en medlem inte är på plats. För att webbtjänsten ska funka när vi levererar slutprodukt måste man ha kontroll över npm-paketen därav 1 för sannolikhet.
 
 * **Bevakningsstrategi/ansvarig:** Den ansvariga är projektledaren i samtycke med resterande gruppmedlemmar. Det är dennes ansvar att se till att alla har uppgifter trots att man inte är fysiskt på plats. 
 
