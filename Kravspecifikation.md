@@ -5,6 +5,22 @@ När Meridium arkiverar sina kunders webbplatser har de använt något som heter
 
 Webbtjänstens vision är att man ska kunna skapa en användare som kan logga in, autentisera att kunden äger webbplatsen, fylla i inställningar för just denna arkivering, välja vilket tidsintervall webbplatsen ska arkiveras. Samt genomföra arkiveringen på egen hand genom att skicka iväg formuläret.
 
+### **Begränsningar**
+Vår kund Meridium gav oss fria händer hur vårt problem skulle lösas, därför har vi inga begränsningar inom språk, teknik, ramverk etc. Den enda begränsningarna som sätts är vad gruppen gemensamt kommer fram till. 
+
+### **Projektkrav**
+Finns inga krav på varken projektmodell eller struktur från kund. Men det finns krav från handledaren att följande ska finnas: 
+* Projektplan
+* Risklista
+* Iterationsplan
+* Vision 
+* Kravspecifikation
+* Mjukvaruarkitektur/ teknisk dokumentation 
+* Testspecifikation
+* Testrapport
+* Tidsrapport 
+
+
 ### **Funktionella krav**
 
 | [Baskrav](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument#baskrav)      | Baskrav | ID  | Prio  | Status      | Beroenden                    | Test case |
