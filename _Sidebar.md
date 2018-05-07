@@ -18,7 +18,7 @@
 ## Testning
 * [Test Suite mall](Test-Suite-mall)
 * [Testrapport mall](Testrapport-mall)
-* [Testrapport FRIDA]
+* [Testrapport FRIDA](Testrapport-FRIDA)
 * [Testrapport SIMON]
 * [Testrapport ROSA]
 * [Testrapport ROBIN]
