@@ -7,7 +7,7 @@
 
 ## Riskspecifikationer
 
-Spalterna sannolikhet, konsekvens och prioritet berättar hur hög chans det är att risken kommer inträffa, hur stor konsekvens risken kommer att ge samt hur mycket det ska prioriteras. Det finns tre alternativ låg, medel och hög. 
+Spalterna sannolikhet, konsekvens och prioritet berättar hur hög chans det är att risken kommer inträffa, hur stor konsekvens risken kommer att ge samt hur mycket det ska prioriteras. Det finns fem alternativ (1-5) där 1 är lägst och 5 är högst. Prioritetsspalten är ett resultat av sannolikhet och konsekvens. Prioritet = Sannolikhet * Konsekvens.
 
 |ID|Risk|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
 |------|----|-------|--------|-----|----|
@@ -36,6 +36,7 @@ Spalterna sannolikhet, konsekvens och prioritet berättar hur hög chans det är
 Ha god planering från start och kommunicera trots att en medlem inte är på plats. 
 
 * **Status:** Pågående under hela projektet
+
 
 ### ID 2: Datorfel
 * **Beskrivning:** Är allt från ouppdaterade paket, oinstallerade program, datorkrash, merge-konflikter, man jobbar på samma problem från olika datorer. Eftersom vi sitter 5 personer i samma projekt kan det lätt bli konflikter med uppdateringar, länkningar etc. Det händer dagligen att det kan uppstå någon konflikt så som när man ska hämta andras arbete. 
