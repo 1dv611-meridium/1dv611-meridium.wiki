@@ -39,6 +39,4 @@ Uppdaterad: 2018-04-26
 
 ### Förväntat resultat
 
-### Faktiskt resultat
-
 ---
