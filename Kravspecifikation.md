@@ -21,7 +21,7 @@ Webbtjänstens vision är att man ska kunna skapa en användare som kan logga in
 | Verifiering av äganderätt av webbplats                                                          | 1       | 1.9 | Låg   | Ej påbörjad | 1.8, 3.2  
 |             |                              |
 | **Schemaläggning**                                                                              |         | 2   |       |             |                              |
-| Som användare av tjänsten kunna schemalägga sina arkiveringar                                   | 2       | 2.1 | Hög   | Ej påbörjad | 1.3, 1.8, 1.9, 3.2           |
+| Som användare av tjänsten kunna schemalägga sina arkiveringar                                   | 2       | 2.1 | Hög   | Klart | 1.3, 1.8, 1.9, 3.2           |
 |                                                                                                 |         |     |  
 | **Användarhantering**                                                                           |         | 3   |       |             |                              |
 | Endast autentiserade användare ska ha åtkomst till sina egna arkiveringar inkl. historik        | 3       | 3.1 | Medel | Klart | 3.2                          |
