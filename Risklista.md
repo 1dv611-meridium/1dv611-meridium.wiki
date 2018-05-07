@@ -10,6 +10,8 @@ TODO
 
 ## Riskspecifikationer
 
+Spalterna sannolikhet, konsekvens och prioritet berättar hur hög chans det är att risken kommer inträffa, hur stor konsekvens risken kommer att ge samt hur mycket det ska prioriteras. Det finns tre alternativ låg, medel och hög. 
+
 |ID|Risk|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
 |------|----|-------|--------|-----|----|
 |1|Sjukdom| Sjukdomar kan förekomma inom projektgruppen som kan förhindra att man lyckas med projektets uppgifter|Hög|Låg|Låg|
@@ -21,7 +23,11 @@ TODO
 |7|Kommunikation inom projektgruppen|Då man kan lätt missuppfatta eller är missnöjd med någon annans insats etc|Låg|Hög|Hög|
 |8|Deadline|Inte fixa implementationerna i tid|Låg|Hög|Hög|
 
-Spalterna "sannolikhet" och "konsekvens" berättar hur hög chans det är att risken kommer inträffa respektive hur stor konsekvens risken kommer att ge. Det finns tre alternativ låg, medel och hög. 
+## Tekniska riskspecifikationer
+|ID|Risk|Beskrivning|Sannolikhet|Konsekvens|Prioritet|
+|------|----|-------|--------|-----|----|
+|9|Npm-paket| Ett npm paket vi inte har full koll över|Hög|Hög|Hög|
+
 
 ### ID 1: Sjukdom
 * **Beskrivning:** Under de 9 veckorna projektet ligger på är det inte konstigt att någon av projektmedlemmarna blir sjuk. Därför är sannolikheten mycket hög då man inte kan styra över sjukdomar. Men det kommer även bli en låg konsekvens då det finns 1 övriga medlemmar som inte är sjuka och kan hjälpas åt.
@@ -86,4 +92,43 @@ Var öppna och ärliga så man kan hjälpas åt om någon i gruppen har problem 
 * **Lösning:** Då gruppen jobbat på bra och hunnit en hel del betyder inte att vi kan gå hem bara för att man är klar just den här iterationen. Utan vi sitter som bestämt måndag, onsdag och torsdag 09-16 om inget annat sagts. Det är bättre att jobba på och i slutet få lite ledig tid än att skjuta på det och inse att slutleverans och rapport tog 10gr längre än väntat. 
 
 * **Status:** Pågående under hela projektet
+
+### ID 9: Npm-paket
+* **Beskrivning:** Npm-paket är något vi laddar ner som hjälper oss men som vi inte har 100% kontroll över. Därför kan det uppstå hinder då paketet inte beter sig som gruppen tänkt. Eller gör paketet det som gruppen tänkt men blockerar en annan funktionalitet. Om det uppstår problem med ett npm-paket vet man ofta inte exakt vad som är fel då man får funktionaliteten i ett paket. 
+
+Följande npm-paket har vi använt (27 st):
+*    "archiver": "^2.1.1",
+*    "bcrypt": "^1.0.3",
+*    "body-parser": "^1.18.2",
+*    "commander": "^2.15.1",
+*    "compression": "^1.7.2",
+*    "cookie-session": "^2.0.0-beta.3",
+*    "dayjs": "^1.5.16",
+*    "debug": "~2.6.9",
+*    "dotenv": "^5.0.1",
+*    "email-validator": "^1.2.3",
+*    "express": "^4.16.3",
+*    "express-handlebars": "^3.0.0",
+*    "fs-extra": "^5.0.0",
+*    "get-urls": "^7.2.0",
+*    "handlebars-helpers": "^0.10.0",
+*    "handlebars-paginate": "^0.1.0",
+*    "jsonwebtoken": "^8.2.0",
+*    "mongoose": "^5.0.16",
+*    "mongoose-paginate": "^5.0.3",
+*    "mongoose-timestamp": "^0.6.0",
+*    "morgan": "~1.9.0",
+*    "node-schedule": "^1.3.0",
+*    "nodemailer": "^4.6.4",
+*    "path": "^0.12.7",
+*    "prettysize": "^1.1.0",
+*    "request": "^2.85.0",
+*    "serve-favicon": "^2.5.0",
+*    "valid-url": "^1.0.9"
+
+**Lösning:** Eliminera baskraven så tidigt som möjligt i arbetet (där npm-paketen ingår). 
+
+**Status:** Pågående under hela projektet.
+
+
 
