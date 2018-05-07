@@ -46,8 +46,6 @@ Uppdaterad: 2018-04-26
 * Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
 * Vid omladdning av webbsidan skall en ny fil visas i listan _Dina tidigare arkiveringar_.
 
-### Faktiskt resultat
-
 ---
 ### Test #2
 Skapad: 2018-04-26  
@@ -63,8 +61,6 @@ Uppdaterad: 2018-04-26
 2. Bekräfta att det är en komprimerad fil.
 
 ### Förväntat resultat
-
-### Faktiskt resultat
 
 ---
 ### Test #3 
@@ -86,8 +82,6 @@ Uppdaterad: 2018-04-26
 * Eventuella filer skall gå att laddas ner.
 * Externa länkar skall gå till externa webbsidor (se adressfältet).
 
-### Faktiskt resultat
-
 ---
 ### Test #4
 Skapad: 2018-04-26  
@@ -107,7 +101,26 @@ Som administratör skall man se filken _Avancerade inställningar_ där man kan 
 
 ### Förväntat resultat
 
-### Faktiskt resultat
+---
+### Test #5
+Skapad: 2018-05-07  
+Uppdaterad: 2018-05-07
+**Kunna förhandsgranska en arkivering direkt i tjänsten**
+> Kunna surfa in på en "lättare" variant av hemsidan som arkiverades i tjänsten utan att ladda ner något.
+
+### Förkrav
+1. [Arkivering Test #1 - Arkivering](#test-1)
+
+### Instruktion
+1. Klicka på knappen _Mina arkiveringar_ i menyn.
+2. Dina tidigare gjorda arkiveringar listas.
+3. Klicka på knappen _förhandsgranska_.
+4. En ny flik öppnas där den arkiverade sidan visas. 
+
+### Förväntat resultat
+* Vissa stora bilder kan saknas för att spara utrymme på servern.
+* Externa CSS/JavaScript-filer saknas och därför kan sidan se lite annorlunda ut.
+* Det skall gå att navigera via interna länkar, externa länkar går till den externa webbplatsen.
 
 ---
 ### Test #6
@@ -126,8 +139,6 @@ På webbplatsens startsida (inloggad) finns det en lista över ens tidigare arki
 
 ### Förväntat resultat
 
-### Faktiskt resultat
-
 ---
 ### Test #7
 Skapad: 2018-04-26  
@@ -145,8 +156,6 @@ Uppdaterad: 2018-04-26
 
 ### Förväntat resultat
 * -
-
-### Faktiskt resultat
 
 ---
 ### Test #8
@@ -167,7 +176,6 @@ Uppdaterad: 2018-04-26
 * Popuprutan stängs ner och filen försvinner från listan.
 * Ladda om sidan för att bekräfta att filen är raderad.
 
-### Faktiskt resultat
 
 ---
 
