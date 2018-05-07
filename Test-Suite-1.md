@@ -1,3 +1,4 @@
+
 # Arkivering
 Info om kolumnerna i tabellen nedan
 * Id: Testfall
@@ -15,11 +16,12 @@ Info om kolumnerna i tabellen nedan
 | 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 4  |[Ange särskilda inställningar per arkivering](#test-4)|[1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||Issue [#2](https://github.com/1dv611-meridium/1dv611-meridium/issues/2) [#15](https://github.com/1dv611-meridium/1dv611-meridium/issues/15) [#30](https://github.com/1dv611-meridium/1dv611-meridium/issues/30)|
 | 5  |[Förhandsgranska arkiveringar](#test-5)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||Issue [#6](https://github.com/1dv611-meridium/1dv611-meridium/issues/6)|
-| 6  |[Ladda ner tidigare arkiveringar](#test-6)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 7  |Kunna ange flera webbplatser för arkivering[](#test-7)|[1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 8  |[Radera tidigare arkiveringar](#test-8)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||Issue [#6](https://github.com/1dv611-meridium/1dv611-meridium/issues/6)|
-| 9  |Verifiering av äganderätt av webbplats[](#test-9)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)|||||
-| 10 |Lista tidigare arkiveringar[](#test-10)||||||
+| 6  |[Kunna ange flera webbplatser för arkivering](#test-6)|[1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 7 |[Lista tidigare arkiveringar](#test-7)||||||
+| 8  |[Ladda ner tidigare arkiveringar](#test-8)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 9  |[Radera tidigare arkiveringar](#test-9)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||Issue [#6](https://github.com/1dv611-meridium/1dv611-meridium/issues/6)|
+| 10  |Verifiering av äganderätt av webbplats[](#test-10)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)|||||
+
 ---
 ### Test #1
 Skapad: 2018-04-26  
@@ -28,12 +30,9 @@ Uppdaterad: 2018-04-26
 **Som användare bli notifierad via email när en arkivering är färdig**
 > Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
 
-
 ### Förkrav
-1. Besök webbtjänsten.
-2. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
-3. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
-
+1. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
+2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
 1. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän att arkivera_.
@@ -41,9 +40,8 @@ Uppdaterad: 2018-04-26
 3. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
 4. Klicka på knappen _Arkivera_.
 
-
 ### Förväntat resultat
-* En notifikation som indikerar att en arkivering är startad.
+* En notifikation som indikerar att en arkivering är **startad**.
 * Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
 * Vid omladdning av webbsidan skall en ny fil visas i listan _Dina tidigare arkiveringar_.
 
@@ -126,6 +124,46 @@ Uppdaterad: 2018-05-07
 ---
 ### Test #6
 Skapad: 2018-04-26  
+Uppdaterad: 2018-05-07 
+**Kunna ange flera webbplatser som skall arkiveras**
+> Detta och schemaläggningsfunktionen bygger på att man kan spara sina inställningar per arkivering, på så vis kunna ha flera olika startpunkter för arkivering.
+
+### Förkrav
+1. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
+2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+
+### Instruktion
+1. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän att arkivera_.
+2. Lämna fälten _Subdomän att arkivera_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara de förinställda värdena.
+3. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
+4. Klicka på knappen _Spara_.
+
+### Förväntat resultat
+* En notifikation som indikerar att en arkivering är **sparad**.
+* I menyn _Mina schemaläggningar_ listas dina sparade webbplatser.
+
+---
+### Test #7
+Skapad: 2018-05-07
+Uppdaterad: 2018-05-07 
+**Lista tidigare arkiveringar**
+> I listan _Dina tidigare arkiveringar_ innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
+
+### Förkrav
+1. [Arkivering Test #1 - Arkivering](#test-1)
+2. Ladda om sidan efter slutförd arkivering för att bekräfta att en arkivering är gjord, se om listan _Dina tidigare arkiveringar_ har filer.
+
+### Instruktion
+1. I listan _Dina tidigare arkiveringar_, klicka på ikonen X för att radera ett arkiv.
+2. Klicka på knappen _Radera_ i popuprutan.
+
+### Förväntat resultat
+* Popuprutan stängs ner och filen försvinner från listan.
+* Ladda om sidan för att bekräfta att filen är raderad.
+
+---
+### Test #8
+Skapad: 2018-04-26  
 Uppdaterad: 2018-04-26  
 **Ladda ner tidigare arkiveringar**
 > Tidigare arkiveringar skall finnas tillgängliga att ladda ner genom en historik-del på hemsidan. 
@@ -141,25 +179,7 @@ På webbplatsens startsida (inloggad) finns det en lista över ens tidigare arki
 ### Förväntat resultat
 
 ---
-### Test #7
-Skapad: 2018-04-26  
-Uppdaterad: 2018-04-26  
-**Kunna ange flera webbplatser som skall arkiveras**
-> Detta och schemaläggningsfunktionen bygger på att man kan spara sina inställningar per arkivering, på så vis kunna ha flera olika startpunkter för arkivering.
-
-### Förkrav
-1. -
-
-
-### Instruktion
-1. -
-
-
-### Förväntat resultat
-* -
-
----
-### Test #8
+### Test #9
 Skapad: 2018-04-26  
 Uppdaterad: 2018-04-26  
 **Som användare av tjänsten kunna radera sina tidigare arkiveringar**
@@ -177,6 +197,21 @@ Uppdaterad: 2018-04-26
 * Popuprutan stängs ner och filen försvinner från listan.
 * Ladda om sidan för att bekräfta att filen är raderad.
 
+---
+### Test #10
+Skapad: 2018-05-07
+Uppdaterad: 2018-05-07  
+**Verifiering av äganderätt av webbplats**
+> För säkerhet skall man kunna visa att man "äger" webbplatsen man vill arkivera. Detta görs genom en fil som läggs i webbplatsens
+
+### Förkrav
+1. 
+
+### Instruktion
+1. 
+
+### Förväntat resultat
+* 
 
 ---
 
