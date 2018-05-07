@@ -18,14 +18,14 @@ Info om kolumnerna i tabellen nedan
 | 5  |[Förhandsgranska arkiveringar](#test-5)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||Issue [#6](https://github.com/1dv611-meridium/1dv611-meridium/issues/6)|
 | 6  |[Kunna ange flera webbplatser för arkivering](#test-6)|[1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 7 |[Lista tidigare arkiveringar](#test-7)||||||
-| 8  |[Ladda ner tidigare arkiveringar](#test-8)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 8 |[Ladda ner tidigare arkiveringar](#test-8)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 9  |[Radera tidigare arkiveringar](#test-9)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||Issue [#6](https://github.com/1dv611-meridium/1dv611-meridium/issues/6)|
-| 10  |Verifiering av äganderätt av webbplats[](#test-10)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)|||||
-
+| 10 |Verifiering av äganderätt av webbplats[](#test-10)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)|||||
+| 11 |Avancerad arkivering[](#test-11)||||||
 ---
 ### Test #1
 Skapad: 2018-04-26  
-Uppdaterad: 2018-04-26  
+Uppdaterad: 2018-05-07 
 **Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras**  
 **Som användare bli notifierad via email när en arkivering är färdig**
 > Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
@@ -35,20 +35,21 @@ Uppdaterad: 2018-04-26
 2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
-1. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän att arkivera_.
-2. Lämna fälten _Subdomän att arkivera_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara de förinställda värdena.
-3. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
-4. Klicka på knappen _Arkivera_.
+1. Klicka på menyn _Arkivera_.
+2. Konfirmera att fliken _Inställningar_ och inte _Avancerade inställningar_ är vald.
+3. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän_.
+4. Lämna fälten _Subdomäner_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara de förinställda värdena.
+5. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
+6. Klicka på knappen _Arkivera_.
 
 ### Förväntat resultat
 * En notifikation som indikerar att en arkivering är **startad**.
 * Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
-* Vid omladdning av webbsidan skall en ny fil visas i listan _Dina tidigare arkiveringar_.
 
 ---
 ### Test #2
 Skapad: 2018-04-26  
-Uppdaterad: 2018-04-26  
+Uppdaterad: 2018-05-07
 **Arkiveringen resulterar i en komprimerad fil**
 > Arkiveringsfilen blir nedladdningsbar via en länk som skickas via e-post samt via en länk i en lista på webbsidan. 
 
@@ -56,15 +57,14 @@ Uppdaterad: 2018-04-26
 1. [Arkivering Test #1 - Arkivering](#test-1)
 
 ### Instruktion
-1. Ladda ner filen genom att trycka på nedladdningslänken i den mottagna e-posten eller genom länken i listan _Dina tidigare arkiveringar_.
-2. Bekräfta att det är en komprimerad fil.
+1. Ladda ner filen genom att trycka på nedladdningslänken i den mottagna e-posten.
 
 ### Förväntat resultat
-
+* Nedladdning av en komprimerad fil startas.
 ---
 ### Test #3 
 Skapad: 2018-04-26  
-Uppdaterad: 2018-04-26  
+Uppdaterad: 2018-05-07 
 **Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder**
 > Nedladdad zip-fil skall innehålla en vald hemsidas struktur och vara "surfbar", dvs alla lokala länkar, bilder och filer skall kunna nås i "offline-läge".
 
@@ -84,7 +84,7 @@ Uppdaterad: 2018-04-26
 ---
 ### Test #4
 Skapad: 2018-04-26  
-Uppdaterad: 2018-04-26  
+Uppdaterad: 2018-05-07
 **Ange särskilda inställningar per arkivering**
 > Subdomäner, sidor att exkludera, följa robots.txt, sidstruktur på den färdiga arkiveringen
 
@@ -93,13 +93,13 @@ Uppdaterad: 2018-04-26
 2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
-1. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän att arkivera_.
-2. Resterande fält är till för att göra egna inställningar.
-
-Som administratör skall man se filken _Avancerade inställningar_ där man kan skriva avancerade kommandon som skickas direkt till HTTrack.
+1. Ange en webbadress till en webbplats som skall arkiveras i fältet _Huvuddomän_.
+2. Resterande fält är till för att göra egna inställningar. Dokumentera vilka inställningar som görs för eventuell felsökning.
+3. Tryck på knappen _Arkivera_.
 
 ### Förväntat resultat
-
+* En notifikation som indikerar att en arkivering är **startad**.
+* Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
 ---
 ### Test #5
 Skapad: 2018-05-07  
@@ -117,9 +117,12 @@ Uppdaterad: 2018-05-07
 4. En ny flik öppnas där den arkiverade sidan visas. 
 
 ### Förväntat resultat
-* Vissa stora bilder kan saknas för att spara utrymme på servern.
+* Stora bilder kan saknas för att spara utrymme på servern.
+* Eventuella nedladdningsbara filer finns ej med.
 * Externa CSS/JavaScript-filer saknas och därför kan sidan se lite annorlunda ut.
-* Det skall gå att navigera via interna länkar, externa länkar går till den externa webbplatsen.
+* Det skall gå att navigera via lokala länkar (se adressfältet).
+* Externa länkar går till den externa webbplatsen (se adressfältet).
+* Alla lokala länkar skall fungera lokalt (se adressfältet).
 
 ---
 ### Test #6
@@ -133,8 +136,8 @@ Uppdaterad: 2018-05-07
 2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
-1. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän att arkivera_.
-2. Lämna fälten _Subdomän att arkivera_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara de förinställda värdena.
+1. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän_.
+2. Lämna fälten _Subdomäner_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara de förinställda värdena.
 3. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
 4. Klicka på knappen _Spara_.
 
@@ -147,54 +150,56 @@ Uppdaterad: 2018-05-07
 Skapad: 2018-05-07
 Uppdaterad: 2018-05-07 
 **Lista tidigare arkiveringar**
-> I listan _Dina tidigare arkiveringar_ innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
+> I menyn _Mina arkiveringar_ listas användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
 
 ### Förkrav
 1. [Arkivering Test #1 - Arkivering](#test-1)
-2. Ladda om sidan efter slutförd arkivering för att bekräfta att en arkivering är gjord, se om listan _Dina tidigare arkiveringar_ har filer.
+
 
 ### Instruktion
-1. I listan _Dina tidigare arkiveringar_, klicka på ikonen X för att radera ett arkiv.
-2. Klicka på knappen _Radera_ i popuprutan.
+1. Ladda om sidan efter slutförd arkivering (t.ex. efter en e-post bekräftelse) för att bekräfta att en arkivering är gjord, se om tabellen i menyn _Mina arkiveringar_ har filer.
 
 ### Förväntat resultat
-* Popuprutan stängs ner och filen försvinner från listan.
-* Ladda om sidan för att bekräfta att filen är raderad.
+* Den gjorda arkiveringen (med eventuellt tidigare gjorda arkiveringar) listas.
 
 ---
 ### Test #8
 Skapad: 2018-04-26  
-Uppdaterad: 2018-04-26  
+Uppdaterad: 2018-05-07
 **Ladda ner tidigare arkiveringar**
-> Tidigare arkiveringar skall finnas tillgängliga att ladda ner genom en historik-del på hemsidan. 
+> I menyn _Mina arkiveringar_ listas innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
 
 ### Förkrav
 1. [Arkivering Test #1 - Arkivering](#test-1)
 
 ### Instruktion
-På webbplatsens startsida (inloggad) finns det en lista över ens tidigare arkiveringar.
-1. Klicka på en fil, nedladdning startar.
-2. Packa upp filen på din dator och verifiera att det går att surfa på den statiska kopian. (vanligtvis är startvägen en fil som heter index.html)
+1. Klicka på menyn _Mina arkiveringar_, en lista över ens tidigare arkiveringar syns.
+2. Välj en fil genom att klicka på knappen _ladda ner_, nedladdning startar.
+3. Packa upp filen på din dator och verifiera att det går att surfa på den statiska kopian. (vanligtvis är startvägen en fil som heter index.html)
 
 ### Förväntat resultat
-
+* Alla lokala länkar skall fungera lokalt (se adressfältet).
+* Bilder skall visas som på orginalsidan.
+* Eventuella filer skall gå att laddas ner.
+* Externa länkar skall gå till externa webbsidor (se adressfältet).
 ---
 ### Test #9
 Skapad: 2018-04-26  
 Uppdaterad: 2018-04-26  
 **Som användare av tjänsten kunna radera sina tidigare arkiveringar**
-> I listan _Dina tidigare arkiveringar_ innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
+> I menyn _Mina arkiveringar_ listas innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
 
 ### Förkrav
 1. [Arkivering Test #1 - Arkivering](#test-1)
-2. Ladda om sidan efter slutförd arkivering för att bekräfta att en arkivering är gjord, se om listan _Dina tidigare arkiveringar_ har filer.
 
 ### Instruktion
-1. I listan _Dina tidigare arkiveringar_, klicka på ikonen X för att radera ett arkiv.
-2. Klicka på knappen _Radera_ i popuprutan.
+1. Klicka på menyn _Mina arkiveringar_, en lista över ens tidigare arkiveringar syns.
+2. Välj en fil genom att klicka på det röda _X:et_.
+3. Klicka på knappen _Radera_ i popuprutan.
 
 ### Förväntat resultat
 * Popuprutan stängs ner och filen försvinner från listan.
+* En notifikation om att filen är raderad visas.
 * Ladda om sidan för att bekräfta att filen är raderad.
 
 ---
@@ -214,5 +219,21 @@ Uppdaterad: 2018-05-07
 * 
 
 ---
+### Test #11
+Skapad: 2018-05-07
+Uppdaterad: 2018-05-07  
+**Avancerad arkivering**
+> Fliken _Avancerade inställningar_ kan man skriva avancerade kommandon som skickas direkt till HTTrack.
 
+### Förkrav
+1. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
+2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+
+### Instruktion
+1. 
+
+### Förväntat resultat
+* 
+
+---
 
