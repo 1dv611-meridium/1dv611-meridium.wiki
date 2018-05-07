@@ -14,7 +14,7 @@ Info om kolumnerna i tabellen nedan
 | 2  |[Komprimerad fil](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 4  |[Ange särskilda inställningar per arkivering](#test-4)|[1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||Issue [#2](https://github.com/1dv611-meridium/1dv611-meridium/issues/2) [#15](https://github.com/1dv611-meridium/1dv611-meridium/issues/15) [#30](https://github.com/1dv611-meridium/1dv611-meridium/issues/30)|
-| 5  |Förhandsgranska arkiveringar[](#test-5)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||Issue [#6](https://github.com/1dv611-meridium/1dv611-meridium/issues/6)|
+| 5  |[Förhandsgranska arkiveringar](#test-5)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||Issue [#6](https://github.com/1dv611-meridium/1dv611-meridium/issues/6)|
 | 6  |[Ladda ner tidigare arkiveringar](#test-6)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 7  |Kunna ange flera webbplatser för arkivering[](#test-7)|[1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 8  |[Radera tidigare arkiveringar](#test-8)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||||Issue [#6](https://github.com/1dv611-meridium/1dv611-meridium/issues/6)|
@@ -43,6 +43,7 @@ Uppdaterad: 2018-04-26
 
 
 ### Förväntat resultat
+* En notifikation som indikerar att en arkivering är startad.
 * Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
 * Vid omladdning av webbsidan skall en ny fil visas i listan _Dina tidigare arkiveringar_.
 
