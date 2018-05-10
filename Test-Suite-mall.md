@@ -36,7 +36,6 @@ Uppdaterad: 2018-04-26
 1. Så här gör du.
 2. Sen trycker du här.
 
-
 ### Förväntat resultat
 
 ---
