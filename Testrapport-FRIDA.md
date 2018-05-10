@@ -21,7 +21,7 @@ Status godkänd/icke godkänd
 * **Beskrivning av testmiljö:** -
 * **Status:** 
 Godkänd
-* **Analys** 
+* **Analys:** 
 Alla steg gick att genomföra, dock när jag skulle trycka på knappen "Arkivera" la jag märke till att knappen hette Arkivera och spara". 
  
 
