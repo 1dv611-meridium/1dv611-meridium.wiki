@@ -1,7 +1,6 @@
-Datum  
 | Id | Datum        | Systemversion | Test | Status |
 |:--:|--------------|---------------|------|--------|
-| 1  | 2018-04-26   |    -          |  [Arkivering 1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)    |    -    |
+| 1  |              |               |[Namn](Länk-till-test-suite)|        |
 |    |              |               |      |        |
 |    |              |               |      |        |
 
