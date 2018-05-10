@@ -18,7 +18,7 @@ Info om kolumnerna i tabellen nedan
 | 6  |[Pausa en schemaläggning](#test-6)||||||
 | 7  |[Starta en schemaläggning](#test-7)||||||
 | 8  |[Radera sparade schemaläggningar](#test-8)||||||
-| 9  |Lista arkiveringshistorik per schemaläggning[](#test-8)||||||
+| 9  |[Lista arkiveringshistorik per schemaläggning](#test-9)||||||
 
 ---
 ### Test #1 
@@ -86,7 +86,7 @@ Uppdaterad: 2018-05-10
 
 ### Instruktion
 1. Klicka på menyn _Mina schemaläggningar_.
-2. Bekräfta att minst 2 rader visas (från test [#1](#Test-1) och [#2](#Test-2)) och sorterade efter senast tillagd. (OBS: Ej efter kolumnen _Senast uppdaterad_)
+2. Bekräfta att minst 2 rader visas (från [test #1 (schemalägg en arkivering)](#Test-1) och [ test #2 (schemalägg en avancerad arkivering)](#Test-2)) och sorterade efter senast tillagd. (OBS: Ej efter kolumnen _Senast uppdaterad_)
 
 ### Förväntat resultat
 - Sidan laddas om.
@@ -171,7 +171,7 @@ Uppdaterad: 2018-05-10
 1. [Schemaläggning Test #6 - Pausa en schemaläggning](#Test-6)
 
 ### Instruktion
-1. Inne på den valda schemaläggningen från [test #6](#Test-6)
+1. Inne på den valda schemaläggningen från [test #6 (pausa en schemaläggning)](#Test-6)
 2. Klicka på knappen _Starta_.
 
 ### Förväntat resultat
@@ -179,6 +179,7 @@ Uppdaterad: 2018-05-10
 - Ladda om sidan och bekräfta att ändringen är gjord.
 - Klicka på menyn _Mina schemaläggningar_.
 - Bekräfta att den valda raden i tabellen **inte** har en gul färg för att indikera att schemaläggningen är igång.
+
 ---
 
 ### Test #8
@@ -209,5 +210,26 @@ Eller
 2. * Du blir skickad tillbaka till tabellen _Mina schemalagda arkiveringar_.
 	* En notifikation som indikerar att en schemaläggning är **raderad**.
 	* Den valda raden är borttagen.
+
+---
+
+### Test #9
+Skapad: 2018-05-10   
+Uppdaterad: 2018-05-10  
+**Lista arkiveringshistorik per schemaläggning**
+
+### Förkrav
+1. Se till att ha minst 2 olika schemaläggningar. [Schemaläggning Test #1 - Schemalägg en arkivering](#Test-1)
+
+### Instruktion
+1. Välj en av schemaläggningarna.
+2. Se till att inställningen _Skicka notifikationer_ är igång (ikryssad och sparad).
+3. Kör [test #5 (Kör en schemaläggning)](#Test-5) på den valda schemaläggningen.
+
+### Förväntat resultat
+* Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats.
+* Ladda om sidan med den valda schemaläggningen.
+* Bekräfta att en ny rad i tabellen _Mina tidigare arkiveringar_ har tillkommit.
+* Bekräfta att den inte finns i någon annan schemaläggning.
 
 ---
