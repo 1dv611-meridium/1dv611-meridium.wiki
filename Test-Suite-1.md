@@ -30,8 +30,7 @@ Uppdaterad: 2018-05-07
 > Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
 
 ### Förkrav
-1. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
-2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+1. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
 1. Klicka på menyn _Arkivera_.
@@ -89,8 +88,7 @@ Uppdaterad: 2018-05-07
 > Subdomäner, sidor att exkludera, följa robots.txt, sidstruktur på den färdiga arkiveringen
 
 ### Förkrav
-1. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
-2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+1. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
 1. Ange en webbadress till en webbplats som skall arkiveras i fältet _Huvuddomän_.
@@ -132,8 +130,7 @@ Uppdaterad: 2018-05-07
 > Detta och schemaläggningsfunktionen bygger på att man kan spara sina inställningar per arkivering, på så vis kunna ha flera olika startpunkter för arkivering.
 
 ### Förkrav
-1. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
-2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+1. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
 1. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän_.
@@ -226,8 +223,7 @@ Uppdaterad: 2018-05-10
 > Under fliken _Avancerade inställningar_ kan man skriva avancerade kommandon (s.k. "rådata") som skickas direkt till HTTrack. Senare är tanken att endast administratören ska kunna använda sig av rådata alternativet.
 
 ### Förkrav
-1. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
-2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+1. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 Exempel på kommandon:
 Vanligt kommando: `DIN_URL_HÄR -s0 -N0 -A100000000000 -%c10 -C0 -f2 -q`
@@ -247,4 +243,3 @@ Mer kommandon och en detaljerad beskrivning finns på [HTTrack User Guide](http:
 * Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
 
 ---
-
