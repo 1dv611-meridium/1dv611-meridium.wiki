@@ -7,4 +7,13 @@ Iteration 7 har vi gjort följande:
 * Mobilanpassa 
 * Skriva tester
 * Testa tjänsten från skrivna testfall 
+* Uppdelning av rapport
+* Lagt upp ny version på RPI http://dv-rpi2.lnu.se:3000/ 
 
+Iterationens mål är test och issues. Denna iteration har vi som de andra iterationerna haft handledarmöte, sades inte jättemycket mer än att det börjar bli dags och försöka börja avsluta det. Eftersom Kristi Himmelsfärd inträffar på den här iterationens torsdag och fredag är klämdag resulterade det med att det blir endast en dag vi träffas på. Torsdag och fredag är det okej att jobba distans. Kommunikationen på torsdag och fredagen blir morgonmöte via Skype vid 09 samt ett möte efter lunch för att bestämma vad som ska göras och vad som ska skjutas på.
+
+Eftersom nästa iterations mål är rapport ska vi även börja dela upp arbetet i rapporten för att förbereda till nästa iteration.  Gruppen har även börjat mobilanpassa webbtjänsten.
+
+En sak som lagts mycket fokus på är testningen. Alla i gruppen ska skriva alla tester individuellt ur ett objektivt perspektiv. Det som kan vara jobbigt i den situationen är att alla i gruppen är så bekanta med systemet så testningen måste göras noggrant och ur ett opartiskt och oengagerat öga. 
+
+Trots brist 
