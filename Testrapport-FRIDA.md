@@ -6,7 +6,7 @@ Status godkänd/icke godkänd
 
 | Id | Datum        | Systemversion | Test | Status |
 |:--:|--------------|---------------|------|--------|
-| 1  | 2018-04-26   |    -          |  [Arkivering 1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)    |    -    |
+| 1  | 2018-05-10   |    -          |  [Arkivering 1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)    |    Godkänd    |
 |    |              |               |      |        |
 |    |              |               |      |        |
 
@@ -15,11 +15,14 @@ Status godkänd/icke godkänd
 
 
 ### Testfall #1
-* **Datum:** 2018-04-26 
+* **Datum:** 2018-05-10 
 * **Systemversion:** -
 * **Test:** [Arkivering 1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)
 * **Beskrivning av testmiljö:** -
-* **Status:** -
-* **Analys** -  
-(med en beskrivning av känslan av systemet, känns det stabilt, skakigt, vilka delar är bra, vad behöver förbätras.)
+* **Status:** 
+Godkänd
+* **Analys** 
+Alla steg gick att genomföra, dock när jag skulle trycka på knappen "Arkivera" la jag märke till att knappen hette Arkivera och spara". 
+ 
+
 
