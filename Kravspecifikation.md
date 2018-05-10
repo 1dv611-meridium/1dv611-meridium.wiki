@@ -80,7 +80,7 @@ Arkiveringsformuläret innehåller input för följande:
 
 * Rådata
 
-Här kan man som användare välja om man ska ha standardinställningar eller avancerade inställningar. På standardinställningar får man val och fylla i vad man vill ha och inte. Det är en mall för folk som inte är så insatta. För den erfarne programmeraren kan man istället välja avancerade inställningar där man skickar in "rådata" som hen självmant väljer. Senare är tanken att endast administratören ska kunna använda sig av rådata alternativet.
+Här kan man som användare välja om man ska ha standardinställningar eller avancerade inställningar. På standardinställningar får man val och fylla i vad man vill ha och inte. Det är en mall för folk som inte är så insatta. För den erfarne användaren kan man istället välja avancerade inställningar där man skickar in "rådata" som hen självmant väljer. Senare är tanken att endast administratören ska kunna använda sig av rådata alternativet.
 
 *För båda*
 
@@ -91,7 +91,7 @@ Man behöver fylla i e-post vare sig man väljer standardinställningar eller av
 
 **Baskrav 2 - Schemaläggning**
 
-Användaren ska kunna schemalägga hur ofta arkiveringen av den valda webbplats ska ske.
+Användaren ska kunna schemalägga hur ofta arkiveringen av den valda webbplatsen ska ske.
 
 **Baskrav 3 - Användarhantering**
 
