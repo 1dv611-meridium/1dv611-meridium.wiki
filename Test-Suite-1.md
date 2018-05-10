@@ -225,9 +225,9 @@ Uppdaterad: 2018-05-10
 ### Förkrav
 1. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
-Exempel på kommandon:
-Vanligt kommando: `DIN_WEBBADRESS_HÄR -s0 -N0 -A100000000000 -%c10 -C0 -f2 -q`
-Förhandsgranska:  `DIN_WEBBADRESS_HÄR -* +*.html +*.css +*.js "+*.jpg*[<150]" "+*.png*[<150]"`
+Exempel på kommandon:  
+Vanligt kommando: `DIN_WEBBADRESS_HÄR -s0 -N0 -A100000000000 -%c10 -C0 -f2 -q`  
+Förhandsgranska:  `DIN_WEBBADRESS_HÄR -* +*.html +*.css +*.js "+*.jpg*[<150]" "+*.png*[<150]"`  
 Mer kommandon och en detaljerad beskrivning finns på [HTTrack User Guide](http://www.httrack.com/html/fcguide.html).
 ### Instruktion
 1. Klicka på menyn _Arkivera_.
