@@ -20,7 +20,7 @@ Info om kolumnerna i tabellen nedan
 | 8 |[Ladda ner tidigare arkiveringar](#test-8)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 9  |[Radera tidigare arkiveringar](#test-9)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 10 |Verifiering av äganderätt av webbplats[](#test-10)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)|||||
-| 11 |Avancerad arkivering[](#test-11)||||||
+| 11 |[Avancerad arkivering](#test-11)||||||
 ---
 ### Test #1
 Skapad: 2018-04-26  
