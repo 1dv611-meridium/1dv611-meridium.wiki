@@ -14,7 +14,6 @@ Info kolumnerna
 |    |      |    |       |        |             |       |        |
 |    |      |    |       |        |             |       |        | 
 
-
 (Detta nedan är för varje testfall i test suiten.)
 
 ---
