@@ -8,7 +8,7 @@ Status godkänd/icke godkänd
 |:--:|--------------|---------------|------|--------|
 | 1  | 2018-05-10   |    -          |  [Arkivering 1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)     |    Godkänd    |  
 |  2  | 2018-05-10  |        |  [Arkivering 1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)    |  Godkänd|
-| 3   | 2018-05-10|               |  [Arkivering 1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)    |  Halvt godkänd      |
+| 3   | 2018-05-10|               |  [Arkivering 1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)    |  Icke godkänd      |
 
 
 ---
@@ -40,7 +40,7 @@ Jag fick ett mejl med en länk som jag kunde ladda ner. Snabbt efter trycker på
 * **Test:** [Arkivering 1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)
 * **Beskrivning av testmiljö:** -
 * **Status:** 
-Halvt godkänd
+Icke godkänd
 * **Analys:** 
 Jag arkiverade sidan www.vecka.nu och fick bra resultat. Jag kunde se index.html utan problem. 
 Jag testade även att arkivera fridamelin.github.io och det fungerade också utan problem. 
