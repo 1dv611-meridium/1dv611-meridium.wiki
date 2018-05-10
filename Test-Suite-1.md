@@ -223,7 +223,7 @@ Uppdaterad: 2018-05-07
 Skapad: 2018-05-07  
 Uppdaterad: 2018-05-10  
 **Avancerad arkivering**
-> Under fliken _Avancerade inställningar_ kan man skriva avancerade kommandon som skickas direkt till HTTrack.
+> Under fliken _Avancerade inställningar_ kan man skriva avancerade kommandon (s.k. "rådata") som skickas direkt till HTTrack. Senare är tanken att endast administratören ska kunna använda sig av rådata alternativet.
 
 ### Förkrav
 1. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
