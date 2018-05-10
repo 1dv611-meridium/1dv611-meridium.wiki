@@ -12,7 +12,7 @@ Tabell som sammanfattar varje testfall
 |1.8|10 maj 2018|1.2|[Ladda ner tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)|Godkänd|
 |1.9|10 maj 2018|1.2|[Som användare av tjänsten kunna radera sina tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)|Godkänd|
 |1.10|10 maj 2018|1.2|[Verifiering av äganderätt av webbplats](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)|Finns ej möjlighet att testa|
-|1.11|10 maj 2018|1.2|[Avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)||
+|1.11|10 maj 2018|1.2|[Avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)|Godkänd|
 
 ---
 
