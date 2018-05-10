@@ -6,8 +6,8 @@ Status godkänd/icke godkänd
 
 | Id | Datum        | Systemversion | Test | Status |
 |:--:|--------------|---------------|------|--------|
-| 1  | 2018-05-10   |    -          |  [Arkivering 1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)     |    Godkänd    |  [Arkivering 1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)
-|  2  | 2018-05-10  |    Godkänd    |      |  Godkänd|
+| 1  | 2018-05-10   |    -          |  [Arkivering 1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)     |    Godkänd    |  
+|  2  | 2018-05-10  |    Godkänd    |  [Arkivering 1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)    |  Godkänd|
 |    |              |               |      |        |
 
 
