@@ -10,7 +10,7 @@ Info om kolumnerna i tabellen nedan
 
 | Id | Namn | Krav | Typ av test | Datum | Status | Åtgärd |
 |:--:|------|------|-------------|-------|--------|--------|
-| 1  |[Ange en URL för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 4.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 1  |[Ange en webbadress för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 4.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 2  |[Komprimerad fil](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 4  |[Ange särskilda inställningar per arkivering](#test-4)|[1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
@@ -25,7 +25,7 @@ Info om kolumnerna i tabellen nedan
 ### Test #1
 Skapad: 2018-04-26  
 Uppdaterad: 2018-05-07  
-**Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras**  
+**Som användare av tjänsten kunna via ett webbgränssnitt ange en webbadress som ska arkiveras**  
 **Som användare bli notifierad via email när en arkivering är färdig**
 > Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
 
@@ -35,7 +35,7 @@ Uppdaterad: 2018-05-07
 ### Instruktion
 1. Klicka på menyn _Arkivera_.
 2. Konfirmera att fliken _Inställningar_ och inte _Avancerade inställningar_ är vald.
-3. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän_.
+3. Ange en webbadress till en webbplats som skall arkiveras i fältet _Huvuddomän_.
 4. Lämna fälten _Subdomäner_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara de förinställda värdena.
 5. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
 6. Klicka på knappen _Arkivera_.
@@ -133,7 +133,7 @@ Uppdaterad: 2018-05-07
 1. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
-1. Ange en url till en webbplats som skall arkiveras i fältet _Huvuddomän_.
+1. Ange en webbadress till en webbplats som skall arkiveras i fältet _Huvuddomän_.
 2. Lämna fälten _Subdomäner_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara de förinställda värdena.
 3. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
 4. Klicka på knappen _Spara_.
@@ -226,8 +226,8 @@ Uppdaterad: 2018-05-10
 1. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 Exempel på kommandon:
-Vanligt kommando: `DIN_URL_HÄR -s0 -N0 -A100000000000 -%c10 -C0 -f2 -q`
-Förhandsgranska:  `DIN_URL_HÄR -* +*.html +*.css +*.js "+*.jpg*[<150]" "+*.png*[<150]"`
+Vanligt kommando: `DIN_WEBBADRESS_HÄR -s0 -N0 -A100000000000 -%c10 -C0 -f2 -q`
+Förhandsgranska:  `DIN_WEBBADRESS_HÄR -* +*.html +*.css +*.js "+*.jpg*[<150]" "+*.png*[<150]"`
 Mer kommandon och en detaljerad beskrivning finns på [HTTrack User Guide](http://www.httrack.com/html/fcguide.html).
 ### Instruktion
 1. Klicka på menyn _Arkivera_.
