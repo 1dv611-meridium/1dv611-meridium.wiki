@@ -1,7 +1,7 @@
 | Id | Datum        | Systemversion | Test | Status |
 |:--:|--------------|---------------|------|--------|
-| 3.1 |       10 maj 2018       |               |[Användarhantering 3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)
-* **Beskrivning av testmiljö:** - Dator, Windows 10, Google Chrome|        |
+| 3.1 |       10 maj 2018       |               |[Användarhantering 3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-1)
+* **Beskrivning av testmiljö:** - Dator, Windows 10, Google Chrome|    
 |  3.2  |       10 maj 2018       |               |      |        |
 
 
