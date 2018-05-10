@@ -24,7 +24,7 @@ Info om kolumnerna i tabellen nedan
 ---
 ### Test #1
 Skapad: 2018-04-26  
-Uppdaterad: 2018-05-07 
+Uppdaterad: 2018-05-07  
 **Som användare av tjänsten kunna via ett webbgränssnitt ange en URL som ska arkiveras**  
 **Som användare bli notifierad via email när en arkivering är färdig**
 > Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
@@ -49,7 +49,7 @@ Uppdaterad: 2018-05-07
 ---
 ### Test #2
 Skapad: 2018-04-26  
-Uppdaterad: 2018-05-07
+Uppdaterad: 2018-05-07  
 **Arkiveringen resulterar i en komprimerad fil**
 > Arkiveringsfilen blir nedladdningsbar via en länk som skickas via e-post samt via en länk i en lista på webbsidan. 
 
@@ -64,7 +64,7 @@ Uppdaterad: 2018-05-07
 ---
 ### Test #3 
 Skapad: 2018-04-26  
-Uppdaterad: 2018-05-07 
+Uppdaterad: 2018-05-07  
 **Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder**
 > Nedladdad zip-fil skall innehålla en vald hemsidas struktur och vara "surfbar", dvs alla lokala länkar, bilder och filer skall kunna nås i "offline-läge".
 
@@ -84,7 +84,7 @@ Uppdaterad: 2018-05-07
 ---
 ### Test #4
 Skapad: 2018-04-26  
-Uppdaterad: 2018-05-07
+Uppdaterad: 2018-05-07  
 **Ange särskilda inställningar per arkivering**
 > Subdomäner, sidor att exkludera, följa robots.txt, sidstruktur på den färdiga arkiveringen
 
@@ -103,7 +103,7 @@ Uppdaterad: 2018-05-07
 ---
 ### Test #5
 Skapad: 2018-05-07  
-Uppdaterad: 2018-05-07
+Uppdaterad: 2018-05-07  
 **Kunna förhandsgranska en arkivering direkt i tjänsten**
 > Kunna surfa in på en "lättare" variant av hemsidan som arkiverades i tjänsten utan att ladda ner något.
 
@@ -127,7 +127,7 @@ Uppdaterad: 2018-05-07
 ---
 ### Test #6
 Skapad: 2018-04-26  
-Uppdaterad: 2018-05-07 
+Uppdaterad: 2018-05-07  
 **Kunna ange flera webbplatser som skall arkiveras**
 > Detta och schemaläggningsfunktionen bygger på att man kan spara sina inställningar per arkivering, på så vis kunna ha flera olika startpunkter för arkivering.
 
@@ -147,8 +147,8 @@ Uppdaterad: 2018-05-07
 
 ---
 ### Test #7
-Skapad: 2018-05-07
-Uppdaterad: 2018-05-07 
+Skapad: 2018-05-07  
+Uppdaterad: 2018-05-07  
 **Lista tidigare arkiveringar**
 > I menyn _Mina arkiveringar_ listas användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
 
@@ -165,7 +165,7 @@ Uppdaterad: 2018-05-07
 ---
 ### Test #8
 Skapad: 2018-04-26  
-Uppdaterad: 2018-05-07
+Uppdaterad: 2018-05-07  
 **Ladda ner tidigare arkiveringar**
 > I menyn _Mina arkiveringar_ listas innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
 
@@ -204,7 +204,7 @@ Uppdaterad: 2018-04-26
 
 ---
 ### Test #10
-Skapad: 2018-05-07
+Skapad: 2018-05-07  
 Uppdaterad: 2018-05-07  
 **Verifiering av äganderätt av webbplats**
 > För säkerhet skall man kunna visa att man "äger" webbplatsen man vill arkivera. Detta görs genom en fil som läggs i webbplatsens
@@ -220,8 +220,8 @@ Uppdaterad: 2018-05-07
 
 ---
 ### Test #11
-Skapad: 2018-05-07
-Uppdaterad: 2018-05-10
+Skapad: 2018-05-07  
+Uppdaterad: 2018-05-10  
 **Avancerad arkivering**
 > Under fliken _Avancerade inställningar_ kan man skriva avancerade kommandon som skickas direkt till HTTrack.
 
