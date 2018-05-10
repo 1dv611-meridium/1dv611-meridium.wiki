@@ -6,11 +6,11 @@ Tabell som sammanfattar varje testfall
 |1.2|10 maj 2018|1.2|[Komprimerad fil](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)|Godkänd|
 |1.3|10 maj 2018|1.2|[Surfbar statisk kopia](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)|Godkänd|
 |1.4|10 maj 2018|1.2|[Ange särskilda inställningar per arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)|Inte godkänd|
-|1.5|10 maj 2018|1.2|[Kunna förhandsgranska en arkivering direkt i tjänsten](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)||
-|1.6|10 maj 2018|1.2|[Kunna ange flera webbplatser som skall arkiveras](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)||
-|1.7|10 maj 2018|1.2|[Lista tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-7)||
-|1.8|10 maj 2018|1.2|[Ladda ner tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)||
-|1.9|10 maj 2018|1.2|[Som användare av tjänsten kunna radera sina tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)||
+|1.5|10 maj 2018|1.2|[Kunna förhandsgranska en arkivering direkt i tjänsten](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)|Inte godkänd|
+|1.6|10 maj 2018|1.2|[Kunna ange flera webbplatser som skall arkiveras](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)|Godkänd|
+|1.7|10 maj 2018|1.2|[Lista tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-7)|Godkänd|
+|1.8|10 maj 2018|1.2|[Ladda ner tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)|Godkänd|
+|1.9|10 maj 2018|1.2|[Som användare av tjänsten kunna radera sina tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)|Godkänd|
 |1.10|10 maj 2018|1.2|[Verifiering av äganderätt av webbplats](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)|Finns ej möjlighet att testa|
 |1.11|10 maj 2018|1.2|[Avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)||
 
@@ -49,8 +49,54 @@ Utförlig beskrivning av varje testfall
 * **Systemversion:** 1.2
 * **Test:** [Arkivering Test #4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
-* **Status:** - Godkänd
-* **Analys** Jag testade på webbsidan https://rjosih.github.io/ och exkludera https://rjosih.github.io/Om/  Resultatet resulterade i att zipen var tom när den var redo att öppnas. Valde standardinställning 2 i mappstruktur, dvs HTML i /, bilder & övrigt i /images/. Systemet var vagare här då vissa arkiveringar inte meddelades om de gick igenom eller inte. T.ex. när jag gjorde en arkivering men inget hände. 
+* **Status:** - Inte godkänd
+* **Analys** 
+
+Jag testade på inställningarna 
+
+* Huvuddomän: https://rjosih.github.io/ 
+* Subdomän: /Om
+* Sidor att exkludera: https://github.com/rjosih
+* Följ robots.txt och meta taggar: Standard
+* Mappstruktur: Val 1 (HTML i /, bilder & övrigt i /images/
+* Schemaläggning: Ingen 
+* Epost: rjosih@hotmail.com 
+
+
+Resultatet blev att jag inte fick något mejl att min arkivering var klar. Ingenting hände. 
+
+När jag testade inställningarna
+
+* Huvuddomän: https://rjosih.github.io/ 
+* Subdomän: /Om
+* Sidor att exkludera: 
+* Följ robots.txt och meta taggar: Standard
+* Mappstruktur: Val 1 (HTML i /, bilder & övrigt i /images/
+* Schemaläggning: Ingen 
+* Epost: rjosih@hotmail.com 
+ 
+Får jag ett mejl att min arkivering är klar men när jag laddar ner .zipen är mappen tom. 
+
+När jag kör inställningarna 
+
+Resultatet blev att jag inte fick något mejl att min arkivering var klar. Ingenting hände. 
+
+När jag testade inställningarna
+
+* Huvuddomän: https://rjosih.github.io/ 
+* Subdomän: /Om
+* Sidor att exkludera: 
+* Följ robots.txt och meta taggar: Val 0, standard
+* Mappstruktur: Val 0, standard
+* Schemaläggning: Ingen 
+* Epost: rjosih@hotmail.com 
+
+
+
+...fungerar det men får bara index-sidan utan CSS. De interna länkarna fungerar inte. 
+
+När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställningar får jag tillbaka ett mejl med en zip. Men index-sidan utan CSS. De interna länkarna fungerar inte. Men med endast https://vecka.nu/ fungerar det galant. Med CSS.
+
 ---
 
 ### Testfall #5 
@@ -58,6 +104,60 @@ Utförlig beskrivning av varje testfall
 * **Systemversion:** 1.2
 * **Test:** [Arkivering Test #5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
-* **Status:** - Inte godkänd
-* **Analys** Jag testade på webbsidan https://rjosih.github.io/ och exkludera https://rjosih.github.io/Om/ 
+* **Status:** Inte godkänd
+* **Analys** Jag testade på webbsidan https://rjosih.github.io/ och det gick galant utan problem. Det verkar fungera som det ska. Testade även https://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/ en mer komplex sida och fick tillbaka en 404, trots att nedladdning av .zip fungerade. Kändes ostabilt. 
+---
+
+### Testfall #6
+* **Datum:** 10 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Arkivering Test #6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Resultat blev som förväntat resultat, det verkar fungera som det ska och just den här funktionen av systemet verkar stabilt. 
+---
+
+### Testfall #7
+* **Datum:** 10 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Arkivering Test #7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-7)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Resultat blev som förväntat resultat, det verkar fungera som det ska och just den här funktionen av systemet verkar stabilt. Som tidigare nämnt i testfall 4 om inget mejl kommer, läggs heller inte en arkivering till. Vilket verkar vettigt då man inte fått någon arkivering. 
+---
+
+### Testfall #8
+* **Datum:** 10 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Arkivering Test #8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Arkiveringen har exakt samma funktionalitet som den ska ha. Alla lokala länkar fungerar inte vilket det inte gör på de andra versionerna heller. Min teori är att om den skulle fungera skulle även de lokala länkarna fungera när man laddar ner manuellt. Samma gäller med bilder och externa länkar. 
+---
+
+### Testfall #9
+* **Datum:** 10 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Arkivering Test #9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Det går att ta bort en arkivering. Förväntat resultat och resultat är likadana. Den här funktionaliteten av systemet verkar ordentligt byggt.  
+---
+
+### Testfall #10
+* **Datum:** 10 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Arkivering Test #10](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Finns inte möjlighet att testa
+* **Analys:** Finns inte möjlighet att testa då funktionaliteten inte är implementerad. 
+---
+
+### Testfall #11
+* **Datum:** 10 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Arkivering Test #11](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Testade på både https://rjosih.github.io/ och https://vecka.nu/ och det verkade fungera för båda hemsidorna. Ser ingen bugg eller fel med den här delen. Det verkar fungera bra. 
 ---
