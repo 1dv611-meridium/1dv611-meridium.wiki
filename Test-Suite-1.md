@@ -221,7 +221,7 @@ Uppdaterad: 2018-05-07
 ---
 ### Test #11
 Skapad: 2018-05-07
-Uppdaterad: 2018-05-07  
+Uppdaterad: 2018-05-10
 **Avancerad arkivering**
 > Under fliken _Avancerade inställningar_ kan man skriva avancerade kommandon som skickas direkt till HTTrack.
 
