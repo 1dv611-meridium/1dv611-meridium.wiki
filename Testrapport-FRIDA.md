@@ -22,7 +22,7 @@ Status godkänd/icke godkänd
 * **Status:** 
 Godkänd
 * **Analys:** 
-Alla steg gick att genomföra, dock när jag skulle trycka på knappen "Arkivera" la jag märke till att knappen hette Arkivera och spara". 
+Alla steg gick att genomföra och det kändes som en säker och stabil tjänst. 
  
 
 
