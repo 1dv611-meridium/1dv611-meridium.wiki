@@ -1,4 +1,3 @@
-
 # Arkivering
 Info om kolumnerna i tabellen nedan
 * Id: Testfall
@@ -43,6 +42,7 @@ Uppdaterad: 2018-05-07
 6. Klicka på knappen _Arkivera_.
 
 ### Förväntat resultat
+* Sidan laddas om.
 * En notifikation som indikerar att en arkivering är **startad**.
 * Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
 
@@ -223,17 +223,28 @@ Uppdaterad: 2018-05-07
 Skapad: 2018-05-07
 Uppdaterad: 2018-05-07  
 **Avancerad arkivering**
-> Fliken _Avancerade inställningar_ kan man skriva avancerade kommandon som skickas direkt till HTTrack.
+> Under fliken _Avancerade inställningar_ kan man skriva avancerade kommandon som skickas direkt till HTTrack.
 
 ### Förkrav
 1. [Användarhantering Test #1 - Registrering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-1)
 2. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
+Exempel på kommandon:
+Vanligt kommando: `DIN_URL_HÄR -s0 -N0 -A100000000000 -%c10 -C0 -f2 -q`
+Förhandsgranska:  `DIN_URL_HÄR -* +*.html +*.css +*.js "+*.jpg*[<150]" "+*.png*[<150]"`
+Mer kommandon och en detaljerad beskrivning finns på [HTTrack User Guide](http://www.httrack.com/html/fcguide.html).
 ### Instruktion
-1. 
+1. Klicka på menyn _Arkivera_.
+2.  Välj fliken  _Avancerade inställningar_.
+3. Skriv in ditt kommando.
+4. Lämna inställningen _Schemaläggning_ på standardvärdet _Ingen schemaläggning_.
+5. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
+6. Klicka på knappen _Arkivera_.
 
 ### Förväntat resultat
-* 
+* Sidan laddas om.
+* En notifikation som indikerar att en arkivering är **startad**.
+* Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
 
 ---
 
