@@ -101,10 +101,13 @@ När vi i gruppen upptäcker buggar eller saker som vi glömt skapar vi en Issue
 
 #### Hur ska vi kommunicera med Meridium?
 
-Som redan nämnt kommer vi att ha fysiska möten med Meridium varannan vecka, mellan möten sker kommunikation via den gemensamma slackkanalen. 
+Som redan nämnt kommer vi att försöka ha fysiska möten med Meridium varannan vecka, mellan mötena kommunicerar vi i den gemensamma Slack-kanalen.
+
 #### Hur ska vi kommunicera med varandra?
 
-På plats i skolan under det förbestämda dagarna och resterande tid via en gruppchat på Facebook. 
+Eftersom vi sitter tillsammans på campus tre dagar i veckan sker mycket av vår kommunikation genom samtal. 
+Vi har även skapat en gruppchatt på Facebook Messenger där vi kommunicerar med varandra. 
+
 
 ## Projektorganisation
 Frida, Simon, Robin, Alex och Rosa.
