@@ -257,6 +257,7 @@ När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställnin
 2) Blir tillbakaskickad till 'mina schemalagda arkiveringar' En notifikation meddelar att arkiveringen är raderad samt arkiveringen är raderad.
 
 Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+
 ---
 
 ### Testfall #9
