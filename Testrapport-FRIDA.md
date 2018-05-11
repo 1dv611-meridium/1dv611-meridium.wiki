@@ -104,3 +104,12 @@ Icke godkänd
    - Schemaläggning: Varje månad
    - Resultat: När jag trycker på knappen "Arkivera" får jag ett flashmeddelande som säger att arkiveringen har börjat. Dock får jag inget mejl om att någon arkivering har skett. 
 
+* Arkivering nr 3:
+   - Huvuddomän: fridamelin.github.io
+   - Subdomän: 
+   - Sidor att exkludera:
+   - Robots: Ja
+   - Mappstruktur: 2
+   - Schemaläggning: Ingen schemaläggning
+   - Resultat: När jag trycker på knappen "Arkivera" får jag ett flashmeddelande som säger att arkiveringen har börjat. Dock får jag inget mejl om att någon arkivering har skett. 
+
