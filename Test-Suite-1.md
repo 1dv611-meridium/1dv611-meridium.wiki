@@ -30,7 +30,7 @@ Uppdaterad: 2018-05-07
 > Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
 
 ### Förkrav
-1. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+1. [Användarhantering Test #2 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
 1. Klicka på menyn _Arkivera_.
@@ -88,7 +88,7 @@ Uppdaterad: 2018-05-07
 > Subdomäner, sidor att exkludera, följa robots.txt, sidstruktur på den färdiga arkiveringen
 
 ### Förkrav
-1. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+1. [Användarhantering Test #2 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
 1. Ange en webbadress till en webbplats som skall arkiveras i fältet _Huvuddomän_.
@@ -130,7 +130,7 @@ Uppdaterad: 2018-05-07
 > Detta och schemaläggningsfunktionen bygger på att man kan spara sina inställningar per arkivering, på så vis kunna ha flera olika startpunkter för arkivering.
 
 ### Förkrav
-1. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+1. [Användarhantering Test #2 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
 1. Ange en webbadress till en webbplats som skall arkiveras i fältet _Huvuddomän_.
@@ -228,7 +228,7 @@ Förhandsgranska:  `DIN_WEBBADRESS_HÄR -* +*.html +*.css +*.js "+*.jpg*[<150]" 
 Mer kommandon och en detaljerad beskrivning finns på [HTTrack User Guide](http://www.httrack.com/html/fcguide.html).
 
 ### Förkrav
-1. [Användarhantering Test #2 - Inloggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+1. [Användarhantering Test #2 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
 
 ### Instruktion
 1. Klicka på menyn _Arkivera_.
