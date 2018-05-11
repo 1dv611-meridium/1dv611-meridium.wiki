@@ -10,7 +10,7 @@ Info om kolumnerna i tabellen nedan
 
 | Id | Namn | Krav | Typ av test | Datum | Status | Åtgärd |
 |:--:|------|------|-------------|-------|--------|--------|
-| 1  |[Ange en webbadress för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 4.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 1  |[Webbadress för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 4.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 2  |[Komprimerad fil](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 4  |[Ange särskilda inställningar per arkivering](#test-4)|[1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
@@ -23,10 +23,9 @@ Info om kolumnerna i tabellen nedan
 | 11 |[Avancerad arkivering](#test-11)||||||
 ---
 ### Test #1
+**Webbadress för arkivering via ett webbgränssnitt + Notifiering**   
 Skapad: 2018-04-26  
 Uppdaterad: 2018-05-07  
-**Som användare av tjänsten kunna via ett webbgränssnitt ange en webbadress som ska arkiveras**  
-**Som användare bli notifierad via email när en arkivering är färdig**
 > Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
 
 ### Förkrav
@@ -47,9 +46,9 @@ Uppdaterad: 2018-05-07
 
 ---
 ### Test #2
+**komprimerad fil**  
 Skapad: 2018-04-26  
 Uppdaterad: 2018-05-07  
-**Arkiveringen resulterar i en komprimerad fil**
 > Arkiveringsfilen blir nedladdningsbar via en länk som skickas via e-post samt via en länk i en lista på webbsidan. 
 
 ### Förkrav
@@ -62,9 +61,9 @@ Uppdaterad: 2018-05-07
 * Nedladdning av en komprimerad fil startas.
 ---
 ### Test #3 
+**Surfbar statisk kopia**  
 Skapad: 2018-04-26  
 Uppdaterad: 2018-05-07  
-**Arkiveringen resulterar i surfbar statisk kopia av webbplatsen med tillhörande filer och bilder**
 > Nedladdad zip-fil skall innehålla en vald hemsidas struktur och vara "surfbar", dvs alla lokala länkar, bilder och filer skall kunna nås i "offline-läge".
 
 ### Förkrav
@@ -82,9 +81,9 @@ Uppdaterad: 2018-05-07
 
 ---
 ### Test #4
+**Ange särskilda inställningar per arkivering**  
 Skapad: 2018-04-26  
 Uppdaterad: 2018-05-07  
-**Ange särskilda inställningar per arkivering**
 > Subdomäner, sidor att exkludera, följa robots.txt, sidstruktur på den färdiga arkiveringen
 
 ### Förkrav
@@ -100,9 +99,9 @@ Uppdaterad: 2018-05-07
 * Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
 ---
 ### Test #5
+**Förhandsgranska arkiveringar**  
 Skapad: 2018-05-07  
 Uppdaterad: 2018-05-07  
-**Kunna förhandsgranska en arkivering direkt i tjänsten**
 > Kunna surfa in på en "lättare" variant av hemsidan som arkiverades i tjänsten utan att ladda ner något.
 
 ### Förkrav
@@ -124,9 +123,9 @@ Uppdaterad: 2018-05-07
 
 ---
 ### Test #6
+**Kunna ange flera webbplatser för arkivering**  
 Skapad: 2018-04-26  
 Uppdaterad: 2018-05-07  
-**Kunna ange flera webbplatser som skall arkiveras**
 > Detta och schemaläggningsfunktionen bygger på att man kan spara sina inställningar per arkivering, på så vis kunna ha flera olika startpunkter för arkivering.
 
 ### Förkrav
@@ -144,14 +143,13 @@ Uppdaterad: 2018-05-07
 
 ---
 ### Test #7
+**Lista tidigare arkiveringar**  
 Skapad: 2018-05-07  
 Uppdaterad: 2018-05-07  
-**Lista tidigare arkiveringar**
 > I menyn _Mina arkiveringar_ listas användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
 
 ### Förkrav
 1. [Arkivering Test #1 - Arkivering](#test-1)
-
 
 ### Instruktion
 1. Ladda om sidan efter slutförd arkivering (t.ex. efter en e-post bekräftelse) för att bekräfta att en arkivering är gjord, se om tabellen i menyn _Mina arkiveringar_ har filer.
@@ -161,9 +159,9 @@ Uppdaterad: 2018-05-07
 
 ---
 ### Test #8
+**Ladda ner tidigare arkiveringar**
 Skapad: 2018-04-26  
 Uppdaterad: 2018-05-07  
-**Ladda ner tidigare arkiveringar**
 > I menyn _Mina arkiveringar_ listas innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
 
 ### Förkrav
@@ -181,9 +179,9 @@ Uppdaterad: 2018-05-07
 * Externa länkar skall gå till externa webbsidor (se adressfältet).
 ---
 ### Test #9
+**Radera tidigare arkiveringar**  
 Skapad: 2018-04-26  
 Uppdaterad: 2018-04-26  
-**Som användare av tjänsten kunna radera sina tidigare arkiveringar**
 > I menyn _Mina arkiveringar_ listas innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
 
 ### Förkrav
@@ -201,9 +199,9 @@ Uppdaterad: 2018-04-26
 
 ---
 ### Test #10
+**Verifiering av äganderätt av webbplats**  
 Skapad: 2018-05-07  
 Uppdaterad: 2018-05-07  
-**Verifiering av äganderätt av webbplats**
 > För säkerhet skall man kunna visa att man "äger" webbplatsen man vill arkivera. Detta görs genom en fil som läggs i webbplatsens
 
 ### Förkrav
@@ -217,9 +215,9 @@ Uppdaterad: 2018-05-07
 
 ---
 ### Test #11
+**Avancerad arkivering**  
 Skapad: 2018-05-07  
 Uppdaterad: 2018-05-10  
-**Avancerad arkivering**
 > Under fliken _Avancerade inställningar_ kan man skriva avancerade kommandon (s.k. "rådata") som skickas direkt till HTTrack. Senare är tanken att endast administratören ska kunna använda sig av rådata alternativet.
 
 Exempel på kommandon:  
