@@ -14,15 +14,15 @@ Tabell som sammanfattar varje testfall
 |1.10|10 maj 2018|1.2|[Verifiering av äganderätt av webbplats](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)|Finns ej möjlighet att testa|
 |1.11|10 maj 2018|1.2|[Avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)|Godkänd|
 ||||||
-|2.1|11 maj 2018|1.2|[Schemalägg en arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)||
-|2.2|11 maj 2018|1.2|[Schemalägg en avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-2)||
-|2.3|11 maj 2018|1.2|[Lista sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-3)||
-|2.4|11 maj 2018|1.2|[Ändra inställningar på en sparad schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-4)||
-|2.5|11 maj 2018|1.2|[Kör en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-5)||
-|2.6|11 maj 2018|1.2|[Pausa en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-6)||
-|2.7|11 maj 2018|1.2|[Starta en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-7)||
-|2.8|11 maj 2018|1.2|[Radera sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-8)||
-|2.9|11 maj 2018|1.2|[Schemalägg en avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-9)||
+|2.1|11 maj 2018|1.2|[Schemalägg en arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)|Godkänd|
+|2.2|11 maj 2018|1.2|[Schemalägg en avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-2)|Godkänd|
+|2.3|11 maj 2018|1.2|[Lista sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-3)|Godkänd|
+|2.4|11 maj 2018|1.2|[Ändra inställningar på en sparad schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-4)|Godkänd|
+|2.5|11 maj 2018|1.2|[Kör en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-5)|Godkänd|
+|2.6|11 maj 2018|1.2|[Pausa en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-6)|Godkänd|
+|2.7|11 maj 2018|1.2|[Starta en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-7)|Godkänd|
+|2.8|11 maj 2018|1.2|[Radera sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-8)|Godkänd|
+|2.9|11 maj 2018|1.2|[Schemalägg en avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-9)|Godkänd|
 
 
 
@@ -233,5 +233,36 @@ När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställnin
 * **Test:** [Pausa en schemaläggning #6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-6)
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** Godkänd
+* **Analys:**  Knappen ändras från gul till grön med ny text och ikon. Knappen är fortfarande grön även fast sidan laddas om. I 'mina schemalagda arkiveringar' är tabellen gul som indikerar pausningen. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+---
+
+### Testfall #7
+* **Datum:** 11 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Starta en schemaläggning #7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-7)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
 * **Analys:**  Sidan laddas om, en notifikation berättar att arkiveringen är startad. När jag fått mejlet att arkiveringen är klar läggs den till i 'mina tidigare arkiveringar'. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
 ---
+
+### Testfall #8
+* **Datum:** 11 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Radera sparade schemaläggningar #8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-8)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:**  
+1) En notifikation meddelar att arkiveringen är raderad samt arkiveringen är raderad.
+
+2) Blir tillbakaskickad till 'mina schemalagda arkiveringar' En notifikation meddelar att arkiveringen är raderad samt arkiveringen är raderad.
+
+Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+---
+
+### Testfall #9
+* **Datum:** 11 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Lista arkiveringshistorik per schemaläggning #9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-9)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:**  Sidan laddas om, en notifikation berättar att arkiveringen är startad. När jag fått mejlet att arkiveringen är klar läggs den till i 'mina tidigare arkiveringar'. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
