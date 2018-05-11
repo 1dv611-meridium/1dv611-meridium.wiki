@@ -61,10 +61,11 @@ Vi nämner dessa system i vårt [visionsdokument](https://github.com/1dv611-meri
 Vi nämner våra baskrav i vårt [visionsdokument](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Visionsdokument) under rubriken "Baskrav". 
 
 ## Syfte
+Syftet med projektet är att underlätta arbetet för Meridium som nu gör arkiveringen åt sina kunder manuellt. Tanken är att det även ska underlätta för Meridiums kunder som kan schemalägga sina arkiveringar, och därför få webbsidan arkiverad utan att behöva tänka på det. 
 
 ## Övergripande mål
+Målet är att vi ska leverera en tjänst som kan arkivera webbsidor, vi ska även kunna filtrera vad som ska arkiveras med hjälp av olika inställningar. Visionen är att vi ska leverera en så färdig tjänst som möjligt, det stora målet är att Meridium ska kunna använda vår webbtjänst i framtiden. 
 
-Att vi ska leverera en applikation som kan arkivera webbsidor, samt kunna filtrera vad som ska arkiveras.  Målet med projektet att få en så färdig applikation som möjligt, visionen är att ha en färdig applikation i slutet.  
 
 ## Resurser
 
