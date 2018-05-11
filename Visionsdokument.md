@@ -11,9 +11,9 @@ Meridiums kunder har ofta krav på sig att säkerhetskopiera sina webbplatser. F
 
 Önskvärt scenario är att skapa en webbtjänst som kunder kan prenumerera på som automatiskt säkerhetskopierar deras webbplats. Webbtjänsten sparar säkerhetskopiorna i ett arkiv där kunden kan ladda ner dessa. 
 
-* Problem: Idag sköter Meridium arkiveringen åt sina kunder vilket innebär att det tar upp tid för Meridium. 
+* Problem: Idag sköter Meridium arkiveringen manuellt åt sina kunder vilket innebär att det tar upp tid för Meridium. 
 
-* Lösning: För att underlätta både för kunden och Meridium, vill Meridium erbjuda kunden en webbtjänst där kunden kan arkivera sin webbplats själv. Eftersom kunden kommer att bestämma när den vill att arkiveringen ska ske kommer processen att ske per automatik och på grund av det - underlätta för Meridium och kunden. 
+* Lösning: För att underlätta både för kunden och Meridium, vill Meridium erbjuda kunden en webbtjänst där kunden kan arkivera sin webbplats själv. Eftersom kunden kommer att bestämma när den vill att arkiveringen ska ske, genom en schemaläggning, kommer processen att ske per automatik och på grund av det - underlätta för Meridium och kunden. 
  
 * Användargrupper: Meridiums kunder, från den offentliga sektorn. 
  
