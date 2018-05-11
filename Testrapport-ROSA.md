@@ -23,8 +23,13 @@ Tabell som sammanfattar varje testfall
 |2.7|11 maj 2018|1.2|[Starta en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-7)|Godkänd|
 |2.8|11 maj 2018|1.2|[Radera sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-8)|Godkänd|
 |2.9|11 maj 2018|1.2|[Schemalägg en avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-9)|Godkänd|
-
-
+||||||
+|3.1|11 maj 2018|1.2|[Registrera en användare](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-1)|Godkänd|
+|3.2|11 maj 2018|1.2|[Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-2)|Godkänd|
+|3.3|11 maj 2018|1.2|[Logga ut](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-3)|Godkänd|
+|3.4|11 maj 2018|1.2|[Radera användare](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-4)|Finns ej möjlighet att testa|
+|3.5|11 maj 2018|1.2|[Uppdatera kontoinformation](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-5)|Godkänd|
+|3.6|11 maj 2018|1.2|[Glömt lösenord](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-6)|Godkänd|
 
 
 
@@ -267,3 +272,59 @@ Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej n�
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** Godkänd
 * **Analys:**  Sidan laddas om, en notifikation berättar att arkiveringen är startad. När jag fått mejlet att arkiveringen är klar läggs den till i 'mina tidigare arkiveringar'. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+
+# Test Suite 3 - användarhantering
+
+### Testfall #1
+* **Datum:** 11 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Registrera en användare #1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-1)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Blir skickad till startsidan, en notifikation om att kontot har skapats kommer upp och en globalmeny har tillkommit som 'arkivera', 'mina schemaläggningar', 'mina arkiveringar', 'min profil' och 'logga ut'. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+---
+
+### Testfall #2
+* **Datum:** 11 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Logga in #2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-2)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Blir skickad till startsidan, en notifikation som hälsar mig välkommen kommer upp och en globalmeny har tillkommit som 'arkivera', 'mina schemaläggningar', 'mina arkiveringar', 'min profil' och 'logga ut'. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+---
+
+### Testfall #3
+* **Datum:** 11 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Logga ut #3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-3)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Blir skickad till startsidan, 'registrera' och 'logga in' synd i menyn. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+---
+
+### Testfall #4
+* **Datum:** 11 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Radera användare #4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-4)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Finns inte möjlighet att testa
+* **Analys:** Finns inte möjlighet att testa då funktionaliteten inte är implementerad. 
+---
+
+### Testfall #5
+* **Datum:** 11 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Uppdatera kontoinformation #5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-5)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Blir skickad till startsidan, en notifikation som säger att mitt lösenord har blivit uppdaterat kommer upp. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+---
+
+### Testfall #6
+* **Datum:** 11 maj 2018
+* **Systemversion:** 1.2
+* **Test:** [Glömt lösenord funktionalitet #6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-6)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Blir skickad till startsidan, en notifikation som säger att mitt lösenord har blivit uppdaterat kommer upp. Är fortfarande inte inloggad. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+---
