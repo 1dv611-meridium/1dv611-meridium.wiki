@@ -86,6 +86,7 @@ Release 1.4
 * **Status:** 
 Icke godkänd
 * **Analys:** 
+* Arkivering nr 1
 - Huvuddomän: fridamelin.github.io
 - Subdomän: 
 - Sidor att exkludera: /ommig
