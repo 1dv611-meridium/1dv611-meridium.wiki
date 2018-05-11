@@ -17,7 +17,7 @@ Status godkänd/icke godkänd
 ### Testfall #1
 * **Datum:** 2018-05-10 
 * **Systemversion:** 
-- Release 1.2
+Release 1.2
 * **Test:** [Arkivering 1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)
 * **Beskrivning av testmiljö:** 
 * Dator:
@@ -36,7 +36,7 @@ Godkänd
 ### Testfall #2
 * **Datum:** 2018-05-10 
 * **Systemversion:** 
-- Release 1.2
+Release 1.2
 * **Test:** [Arkivering 1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)
 * **Beskrivning av testmiljö:** 
 * Dator:
@@ -55,7 +55,8 @@ Godkänd
 
 ### Testfall #3
 * **Datum:** 2018-05-10 
-* **Systemversion:** -
+* **Systemversion:** 
+Release 1.2
 * **Test:** [Arkivering 1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)
 * **Beskrivning av testmiljö:** 
 * Dator:
