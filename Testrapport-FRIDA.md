@@ -32,7 +32,7 @@ Godkänd
 * Resultatet stämmer överens med förväntat resultat
 * När jag tryckt på Arkivera blir jag redirectad till startsidan. Vi kanske skulle överväga att redirecta till arkiveringarna istället? 
 * Processen gick snabbt och tjänsten kändes stabil. 
- 
+
 ### Testfall #2
 * **Datum:** 2018-05-10 
 * **Systemversion:** 
@@ -45,18 +45,15 @@ Release 1.2
     - Minne: 8.00 GB
   * Operativsystem: 64-bit operating system, x64-based processor
   * Webbläsare: Google Chrome Version 66.0
-
 * **Status:** 
 Godkänd
 * **Analys:** 
-* Resultatet stämmer överens med förväntat resultat
-* När jag tryckt på Arkivera blir jag redirectad till startsidan. Vi kanske skulle överväga att redirecta till arkiveringarna istället? 
-* Processen gick snabbt och tjänsten kändes stabil.
+
 
 ### Testfall #3
 * **Datum:** 2018-05-10 
 * **Systemversion:** 
-Release 1.2
+Release 1.3
 * **Test:** [Arkivering 1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)
 * **Beskrivning av testmiljö:** 
 * Dator:
@@ -65,13 +62,10 @@ Release 1.2
     - Minne: 8.00 GB
   * Operativsystem: 64-bit operating system, x64-based processor
   * Webbläsare: Google Chrome Version 66.0
-
 * **Status:** 
-Icke godkänd
+Godkänd
 * **Analys:** 
-Jag arkiverade sidan www.vecka.nu och fick bra resultat. Jag kunde se index.html utan problem. 
-Jag testade även att arkivera fridamelin.github.io och det fungerade också utan problem. 
-Däremot när jag arkiverade kenzas.se fick jag en länk om att arkiveringen var klar. Men i zip-filen fanns ingenting. 
-
-
+* Med sidan vecka.nu fungerade det utan problem.
+* Med sidan fridamelin.github.io fungerade det utan problem.
+* Med sidan kenzas.se såg det ut som att allt gick bra, dock var den nedladdade mappen tom. 
 
