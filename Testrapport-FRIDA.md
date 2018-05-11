@@ -92,7 +92,7 @@ Icke godkänd
    - Subdomän: 
    - Sidor att exkludera: /ommig
    - Robots: Ja
-   - Mappstruktur: Standard
+   - Mappstruktur: Standard (0)
    - Schemaläggning: Ingen schemaläggning
    - Resultat: Jag får mejl, länken fungerar och jag kan ladda ner en zip-fil. Den är surfbar men den exkluderar INTE sidan /ommig
  
@@ -112,7 +112,16 @@ Icke godkänd
    - Robots: Ja
    - Mappstruktur: 2
    - Schemaläggning: Ingen schemaläggning
-   - Resultat: När jag trycker på knappen "Arkivera" får jag ett flashmeddelande som säger att arkiveringen har börjat. Dock får jag inget mejl om att någon arkivering har skett. 
+   - Resultat: Alla steg sker som förväntat, dock är zip-filen tom.
+
+* Arkivering nr 4:
+   - Huvuddomän: fridamelin.github.io
+   - Subdomän: 
+   - Sidor att exkludera:
+   - Robots: Nej
+   - Mappstruktur: Standard (0)
+   - Schemaläggning: Ingen schemaläggning
+   - Resultat: Mappen innehåller endast en mapp med index.htm
 
 ### Testfall #5
 * **Datum:** 2018-05-10 
