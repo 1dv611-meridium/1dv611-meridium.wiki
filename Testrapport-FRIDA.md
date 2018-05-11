@@ -95,3 +95,12 @@ Icke godkänd
    - Schemaläggning: Ingen schemaläggning
    - Resultat: Jag får mejl, länken fungerar och jag kan ladda ner en zip-fil. Den är surfbar men den exkluderar INTE sidan /ommig
  
+* Arkivering nr 2:
+   - Huvuddomän: fridamelin.github.io
+   - Subdomän: 
+   - Sidor att exkludera:
+   - Robots: Nej
+   - Mappstruktur: 1 
+   - Schemaläggning: Varje månad
+   - Resultat: När jag trycker på knappen "Arkivera" får jag ett flashmeddelande som säger att arkiveringen har börjat. Dock får jag inget mejl om att någon arkivering har skett. 
+
