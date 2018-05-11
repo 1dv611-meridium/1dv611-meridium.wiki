@@ -110,7 +110,13 @@ Vi har även skapat en gruppchatt på Facebook Messenger där vi kommunicerar me
 
 
 ## Projektorganisation
-Frida, Simon, Robin, Alex och Rosa.
+Webbtjänsten som vi skapar kallar vi för **Arkivdium**. 
+Gruppen som utvecklar tjänsten är: 
+* Frida
+* Simon
+* Robin
+* Alex
+* Rosa
 
 ## Ansvarsfördelning
 
