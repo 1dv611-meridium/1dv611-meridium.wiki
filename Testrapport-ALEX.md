@@ -1,40 +1,20 @@
-## Namn
-Info kolumnerna
-* Id: Testfall
-* Namn: Beskrivande namn
-* Krav: Spårbarhet till vilket krav detta test tillhör
-* Typ: Typ av test t.ex. Negativ/Explorativ/Stresstestning
-* Datum: Datum då senaste testet gjordes
-* Status: Status senaste gången testen kördes
-* Åtgärd: Om testet ej gick igenom så skall en Issue skapas och länkas in här
+Tabell som sammanfattar varje testfall
 
-| Id | Namn | Krav | Typ | Datum | Status | Åtgärd |
-|:--:|------|------|-----|-------|--------|--------|
-| 1  |[Testnamn](#test-1)|[Länk till krav]()|       |        |             |       |
-|    |      |    |       |        |             |       |        |
-|    |      |    |       |        |             |       |        | 
+|   Id  | Datum | Systemversion | Test                         | Status |
+|:-----:|-------|---------------|------------------------------|--------|
+|   1   |       |               | [Namn](Länk-till-test-suite) |        |
+|       |       |               |                              |        |
+|       |       |               |                              |        |
 
-(Detta nedan är för varje testfall i test suiten.)
 
 ---
 
-### Test #1 
-Skapad: 2018-04-26  
-Uppdaterad: 2018-04-26  
-**Testnamn**
-> Kort beskrivning
-
-* [Eventuell länk till Postman-test]()
-
-`Eventuell data som behövs i testet`
-### Förkrav
-1. Detta måste göras innan du kan köra det här testet.
-2. Det här också.
-
-### Instruktion
-1. Så här gör du.
-2. Sen trycker du här.
-
-### Förväntat resultat
-
+Utförlig beskrivning av varje testfall
+### Testfall #1
+* **Datum:** Datum då testet gjordes
+* **Systemversion:** -  vilken release var senast gjord
+* **Test:** [Arkivering Test #1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)
+* **Beskrivning av testmiljö:** - Dator/mobil, operativsystem, webbläsare
+* **Status:** - Godkänd/Icke godkänd
+* **Analys** -  beskrivning av känslan av systemet, känns det stabilt, skakigt, vilka delar är bra, vad behöver förbättras. Eventuella Issues länkas in här.
 ---
