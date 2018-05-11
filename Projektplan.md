@@ -15,7 +15,7 @@ Meridium, niklas@meridium.se
 
 #### Vad vill Meridium att vi ska göra?
 
-Önskvärt scenario är att skapa en webbtjänst som kunder kan prenumerera på som automatiskt säkerhetskopierar deras webbplats. Webbtjänsten sparar säkerhetskopiorna i ett arkiv där kunden kan ladda ner dessa. 
+Önskvärt scenario är att skapa en webbtjänst som automatiskt kan säkerhetskopiera en webbplats. Webbtjänsten ska spara säkerhetskopiorna i ett arkiv där kunden kan ladda ner dessa. Användarna av tjänsten ska kunna prenumerera på tjänsten och även kunna schemalägga arkiveringen. 
 
 #### Vad är problemet?
 
