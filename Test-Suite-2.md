@@ -12,13 +12,13 @@ Info om kolumnerna i tabellen nedan
 |:--:|------|------|-------------|-------|--------|--------|
 | 1  |[Schemalägg en arkivering](#test-1)|[2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 2  |[Schemalägg en avancerad arkivering](#test-2)|[2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 3  |[Lista sparade schemaläggningar](#test-3)||||||
+| 3  |[Lista sparade schemaläggningar](#test-3)|[3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 4  |[Ändra inställningar på en sparad schemaläggning](#test-4)||||||
 | 5  |[Kör en schemaläggning](#test-5)||||||
 | 6  |[Pausa en schemaläggning](#test-6)||||||
 | 7  |[Starta en schemaläggning](#test-7)||||||
 | 8  |[Radera sparade schemaläggningar](#test-8)||||||
-| 9  |[Lista arkiveringshistorik per schemaläggning](#test-9)||||||
+| 9  |[Lista arkiveringshistorik per schemaläggning](#test-9)|[3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 
 ---
 ### Test #1 
