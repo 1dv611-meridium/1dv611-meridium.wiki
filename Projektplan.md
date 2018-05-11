@@ -125,6 +125,3 @@ Gruppen som utvecklar tjänsten är:
 * Robin Nowakowski, Testansvarig
 * Alex Naga, Kund- och kravansvarig
 * Rosa Ekström, Kund- och kravansvarig
-
-_Frida Melin, Robin Nowakowski, Simon Österdahl, Rosa Ekström & Alex Naga,
-**Linnéuniversitetet**_
