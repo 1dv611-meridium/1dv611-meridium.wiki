@@ -71,9 +71,7 @@ Målet är att vi ska leverera en tjänst som kan arkivera webbsidor, vi ska äv
 
 Vi är 5 personer i gruppen och vi ska lägga 180 timmar var. 180 * 5 = 900 timmar.
 
-Genom Meridium kommer vi att få tillgång till en Linuxserver.
-
-Tekniker som ska användas tar vi upp i vår [tekniska dokumentation](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Teknisk-Dokumentation)
+Vilka tekniker som används finner ni i vår [tekniska dokumentation](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Teknisk-Dokumentation)
 
 ## Tidsplan med milstolpar
 Gruppen jobbar i iterationer. Varje vecka är en iteration som börjar på måndag och slutar på fredag. Vi kommer att arbeta på campus måndag, onsdag och torsdag. Vi har även handledarmöten på måndagar med vår handledare Tobias för att göra avstämningar och eventuellt bolla idéer. 
