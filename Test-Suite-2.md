@@ -22,9 +22,9 @@ Info om kolumnerna i tabellen nedan
 
 ---
 ### Test #1 
+**Schemalägg en arkivering**  
 Skapad: 2018-05-10   
 Uppdaterad: 2018-05-10  
-**Schemalägg en arkivering**
 > Användaren ska kunna schemalägga hur ofta arkiveringen av den valda webbplatsen ska ske.
 
 ### Förkrav
@@ -46,9 +46,9 @@ Uppdaterad: 2018-05-10
 ---
 
 ### Test #2  
+**Schemalägg en avancerad arkivering**  
 Skapad: 2018-05-10   
 Uppdaterad: 2018-05-10  
-**Schemalägg en avancerad arkivering**
 > Användaren ska kunna schemalägga hur ofta arkiveringen av den valda webbplatsen ska ske.  
 > Under fliken _Avancerade inställningar_ kan man skriva avancerade kommandon (s.k. "rådata") som skickas direkt till HTTrack. Senare är tanken att endast administratören ska kunna använda sig av rådata alternativet.
 
@@ -76,9 +76,9 @@ Mer kommandon och en detaljerad beskrivning finns på [HTTrack User Guide](http:
 ---
 
 ### Test #3
+**Lista sparade schemaläggningar**  
 Skapad: 2018-05-10   
 Uppdaterad: 2018-05-10  
-**Lista sparade schemaläggningar**
 > För att kunna hantera och ändra inställningar på en schemaläggning.
 
 ### Förkrav
@@ -95,9 +95,9 @@ Uppdaterad: 2018-05-10
 ---
 
 ### Test #4
+**Ändra inställningar på en sparad schemaläggning**  
 Skapad: 2018-05-10   
 Uppdaterad: 2018-05-10  
-**Ändra inställningar på en sparad schemaläggning**
 
 ### Förkrav
 1. [Schemaläggning Test #2 - Lista sparade schemaläggningar](#Test-2)
@@ -119,9 +119,9 @@ Uppdaterad: 2018-05-10
 ---
 
 ### Test #5
+**Kör en schemaläggning**  
 Skapad: 2018-05-10   
 Uppdaterad: 2018-05-10  
-**Kör en schemaläggning**
 > Utöver att en arkivering automatiskt körs vid den schemalagda tiden så kan man när som helst starta den manuellt.
 
 ### Förkrav
@@ -141,9 +141,9 @@ Uppdaterad: 2018-05-10
 ---
 
 ### Test #6
+**Pausa en schemaläggning**  
 Skapad: 2018-05-10   
 Uppdaterad: 2018-05-10  
-**Pausa en schemaläggning**
 > En pausad schemaläggning kommer inte köras vid schemaläggningstillfället.
 
 ### Förkrav
@@ -162,9 +162,9 @@ Uppdaterad: 2018-05-10
 ---
 
 ### Test #7
+**Starta en schemaläggning**  
 Skapad: 2018-05-10   
 Uppdaterad: 2018-05-10  
-**Starta en schemaläggning**
 >  En pausad schemaläggning kommer inte köras vid schemaläggningstillfället.
 
 ### Förkrav
@@ -183,9 +183,9 @@ Uppdaterad: 2018-05-10
 ---
 
 ### Test #8
+**Radera sparade schemaläggningar**  
 Skapad: 2018-05-10   
 Uppdaterad: 2018-05-10  
-**Radera sparade schemaläggningar**
 
 ### Förkrav
 1. [Schemaläggning Test #2 - Lista sparade schemaläggningar](#Test-2)
@@ -214,9 +214,9 @@ Eller
 ---
 
 ### Test #9
+**Lista arkiveringshistorik per schemaläggning**  
 Skapad: 2018-05-10   
 Uppdaterad: 2018-05-10  
-**Lista arkiveringshistorik per schemaläggning**
 
 ### Förkrav
 1. Se till att ha minst 2 olika schemaläggningar. [Schemaläggning Test #1 - Schemalägg en arkivering](#Test-1)
