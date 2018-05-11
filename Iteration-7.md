@@ -16,4 +16,4 @@ Eftersom nästa iterations mål är rapport ska vi även börja dela upp arbetet
 
 En sak som lagts mycket fokus på är testningen. Alla i gruppen ska skriva alla tester individuellt ur ett objektivt perspektiv. Det som kan vara jobbigt i den situationen är att alla i gruppen är så bekanta med systemet så testningen måste göras noggrant och ur ett opartiskt och oengagerat öga. 
 
-Trots brist på fysiska träffar och röda dagar har gruppen arbetat effektivt. Då en röd dag inföll på en av arbetsdagarna sades det att det inte var obligatoriskt att delta på gruppmötena eller ens jobba. Men alla var med och är villiga att jobba distans trots röd dag, vilket visar hur ambitiösa och seriösa gruppen är med arbetet. 
+Trots brist på fysiska träffar och röda dagar har gruppen arbetat effektivt. Då en röd dag inföll på en av arbetsdagarna sades det att det inte var obligatoriskt att delta på gruppmötena eller ens jobba. Men alla var med och är villiga att jobba distans trots röd dag, vilket säger en del om hur seriösa gruppen är med arbetet. 
