@@ -9,7 +9,7 @@ Status godkänd/icke godkänd
 | 1.1  | 2018-05-10   |    Release 1.2 |  [Arkivering 1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)     |    Godkänd    |  
 |  1.2  | 2018-05-10  |    Release 1.2    |  [Arkivering 1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)    |  Godkänd|
 | 1.3   | 2018-05-10|     Release 1.2          |  [Arkivering 1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)    |  Icke godkänd      |
-| 1.4   | 2018-05-11|     Release 1.2          |  [Arkivering 1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)    |  |
+| 1.4   | 2018-05-11|     Release 1.2          |  [Arkivering 1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)    | Icke godkänd |
 
 
 ---
@@ -84,13 +84,13 @@ Release 1.4
   * Operativsystem: 64-bit operating system, x64-based processor
   * Webbläsare: Google Chrome Version 66.0
 * **Status:** 
+Icke godkänd
 * **Analys:** 
-
-Huvuddomän: fridamelin.github.io
-Subdomän: 
-Sidor att exkludera: /ommig
-Robots: Ja
-Mappstruktur: Standard
-Schemaläggning: Ingen schemaläggning
-Resultat: Jag får mejl, länken fungerar och jag kan ladda ner en zip-fil. Den är surfbar men den exkluderar INTE sidan /ommig
+- Huvuddomän: fridamelin.github.io
+- Subdomän: 
+- Sidor att exkludera: /ommig
+- Robots: Ja
+- Mappstruktur: Standard
+- Schemaläggning: Ingen schemaläggning
+- Resultat: Jag får mejl, länken fungerar och jag kan ladda ner en zip-fil. Den är surfbar men den exkluderar INTE sidan /ommig
  
