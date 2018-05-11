@@ -63,9 +63,10 @@ Release 1.3
   * Operativsystem: 64-bit operating system, x64-based processor
   * Webbläsare: Google Chrome Version 66.0
 * **Status:** 
-Godkänd
+Icke godkänd
 * **Analys:** 
 * Med sidan vecka.nu fungerade det utan problem.
 * Med sidan fridamelin.github.io fungerade det utan problem.
 * Med sidan kenzas.se såg det ut som att allt gick bra, dock var den nedladdade mappen tom. 
+* Jag anser därför att tjänsten inte är pålitlig vad gäller arkiveringen av olika webbplatser. Kanske kan det vara så att just den sidan hade någon säkerhet som inte de andra sidorna har.. Det behöver ju inte vara fel på just Arkivdium. 
 
