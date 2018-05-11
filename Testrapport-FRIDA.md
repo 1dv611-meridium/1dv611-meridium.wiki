@@ -9,6 +9,7 @@ Status godkänd/icke godkänd
 | 1.1  | 2018-05-10   |    Release 1.2 |  [Arkivering 1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)     |    Godkänd    |  
 |  1.2  | 2018-05-10  |    Release 1.2    |  [Arkivering 1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)    |  Godkänd|
 | 1.3   | 2018-05-10|     Release 1.2          |  [Arkivering 1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)    |  Icke godkänd      |
+| 1.4   | 2018-05-11|     Release 1.2          |  [Arkivering 1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)    |  |
 
 
 ---
@@ -70,3 +71,26 @@ Icke godkänd
 * Med sidan kenzas.se såg det ut som att allt gick bra, dock var den nedladdade mappen tom. 
 * Jag anser därför att tjänsten inte är pålitlig vad gäller arkiveringen av olika webbplatser. Kanske kan det vara så att just den sidan hade någon säkerhet som inte de andra sidorna har.. Det behöver ju inte vara fel på just Arkivdium. 
 
+### Testfall #4
+* **Datum:** 2018-05-11 
+* **Systemversion:** 
+Release 1.4
+* **Test:** [Arkivering 1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)
+* **Beskrivning av testmiljö:** 
+* Dator:
+    - Modell: HP Pavilion Laptop 14-bf1xx
+    - Processor: Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz 1.80GHz
+    - Minne: 8.00 GB
+  * Operativsystem: 64-bit operating system, x64-based processor
+  * Webbläsare: Google Chrome Version 66.0
+* **Status:** 
+* **Analys:** 
+
+Huvuddomän: fridamelin.github.io
+Subdomän: 
+Sidor att exkludera: /ommig
+Robots: Ja
+Mappstruktur: Standard
+Schemaläggning: Ingen schemaläggning
+Resultat: Jag får mejl, länken fungerar och jag kan ladda ner en zip-fil. Den är surfbar men den exkluderar INTE sidan /ommig
+ 
