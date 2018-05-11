@@ -35,6 +35,8 @@ Väljer du som företag att arkivera din webbplats en gång kan du antingen spar
 * [Cyotek Webcopy](https://www.cyotek.com/cyotek-webcopy): Webcopy skannar igenom specificerad webbplats och laddar ner innehållet till din hårddisk. Länkar till resurser så som bilder eller andra sidor ändras så den passar den lokala sökvägen. Möjlighet att ändra inställningar i programmet finns, du kan bland annat bestämma vilka sidor som ska laddas ner och inte.
 Webcopy har svårt att ladda ner webbplatser som innehåller mycket Javascript. Webcopy laddar endast ner det som HTTP servern returnerar, inte källkoden. Tjänsten har svårt att skapa en funktionsduglig offline kopia av avancerade webbplatser. 
 
+# Intressenter
+Företag inom den offentliga sektorn som inte är Meridiums kunder. 
 
 # Teknik 
 Meridium satte inga krav på någon teknik förutom att det skulle vara en webbtjänst. 
