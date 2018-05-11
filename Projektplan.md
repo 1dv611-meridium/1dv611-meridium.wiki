@@ -75,7 +75,7 @@ Vilka tekniker som används finner ni i vår [tekniska dokumentation](https://gi
 
 ## Storleksuppskattningar
 
-Då ingen i gruppen har någon erfarenhet av att arbeta med ett tredjepartsprogram så som HTTrack, kan vi inte bedöma hur stort eller litet detta projekt kommer att bli. Det är också därför vi börjar med Construction-fasen så tidigt som möjligt i projektet. 
+Då ingen i gruppen har någon erfarenhet av att arbeta med ett tredjepartsprogram så som HTTrack, kan vi inte bedöma hur stort eller litet detta projekt kommer att bli. Vi har heller ingen erfarenhet av att bygga tjänster som denna. Det är också därför vi börjar med Construction-fasen så tidigt som möjligt i projektet. 
 
 
 ## Tidsplan med milstolpar
