@@ -10,12 +10,131 @@ Info om kolumnerna i tabellen nedan
 
 | Id | Namn | Krav | Typ av test | Datum | Status | Åtgärd |
 |:--:|------|------|-------------|-------|--------|--------|
-| 1  |Registrera en användare[](#test-1)|[3.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)||||Issue [#8](https://github.com/1dv611-meridium/1dv611-meridium/issues/8) [#21](https://github.com/1dv611-meridium/1dv611-meridium/issues/21) [#22](https://github.com/1dv611-meridium/1dv611-meridium/issues/22) |
-| 2  |Logga in[](#test-2)|[3.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)||||Issue [#1](https://github.com/1dv611-meridium/1dv611-meridium/issues/1) [#21](https://github.com/1dv611-meridium/1dv611-meridium/issues/21) |
-| 3  |Logga ut[](#test-3)|[3.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)||||[#31](https://github.com/1dv611-meridium/1dv611-meridium/issues/31) |
-| 4  |Radera anvädare[](#test-4)|[3.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)|||||
-| 5  |Uppdatera kontoinformation[](#test-5)|[3.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)|||||
-| 6  |Användarspecifik schemaläggning[](#test-6)|[3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)|||||
-| 7  |Användarspecifik historik av arkiveringar[](#test-7)|[3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)|||||
-| 8  |Glömt lösenord funktionalitet[](#test-8)|||||Issue [#5](https://github.com/1dv611-meridium/1dv611-meridium/issues/5) |
+| 1  |[Registrera en användare](#test-1)|[3.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 2  |[Logga in](#test-2)|[3.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 3  |[Logga ut](#test-3)|[3.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 4  |Radera anvädare[](#test-4)|[3.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 5  |[Uppdatera kontoinformation](#test-5)|[3.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 6  |[Glömt lösenord funktionalitet](#test-6)||||||
+
+---
+
+### Test #1
+Skapad: 2018-05-11  
+Uppdaterad: 2018-05-11  
+**Registrera en användare**
+
+### Förkrav
+1. Ett lösenord som är minst 8 tecken långt, en stor bokstav, en liten bokstav och en siffra.
+
+### Instruktion
+1. Klicka på menyn _Registrera_.
+2. Ange en e-postadress och lösenord samt konfirmera lösenordet genom att skriva det igen.
+3. Klicka på knappen _Registrera_.
+
+### Förväntat resultat
+* Du blir skickad till startsidan.
+* En notifikation som hälsar dig välkommen syns.
+* Nya menyknappar har tillkommit, _Logga ut_ syns i menyn.
+
+---
+
+### Test #2
+Skapad: 2018-05-11  
+Uppdaterad: 2018-05-11  
+**Logga in**
+
+### Förkrav
+1. [Användarhantering Test #1 - Registrera användare](#test-1)
+2. [Användarhantering Test #3 - Logga ut](#test-3)
+
+### Instruktion
+1. Klicka på menyn _Logga in_.
+2. Ange din e-postadress och lösenord.
+3. Klicka på knappen _Logga in_.
+
+### Förväntat resultat
+* Du blir skickad till startsidan.
+* En notifikation som hälsar dig välkommen syns.
+* Nya menyknappar har tillkommit, _Logga ut_ syns i menyn.
+
+---
+
+### Test #3
+Skapad: 2018-05-11  
+Uppdaterad: 2018-05-11  
+**Logga ut**
+
+### Förkrav
+1. [Användarhantering Test #1 - Registrera användare](#test-1)
+
+### Instruktion
+1. Klicka på menyn _Logga ut_.
+
+### Förväntat resultat
+* Du blir skickad till startsidan.
+*  _Registrera_ och _Logga in_ syns i menyn.
+---
+
+### Test #4
+Skapad: 2018-05-11  
+Uppdaterad: 2018-05-11  
+**Radera användare**
+
+### Förkrav
+1. 
+
+### Instruktion
+1. 
+
+### Förväntat resultat
+* 
+
+---
+
+### Test #5
+Skapad: 2018-05-11  
+Uppdaterad: 2018-05-11  
+**Uppdatera kontoinformation**
+
+### Förkrav
+1. [Användarhantering Test #1 - Registrera användare](#test-1)
+
+### Instruktion
+1. Klicka på menyn _Min profil_.
+2. Ange ditt gamla lösenord.
+3. Ange ett nytt lösenord samt konfirmera lösenordet genom att skriva det igen.
+4. Klicka på _Uppdatera_.
+
+### Förväntat resultat
+* Du blir skickad till startsidan.
+* En notifikation som indikerar att lösenordet har uppdaterats.
+
+---
+
+### Test #6
+Skapad: 2018-05-11  
+Uppdaterad: 2018-05-11  
+**Glömt lösenord funktionalitet**
+> Man skall kunna återställa sitt lösenord genom funktionen "Glömt lösenord?"
+
+### Förkrav
+1. [Användarhantering Test #1 - Registrera användare](#test-1)
+2. [Användarhantering Test #3 - Logga ut](#test-3)
+
+### Instruktion
+1. Klicka på menyn _Logga in_.
+2. Klicka på länken _Glömt lösenord_.
+3. Skriv in den e-postadress du registrerade dig med.
+4. Klicka på knappen _Återställ lösenord_, en e-post kommer skickas till den angivna e-postadressen.
+5. Klicka på länken i den mottagna e-posten.
+6. Formuläret _Uppdatera lösenord_ visas.
+7. Ange ett nytt lösenord samt konfirmera lösenordet genom att skriva det igen.
+8. Klicka på knappen _Uppdatera_.
+
+### Förväntat resultat
+* Du blir skickad till startsidan.
+* En notifikation som indikerar att lösenordet har uppdaterats.
+* Du blir ej inloggad, _Logga ut_ syns i menyn.
+
 ---
