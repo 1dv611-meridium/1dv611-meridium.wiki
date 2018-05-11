@@ -86,12 +86,12 @@ Release 1.4
 * **Status:** 
 Icke godkänd
 * **Analys:** 
-* Arkivering nr 1
-- Huvuddomän: fridamelin.github.io
-- Subdomän: 
-- Sidor att exkludera: /ommig
-- Robots: Ja
-- Mappstruktur: Standard
-- Schemaläggning: Ingen schemaläggning
-- Resultat: Jag får mejl, länken fungerar och jag kan ladda ner en zip-fil. Den är surfbar men den exkluderar INTE sidan /ommig
+* Arkivering nr 1:
+   - Huvuddomän: fridamelin.github.io
+   - Subdomän: 
+   - Sidor att exkludera: /ommig
+   - Robots: Ja
+   - Mappstruktur: Standard
+   - Schemaläggning: Ingen schemaläggning
+   - Resultat: Jag får mejl, länken fungerar och jag kan ladda ner en zip-fil. Den är surfbar men den exkluderar INTE sidan /ommig
  
