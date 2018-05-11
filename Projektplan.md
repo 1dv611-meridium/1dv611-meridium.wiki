@@ -110,7 +110,7 @@ Vi har även skapat en gruppchatt på Facebook Messenger där vi kommunicerar me
 
 
 ## Projektorganisation
-Webbtjänsten som vi skapar kallar vi för **Arkivdium**. 
+Webbtjänsten har vi döpt till **Arkivdium**. 
 Gruppen som utvecklar tjänsten är: 
 * Frida
 * Simon
