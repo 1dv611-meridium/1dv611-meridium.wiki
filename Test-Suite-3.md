@@ -20,9 +20,9 @@ Info om kolumnerna i tabellen nedan
 ---
 
 ### Test #1
+**Registrera en användare**  
 Skapad: 2018-05-11  
 Uppdaterad: 2018-05-11  
-**Registrera en användare**
 
 ### Förkrav
 1. Ett lösenord som är minst 8 tecken långt, en stor bokstav, en liten bokstav och en siffra.
@@ -40,9 +40,9 @@ Uppdaterad: 2018-05-11
 ---
 
 ### Test #2
+**Logga in**  
 Skapad: 2018-05-11  
 Uppdaterad: 2018-05-11  
-**Logga in**
 
 ### Förkrav
 1. [Användarhantering Test #1 - Registrera användare](#test-1)
@@ -61,9 +61,9 @@ Uppdaterad: 2018-05-11
 ---
 
 ### Test #3
+**Logga ut**  
 Skapad: 2018-05-11  
 Uppdaterad: 2018-05-11  
-**Logga ut**
 
 ### Förkrav
 1. [Användarhantering Test #1 - Registrera användare](#test-1)
@@ -77,9 +77,9 @@ Uppdaterad: 2018-05-11
 ---
 
 ### Test #4
+**Radera användare**  
 Skapad: 2018-05-11  
 Uppdaterad: 2018-05-11  
-**Radera användare**
 
 ### Förkrav
 1. 
@@ -93,9 +93,9 @@ Uppdaterad: 2018-05-11
 ---
 
 ### Test #5
+**Uppdatera kontoinformation**  
 Skapad: 2018-05-11  
 Uppdaterad: 2018-05-11  
-**Uppdatera kontoinformation**
 
 ### Förkrav
 1. [Användarhantering Test #1 - Registrera användare](#test-1)
@@ -113,9 +113,9 @@ Uppdaterad: 2018-05-11
 ---
 
 ### Test #6
+**Glömt lösenord funktionalitet**  
 Skapad: 2018-05-11  
 Uppdaterad: 2018-05-11  
-**Glömt lösenord funktionalitet**
 > Man skall kunna återställa sitt lösenord genom funktionen "Glömt lösenord?"
 
 ### Förkrav
