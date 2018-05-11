@@ -10,6 +10,7 @@ Status godkänd/icke godkänd
 |  1.2  | 2018-05-10  |    Release 1.2    |  [Arkivering 1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)    |  Godkänd|
 | 1.3   | 2018-05-10|     Release 1.2          |  [Arkivering 1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)    |  Icke godkänd      |
 | 1.4   | 2018-05-11|     Release 1.2          |  [Arkivering 1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)    | Icke godkänd |
+| 1.5   | 2018-05-11|     Release 1.2          |  [Arkivering 1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)    | Godkänd |
 
 
 ---
@@ -113,3 +114,19 @@ Icke godkänd
    - Schemaläggning: Ingen schemaläggning
    - Resultat: När jag trycker på knappen "Arkivera" får jag ett flashmeddelande som säger att arkiveringen har börjat. Dock får jag inget mejl om att någon arkivering har skett. 
 
+### Testfall #5
+* **Datum:** 2018-05-10 
+* **Systemversion:** 
+Release 1.2
+* **Test:** [Arkivering 1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)
+* **Beskrivning av testmiljö:** 
+* Dator:
+    - Modell: HP Pavilion Laptop 14-bf1xx
+    - Processor: Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz 1.80GHz
+    - Minne: 8.00 GB
+  * Operativsystem: 64-bit operating system, x64-based processor
+  * Webbläsare: Google Chrome Version 66.0
+* **Status:** 
+Godkänd
+* **Analys:** 
+* Resultatet stämmer överens med förväntat resultat 
