@@ -51,7 +51,7 @@ Release 1.2
 * **Status:** 
 Godkänd
 * **Analys:** 
-
+Förväntat resultat uppnås.
 
 ### Testfall #3
 * **Datum:** 2018-05-10 
@@ -88,6 +88,7 @@ Release 1.4
 * **Status:** 
 Icke godkänd
 * **Analys:** 
+Det är lite oklart ifall jag ska börja från sidan "Arkivera" som i föregående test eller från startsidan. 
 * Arkivering nr 1:
    - Huvuddomän: fridamelin.github.io
    - Subdomän: 
@@ -156,6 +157,6 @@ Release 1.2
 * **Status:** 
 Icke godkänd
 * **Analys:** 
-    - (Vart ska jag ange denna adress? På startsidan finns ingenting att fylla i.)
+Det framgår inte ifall jag ska börja från sidan "Arkivera" eller från startsidan. Vart är startpunkten?
     - Knappen "Spara" finns inte. 
     - När jag trycker på knappen "Arkivera och spara" når jag förväntat resultat.
