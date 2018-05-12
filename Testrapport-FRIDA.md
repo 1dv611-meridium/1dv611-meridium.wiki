@@ -11,6 +11,7 @@ Status godkänd/icke godkänd
 | 1.3   | 2018-05-10|     Release 1.2          |  [Arkivering 1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)    |  Icke godkänd      |
 | 1.4   | 2018-05-11|     Release 1.2          |  [Arkivering 1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)    | Icke godkänd |
 | 1.5   | 2018-05-11|     Release 1.2          |  [Arkivering 1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)    | Godkänd |
+| 1.6   | 2018-05-12|     Release 1.2 |  [Arkivering 1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)    | Godkänd |
 
 
 ---
@@ -139,3 +140,22 @@ Release 1.2
 Godkänd
 * **Analys:** 
 * Resultatet stämmer överens med förväntat resultat 
+
+### Testfall #6
+* **Datum:** 2018-05-12 
+* **Systemversion:** 
+Release 1.2
+* **Test:** [Arkivering 1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)
+* **Beskrivning av testmiljö:** 
+* Dator:
+    - Modell: HP Pavilion Laptop 14-bf1xx
+    - Processor: Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz 1.80GHz
+    - Minne: 8.00 GB
+  * Operativsystem: 64-bit operating system, x64-based processor
+  * Webbläsare: Google Chrome Version 66.0
+* **Status:** 
+Icke godkänd
+* **Analys:** 
+    - (Vart ska jag ange denna adress? På startsidan finns ingenting att fylla i.)
+    - Knappen "Spara" finns inte. 
+    - När jag trycker på knappen "Arkivera och spara" når jag förväntat resultat.
