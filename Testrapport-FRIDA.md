@@ -17,7 +17,8 @@ Status godkänd/icke godkänd
 | 1.9   | 2018-05-13|     Release 1.2 |  [Arkivering 1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)    | Godkänd |
 | 1.10   | 2018-05-13|     Release 1.2 |  [Arkivering 1.10](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)    | Kan inte testa|
 | 1.11   | 2018-05-13|     Release 1.2 |  [Arkivering 1.11](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)    | Godkänd |
-| 2.1   | 2018-05-13|     Release 1.2 |  [Arkivering 2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)    | Godkänd |
+| 2.1   | 2018-05-13|     Release 1.2 |  [Arkivering 2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-2)    | Godkänd |
+| 2.2   | 2018-05-13|     Release 1.2 |  [Arkivering 2.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-2)    | Godkänd |
 ---
 
 
@@ -269,3 +270,37 @@ Release 1.2
 Godkänd
 * **Analys:** 
    - Resultatet stämmer överens med det förväntade. 
+
+### Testfall #2
+* **Datum:** 2018-05-13 
+* **Systemversion:** 
+Release 1.2
+* **Test:** [Arkivering 2.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-2)
+* **Beskrivning av testmiljö:** 
+* Dator:
+    - Modell: HP Pavilion Laptop 14-bf1xx
+    - Processor: Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz 1.80GHz
+    - Minne: 8.00 GB
+  * Operativsystem: 64-bit operating system, x64-based processor
+  * Webbläsare: Google Chrome Version 66.0
+* **Status:** 
+Godkänd
+* **Analys:** 
+   - Resultatet stämmer överens med det förväntade. 
+
+### Testfall #3
+* **Datum:** 2018-05-13 
+* **Systemversion:** 
+Release 1.2
+* **Test:** [Arkivering 2.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-3)
+* **Beskrivning av testmiljö:** 
+* Dator:
+    - Modell: HP Pavilion Laptop 14-bf1xx
+    - Processor: Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz 1.80GHz
+    - Minne: 8.00 GB
+  * Operativsystem: 64-bit operating system, x64-based processor
+  * Webbläsare: Google Chrome Version 66.0
+* **Status:** 
+Godkänd
+* **Analys:** 
+   - Resultatet stämmer överens med det förväntade.
