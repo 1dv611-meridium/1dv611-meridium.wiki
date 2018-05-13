@@ -15,6 +15,7 @@ Status godkänd/icke godkänd
 | 1.7   | 2018-05-12|     Release 1.2 |  [Arkivering 1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-7)    | Godkänd |
 | 1.8   | 2018-05-13|     Release 1.2 |  [Arkivering 1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)    | Godkänd |
 | 1.9   | 2018-05-13|     Release 1.2 |  [Arkivering 1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)    | Godkänd |
+| 1.10   | 2018-05-13|     Release 1.2 |  [Arkivering 1.10](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)    | Kan inte testa|
 ---
 
 
@@ -212,3 +213,20 @@ Release 1.2
 Godkänd
 * **Analys:** 
 Förväntat resultat uppnås. 
+
+### Testfall #10
+* **Datum:** 2018-05-13 
+* **Systemversion:** 
+Release 1.2
+* **Test:** [Arkivering 1.10](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)
+* **Beskrivning av testmiljö:** 
+* Dator:
+    - Modell: HP Pavilion Laptop 14-bf1xx
+    - Processor: Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz 1.80GHz
+    - Minne: 8.00 GB
+  * Operativsystem: 64-bit operating system, x64-based processor
+  * Webbläsare: Google Chrome Version 66.0
+* **Status:** 
+Kan inte testa
+* **Analys:** 
+Fanns inget test att följa.
