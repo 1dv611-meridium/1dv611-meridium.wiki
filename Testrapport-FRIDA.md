@@ -19,6 +19,7 @@ Status godkänd/icke godkänd
 | 1.11   | 2018-05-13|     Release 1.2 |  [Arkivering 1.11](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)    | Godkänd |
 | 2.1   | 2018-05-13|     Release 1.2 |  [Arkivering 2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-2)    | Godkänd |
 | 2.2   | 2018-05-13|     Release 1.2 |  [Arkivering 2.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-2)    | Godkänd |
+| 2.3   | 2018-05-13|     Release 1.2 |  [Arkivering 2.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-3)    | Godkänd |
 ---
 
 
