@@ -135,6 +135,6 @@ Uppdaterad: 2018-05-11
 ### Förväntat resultat
 * Du blir skickad till startsidan.
 * En notifikation som indikerar att lösenordet har uppdaterats.
-* Du blir ej inloggad, _Logga ut_ syns i menyn.
+* Du blir ej inloggad, _Logga in_ syns i menyn.
 
 ---
