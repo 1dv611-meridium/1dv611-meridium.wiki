@@ -79,7 +79,7 @@ Mer kommandon och en detaljerad beskrivning finns på [HTTrack User Guide](http:
 **Lista sparade schemaläggningar**  
 Skapad: 2018-05-10   
 Uppdaterad: 2018-05-10  
-> För att kunna hantera och ändra inställningar på en schemaläggning.
+> För att kunna hantera och ändra inställningar på en schemaläggning behövs tidigare schemaläggningar sparas och kunna listas.
 
 ### Förkrav
 1. [Schemaläggning Test #1 - Schemalägg en arkivering](#Test-1)
@@ -89,8 +89,7 @@ Uppdaterad: 2018-05-10
 2. Bekräfta att minst 2 rader visas (från [test #1 (schemalägg en arkivering)](#Test-1) och [ test #2 (schemalägg en avancerad arkivering)](#Test-2)) och sorterade efter senast tillagd. (OBS: Ej efter kolumnen _Senast uppdaterad_)
 
 ### Förväntat resultat
-- Sidan laddas om.
-- En notifikation som indikerar att en arkivering är **sparad**.
+- Minst 2 rader syns.
 
 ---
 
