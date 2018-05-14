@@ -31,6 +31,7 @@ Status godkänd/icke godkänd
 | 3.3   | 2018-05-13|     Release 1.2 |  [Arkivering 3.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-3)    | Godkänd|
 | 3.4   | 2018-05-13|     Release 1.2 |  [Arkivering 3.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-4)    | Kan inte testa|
 | 3.5   | 2018-05-13|     Release 1.2 |  [Arkivering 3.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-5)    | Godkänd|
+| 3.6   | 2018-05-13|     Release 1.2 |  [Arkivering 3.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-6)    | Godkänd|
 ---
 
 
@@ -504,3 +505,20 @@ Release 1.2
    Godkänd
 * **Analys:** 
    - Resultatet stämmer överens med det förväntade
+
+### Testfall #6
+* **Datum:** 2018-05-13 
+* **Systemversion:** 
+Release 1.2
+* **Test:** [Arkivering 3.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-6)
+* **Beskrivning av testmiljö:** 
+* Dator:
+    - Modell: HP Pavilion Laptop 14-bf1xx
+    - Processor: Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz 1.80GHz
+    - Minne: 8.00 GB
+  * Operativsystem: 64-bit operating system, x64-based processor
+  * Webbläsare: Google Chrome Version 66.0
+* **Status:** 
+   Godkänd
+* **Analys:** 
+   - Resultatet stämmer överens med det förväntade. Dock kommer inte "Logga ut" upp i menyn som det står på det förväntade resultatet. Det står även att man inte ska bli inloggad och det blir jag inte. 
