@@ -62,8 +62,7 @@ Skapad: 2018-05-11
 Uppdaterad: 2018-05-11  
 
 ### Förkrav
-1. [Användarhantering Test #1 - Registrera användare](#test-1)
-2. [Användarhantering Test #2 - Logga ut](#test-2)
+1. [Användarhantering Test #2 - Logga ut](#test-2)
 
 ### Instruktion
 1. Klicka på menyn _Logga in_.
@@ -120,8 +119,7 @@ Uppdaterad: 2018-05-11
 > Man skall kunna återställa sitt lösenord genom funktionen "Glömt lösenord?"
 
 ### Förkrav
-1. [Användarhantering Test #1 - Registrera användare](#test-1)
-2. [Användarhantering Test #2 - Logga ut](#test-2)
+1. [Användarhantering Test #2 - Logga ut](#test-2)
 
 ### Instruktion
 1. Klicka på menyn _Logga in_.
