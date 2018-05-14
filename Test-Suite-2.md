@@ -1,3 +1,4 @@
+
 # Schemaläggning
 Info om kolumnerna i tabellen nedan
 * Id: Testfall
@@ -6,49 +7,50 @@ Info om kolumnerna i tabellen nedan
 * Typ: Typ av test t.ex. Negativ/Explorativ/Stresstestning
 * Datum: Datum då senaste testet gjordes
 * Status: Status senaste gången testen kördes
-* Åtgärd: Om testet ej gick igenom så skall en Issue skapas och länkas in här
 
-| Id | Namn | Krav | Typ av test | Datum | Status | Åtgärd |
-|:--:|------|------|-------------|-------|--------|--------|
-| 1  |[Schemalägg en arkivering](#test-1)|[2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 2  |[Schemalägg en avancerad arkivering](#test-2)|[2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 3  |[Lista sparade schemaläggningar](#test-3)|[3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 4  |[Ändra inställningar på en sparad schemaläggning](#test-4)||||||
-| 5  |[Kör en schemaläggning](#test-5)||||||
-| 6  |[Pausa en schemaläggning](#test-6)||||||
-| 7  |[Starta en schemaläggning](#test-7)||||||
-| 8  |[Radera sparade schemaläggningar](#test-8)||||||
-| 9  |[Lista arkiveringshistorik per schemaläggning](#test-9)|[3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| Id | Namn | Krav | Typ av test | Datum | Status | 
+|:--:|------|------|-------------|-------|--------|
+| 1  |[Schemalägg en arkivering](#test-1)|[2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
+| 2  |[Schemalägg en avancerad arkivering](#test-2)|[2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
+| 3  |[Lista sparade schemaläggningar](#test-3)|[3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
+| 4  |[Ändra inställningar på en sparad schemaläggning](#test-4)|||2018-05-14|Ok|
+| 5  |[Kör en schemaläggning](#test-5)|||2018-05-14|Ok|
+| 6  |[Pausa en schemaläggning](#test-6)|||2018-05-14|Ok|
+| 7  |[Starta en schemaläggning](#test-7)|||2018-05-14|Ok|
+| 8  |[Radera sparade schemaläggningar](#test-8)|||2018-05-14|Ok|
+| 9  |[Lista arkiveringshistorik per schemaläggning](#test-9)|[3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
 
 ---
 ### Test #1 
 **Schemalägg en arkivering**  
 Skapad: 2018-05-10   
-Uppdaterad: 2018-05-10  
+Uppdaterad: 2018-05-14  
 > Användaren ska kunna schemalägga hur ofta arkiveringen av den valda webbplatsen ska ske.
 
 ### Förkrav
-1. [Användarhantering Test #2 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+1. [Användarhantering Test #3 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-3)
 
 ### Instruktion
 1.  Klicka på menyn _Arkivera_.
 2. Konfirmera att fliken _Inställningar_ och inte _Avancerade inställningar_ är vald.
 3. Ange en webbadress till en webbplats som skall arkiveras i fältet _Huvuddomän_.
-4. Lämna fälten _Subdomäner_ och _Sidor att exkludera_ tomma, _Robots_ och _Mappstruktur_ kan vara de förinställda värdena.
+4. Lämna fälten _Subdomäner_ och _Sidor att exkludera_ tomma. Inställningarna _Följ webbplatsens regler_ och _Mappstruktur_ kan vara de förinställda värdena.
 5. Välj ett alternativ på inställningen _Schemaläggning_
 6. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
-7. Klicka på knappen _Spara_.
+7. Klicka på knappen _Arkivera_.
 
 ### Förväntat resultat
 - Sidan laddas om.
 - En notifikation som indikerar att en arkivering är **sparad**.
+- Klicka på menyn _Mina arkiveringar_, bekräfta att en ny rad visas med kolumnen _Senast uppdaterad_ var bara för några sekunder sedan.
+- Bekräfta att kolumnen _Schemalagd_ visar det val du gjorde.
 
 ---
 
 ### Test #2  
 **Schemalägg en avancerad arkivering**  
 Skapad: 2018-05-10   
-Uppdaterad: 2018-05-10  
+Uppdaterad: 2018-05-14  
 > Användaren ska kunna schemalägga hur ofta arkiveringen av den valda webbplatsen ska ske.  
 > Under fliken _Avancerade inställningar_ kan man skriva avancerade kommandon (s.k. "rådata") som skickas direkt till HTTrack. Senare är tanken att endast administratören ska kunna använda sig av rådata alternativet.
 
@@ -58,20 +60,21 @@ Förhandsgranska: `DIN_WEBBADRESS_HÄR -* +*.html +*.css +*.js "+*.jpg*[<150]" "
 Mer kommandon och en detaljerad beskrivning finns på [HTTrack User Guide](http://www.httrack.com/html/fcguide.html).
 
 ### Förkrav
-1. [Användarhantering Test #2 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-2)
+1. [Användarhantering Test #3 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-3)
 
 ### Instruktion
 1. Klicka på menyn _Arkivera_.
 2. Välj fliken _Avancerade inställningar_.
 3. Skriv in ditt kommando.
-4. Välj ett alternativ på inställningen _Schemaläggning_
+4. Välj ett alternativ på inställningen _Schemaläggning_.
 5. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
-6. Klicka på knappen _Spara_.
+6. Klicka på knappen _Arkivera_.
 
 ### Förväntat resultat
 - Sidan laddas om.
 - En notifikation som indikerar att en arkivering är **sparad**.
-- Klicka på menyn _Mina schemaläggningar_, bekräfta att en ny rad visas med kolumnen _Senast uppdaterad_ var bara för några sekunder sedan.
+- Klicka på menyn _Mina arkiveringar_, bekräfta att en ny rad visas med kolumnen _Senast uppdaterad_ var bara för några sekunder sedan.
+- Bekräfta att kolumnen _Schemalagd_ visar den val du gjorde.
 
 ---
 
