@@ -159,7 +159,7 @@ Uppdaterad: 2018-05-07
 
 ---
 ### Test #8
-**Ladda ner tidigare arkiveringar**
+**Ladda ner tidigare arkiveringar**  
 Skapad: 2018-04-26  
 Uppdaterad: 2018-05-07  
 > I menyn _Mina arkiveringar_ listas innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
