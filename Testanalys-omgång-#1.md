@@ -1,6 +1,6 @@
 **Systemversion:** Release 1.2  
 **Datum:** 2018-05-14
-
+Detta är till för att sammanställa synpunkter och eventuella fel som uppstod under de olika testomgångarna.
 ## Analys
 1. [Test Användarhantering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3): Test 2 och 3 borde byta plats.
 2. [Test arkivering #4 Ange särskilda inställningar per arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)  
