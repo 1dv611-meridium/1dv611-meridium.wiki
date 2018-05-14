@@ -1,2 +1,2 @@
 _Frida Melin, Robin Nowakowski, Simon Österdahl, Rosa Ekström & Alex Naga,
-**Linnéuniversitetet**_
+**Linnéuniversitetet 2018**_
