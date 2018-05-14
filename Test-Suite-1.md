@@ -10,13 +10,12 @@ Info om kolumnerna i tabellen nedan
 
 | Id | Namn | Krav | Typ av test | Datum | Status |
 |:--:|------|------|-------------|-------|--------|
-| 1  |[Webbadress för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 4.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
+| 1  |[Webbadress för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 4.1, 1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
 | 2  |[Komprimerad fil](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
 | 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
-| 4  |[Ange särskilda inställningar per arkivering](#test-4)|[1.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
-| 5 |[Lista tidigare arkiveringar](#test-5)|[3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
+| 4  |[Ange särskilda inställningar per arkivering](#test-4)|[1.4, 1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
+| 5  |[Lista tidigare arkiveringar](#test-5)|[1.7, 3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
 | 6  |[Förhandsgranska arkiveringar](#test-6)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
-| 7  |[Kunna ange flera webbplatser för arkivering](#test-7)|[1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
 | 8 |[Ladda ner tidigare arkiveringar](#test-8)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
 | 9  |[Radera tidigare arkiveringar](#test-9)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
 | 10 |Verifiering av äganderätt av webbplats[](#test-10)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)||||
@@ -44,8 +43,10 @@ Uppdaterad: 2018-05-14
 * Sidan laddas om.
 * En notifikation som indikerar att en arkivering är **startad**.
 * Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
+* Klicka på menyn _Mina arkiveringar_, bekräfta att en ny rad visas med kolumnen _Senast uppdaterad_ var bara för några sekunder sedan.
 
 ---
+
 ### Test #2
 **Komprimerad fil**  
 Skapad: 2018-04-26  
@@ -98,6 +99,7 @@ Uppdaterad: 2018-05-14
 ### Förväntat resultat
 * En notifikation som indikerar att en arkivering är **startad**.
 * Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
+* Klicka på menyn _Mina arkiveringar_, bekräfta att en ny rad visas med kolumnen _Senast uppdaterad_ var bara för några sekunder sedan.
 
 ---
 
@@ -145,26 +147,6 @@ Uppdaterad: 2018-05-14
 * Det skall gå att navigera via lokala länkar (se adressfältet).
 * Externa länkar går till den externa webbplatsen (se adressfältet).
 * Alla lokala länkar skall fungera lokalt (se adressfältet).
-
----
-### Test #7
-**Kunna ange flera webbplatser för arkivering**  
-Skapad: 2018-04-26  
-Uppdaterad: 2018-05-07  
-> Detta och schemaläggningsfunktionen bygger på att man kan spara sina inställningar per arkivering, på så vis kunna ha flera olika startpunkter för arkivering.
-
-### Förkrav
-1. [Användarhantering Test #3 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-3)
-
-### Instruktion
-1. Ange en webbadress till en webbplats som skall arkiveras i fältet _Huvuddomän_.
-2. Lämna fälten _Subdomäner_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara de förinställda värdena.
-3. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
-4. Klicka på knappen _Spara_.
-
-### Förväntat resultat
-* En notifikation som indikerar att en arkivering är **sparad**.
-* I menyn _Mina schemaläggningar_ listas dina sparade webbplatser.
 
 ---
 
