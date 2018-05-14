@@ -11,8 +11,8 @@ Info om kolumnerna i tabellen nedan
 | Id | Namn | Krav | Typ av test | Datum | Status | Åtgärd |
 |:--:|------|------|-------------|-------|--------|--------|
 | 1  |[Registrera en användare](#test-1)|[3.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 2  |[Logga in](#test-2)|[3.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 3  |[Logga ut](#test-3)|[3.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 2  |[Logga ut](#test-2)|[3.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
+| 3  |[Logga in](#test-3)|[3.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 4  |Radera anvädare[](#test-4)|[3.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 5  |[Uppdatera kontoinformation](#test-5)|[3.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
 | 6  |[Glömt lösenord funktionalitet](#test-6)||||||
@@ -40,27 +40,6 @@ Uppdaterad: 2018-05-11
 ---
 
 ### Test #2
-**Logga in**  
-Skapad: 2018-05-11  
-Uppdaterad: 2018-05-11  
-
-### Förkrav
-1. [Användarhantering Test #1 - Registrera användare](#test-1)
-2. [Användarhantering Test #3 - Logga ut](#test-3)
-
-### Instruktion
-1. Klicka på menyn _Logga in_.
-2. Ange din e-postadress och lösenord.
-3. Klicka på knappen _Logga in_.
-
-### Förväntat resultat
-* Du blir skickad till startsidan.
-* En notifikation som hälsar dig välkommen syns.
-* Nya menyknappar har tillkommit, _Logga ut_ syns i menyn.
-
----
-
-### Test #3
 **Logga ut**  
 Skapad: 2018-05-11  
 Uppdaterad: 2018-05-11  
@@ -74,6 +53,28 @@ Uppdaterad: 2018-05-11
 ### Förväntat resultat
 * Du blir skickad till startsidan.
 *  _Registrera_ och _Logga in_ syns i menyn.
+
+---
+
+### Test #3
+**Logga in**  
+Skapad: 2018-05-11  
+Uppdaterad: 2018-05-11  
+
+### Förkrav
+1. [Användarhantering Test #1 - Registrera användare](#test-1)
+2. [Användarhantering Test #2 - Logga ut](#test-2)
+
+### Instruktion
+1. Klicka på menyn _Logga in_.
+2. Ange din e-postadress och lösenord.
+3. Klicka på knappen _Logga in_.
+
+### Förväntat resultat
+* Du blir skickad till startsidan.
+* En notifikation som hälsar dig välkommen syns.
+* Nya menyknappar har tillkommit, _Logga ut_ syns i menyn.
+
 ---
 
 ### Test #4
@@ -120,7 +121,7 @@ Uppdaterad: 2018-05-11
 
 ### Förkrav
 1. [Användarhantering Test #1 - Registrera användare](#test-1)
-2. [Användarhantering Test #3 - Logga ut](#test-3)
+2. [Användarhantering Test #2 - Logga ut](#test-2)
 
 ### Instruktion
 1. Klicka på menyn _Logga in_.
