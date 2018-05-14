@@ -27,6 +27,7 @@ Status godkänd/icke godkänd
 | 2.8   | 2018-05-13|     Release 1.2 |  [Arkivering 2.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-8)    | Godkänd|
 | 2.9   | 2018-05-13|     Release 1.2 |  [Arkivering 2.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-9)    | Godkänd|
 | 3.1   | 2018-05-13|     Release 1.2 |  [Arkivering 3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-1)    | Godkänd|
+| 3.2   | 2018-05-13|     Release 1.2 |  [Arkivering 3.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-2)    | Godkänd|
 ---
 
 
@@ -432,3 +433,20 @@ Release 1.2
 Godkänd
 * **Analys:** 
    - Resultatet stämmer överens med det förväntade. Dock behöver lösenordet inte vara 8 tecken utan jag kunde skapa 1 med 7 tecken. Jag tror gränsen är 6 tecken? 
+
+### Testfall #2
+* **Datum:** 2018-05-13 
+* **Systemversion:** 
+Release 1.2
+* **Test:** [Arkivering 3.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-2)
+* **Beskrivning av testmiljö:** 
+* Dator:
+    - Modell: HP Pavilion Laptop 14-bf1xx
+    - Processor: Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz 1.80GHz
+    - Minne: 8.00 GB
+  * Operativsystem: 64-bit operating system, x64-based processor
+  * Webbläsare: Google Chrome Version 66.0
+* **Status:** 
+Godkänd
+* **Analys:** 
+   - Resultatet stämmer överens med det förväntade.
