@@ -10,7 +10,7 @@ Info om kolumnerna i tabellen nedan
 
 | Id | Namn | Krav | Typ av test | Datum | Status |
 |:--:|------|------|-------------|-------|--------|
-| 1  |[Webbadress för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 4.1, 1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
+| 1  |[Webbadress för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 1.7, 4.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
 | 2  |[Komprimerad fil](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
 | 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
 | 4  |[Ange särskilda inställningar per arkivering](#test-4)|[1.4, 1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
