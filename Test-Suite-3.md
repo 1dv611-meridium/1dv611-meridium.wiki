@@ -25,7 +25,7 @@ Skapad: 2018-05-11
 Uppdaterad: 2018-05-11  
 
 ### Förkrav
-1. Ett lösenord som är minst 8 tecken långt, en stor bokstav, en liten bokstav och en siffra.
+1. Ett lösenord som är minst 6 tecken långt, en stor bokstav, en liten bokstav och en siffra.
 
 ### Instruktion
 1. Klicka på menyn _Registrera_.
