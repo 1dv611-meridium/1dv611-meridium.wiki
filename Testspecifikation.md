@@ -23,3 +23,5 @@ Inbyggd användarhantering, så för att göra de "inloggade" delarna krävs det
 
 Buggar som uppstår hamnar i _issues_ här på GitHub och kan de kopplas till tester så läggs de in i kolumnen _åtgärd_.
 
+## Testanalys
+* [Testanalys #1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Testanalys-omg%C3%A5ng-%231) 2018-05-14
