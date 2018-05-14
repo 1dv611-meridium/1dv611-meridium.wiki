@@ -29,6 +29,7 @@ Status godkänd/icke godkänd
 | 3.1   | 2018-05-13|     Release 1.2 |  [Arkivering 3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-1)    | Godkänd|
 | 3.2   | 2018-05-13|     Release 1.2 |  [Arkivering 3.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-2)    | Godkänd|
 | 3.3   | 2018-05-13|     Release 1.2 |  [Arkivering 3.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-3)    | Godkänd|
+| 3.4   | 2018-05-13|     Release 1.2 |  [Arkivering 3.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-4)    | Kan inte testa|
 ---
 
 
@@ -468,3 +469,20 @@ Release 1.2
 Godkänd
 * **Analys:** 
    - Resultatet stämmer överens med det förväntade. Dock borde Test 2 och 3 byta plats. 
+
+### Testfall #4
+* **Datum:** 2018-05-13 
+* **Systemversion:** 
+Release 1.2
+* **Test:** [Arkivering 3.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-4)
+* **Beskrivning av testmiljö:** 
+* Dator:
+    - Modell: HP Pavilion Laptop 14-bf1xx
+    - Processor: Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz 1.80GHz
+    - Minne: 8.00 GB
+  * Operativsystem: 64-bit operating system, x64-based processor
+  * Webbläsare: Google Chrome Version 66.0
+* **Status:** 
+
+* **Analys:** 
+   - Saknas instruktioner och kan därför inte testa. 
