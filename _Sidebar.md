@@ -19,7 +19,7 @@
 
 ## Testning
 
-* [Testspecifikation](Testspecifikation)
+* [Testspecifikation](Testspecifikation) & [Analys](Testspecifikation#testanalys)
 * [Test Suite 1 - Arkivering](Test-Suite-1)
 * [Test Suite 2 - Schemaläggning](Test-Suite-2)
 * [Test Suite 3 - Användarhantering](Test-Suite-3)
