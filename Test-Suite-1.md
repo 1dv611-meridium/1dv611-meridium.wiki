@@ -38,7 +38,7 @@ Uppdaterad: 2018-05-14
 3. Ange en webbadress till en webbplats som skall arkiveras i fältet _Huvuddomän_.
 4. Lämna fälten _Subdomäner_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara de förinställda värdena.
 5. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
-6. Klicka på knappen _Arkivera och spara_.
+6. Klicka på knappen _Arkivera_.
 
 ### Förväntat resultat
 * Sidan laddas om.
@@ -93,7 +93,7 @@ Uppdaterad: 2018-05-14
 ### Instruktion
 1. Ange en webbadress till en webbplats som skall arkiveras i fältet _Huvuddomän_.
 2. Resterande fält är till för att göra egna inställningar. Dokumentera vilka inställningar som görs och resultatet för eventuell felsökning.
-3. Tryck på knappen _Arkivera och spara_.
+3. Tryck på knappen _Arkivera_.
 
 ### Förväntat resultat
 * En notifikation som indikerar att en arkivering är **startad**.
