@@ -1,10 +1,11 @@
-Tabell som sammanfattar varje testfall
+Tabell som sammanfattar varje testfall  
+Id = testfalls id  
 
-|   Id  | Datum | Systemversion | Test                         | Status |
-|:-----:|-------|---------------|------------------------------|--------|
-|   1   |       |               | [Namn](Länk-till-test-suite) |        |
-|       |       |               |                              |        |
-|       |       |               |                              |        |
+|        Id        | Datum | Systemversion | Test                         | Status |
+|:----------------:|-------|---------------|------------------------------|--------|
+| [1](#testfall-1) |       |               | [Namn](Länk-till-test-suite) |        |
+|                  |       |               |                              |        |
+|                  |       |               |                              |        |
 
 
 ---
