@@ -150,7 +150,7 @@ Uppdaterad: 2018-05-14
 
 ---
 
-### Test #8
+### Test #7
 **Ladda ner tidigare arkiveringar**  
 Skapad: 2018-04-26  
 Uppdaterad: 2018-05-07  
@@ -170,7 +170,7 @@ Uppdaterad: 2018-05-07
 * Eventuella filer skall gå att laddas ner.
 * Externa länkar skall gå till externa webbsidor (se adressfältet).
 ---
-### Test #9
+### Test #8
 **Radera tidigare arkiveringar**  
 Skapad: 2018-04-26  
 Uppdaterad: 2018-04-26  
@@ -190,7 +190,7 @@ Uppdaterad: 2018-04-26
 * Ladda om sidan för att bekräfta att filen är raderad.
 
 ---
-### Test #10
+### Test #9
 **Verifiering av äganderätt av webbplats**  
 Skapad: 2018-05-07  
 Uppdaterad: 2018-05-07  
@@ -206,7 +206,7 @@ Uppdaterad: 2018-05-07
 * 
 
 ---
-### Test #11
+### Test #10
 **Avancerad arkivering**  
 Skapad: 2018-05-07  
 Uppdaterad: 2018-05-10  
@@ -235,7 +235,7 @@ Mer kommandon och en detaljerad beskrivning finns på [HTTrack User Guide](http:
 
 ---
 
-### Test #12
+### Test #11
 **Ladda ner tidigare arkivering**  
 Skapad: 2018-05-14   
 Uppdaterad: 2018-05-14  
