@@ -27,7 +27,6 @@ Tabell som sammanfattar varje testfall.
 * **Analys**
     - **URL:** _http://flexboxfroggy.com_
     - Resultatet blev som förväntat. Datumen stämde bra. Hade varit skönt att få en indikation över hur långt httrack har kommit, eller iallafall att det körs en arkivering.
----
 
 ---
 ### Testfall #2
@@ -41,7 +40,6 @@ Tabell som sammanfattar varje testfall.
 * **Status:** Godkänd
 * **Analys**
     - Resultatet blev som förväntat.
----
 
 ---
 ### Testfall #3
@@ -55,7 +53,6 @@ Tabell som sammanfattar varje testfall.
 * **Status:** Godkänd
 * **Analys**
     - Resultatet blev som förväntat. Hela sidan fungerade.
----
 
 ---
 ### Testfall #4
@@ -85,7 +82,6 @@ Tabell som sammanfattar varje testfall.
         - Mappstruktur: 1
         - Schemaläggning: Varje månad
         - Resultat: Arkiverningen fungerade men jag fick inte något email.
----
 
 ---
 ### Testfall #5
@@ -99,7 +95,6 @@ Tabell som sammanfattar varje testfall.
 * **Status:** Godkänd
 * **Analys**
     - Resultatet blev som förväntat.
----
 
 ---
 ### Testfall #6
@@ -113,7 +108,6 @@ Tabell som sammanfattar varje testfall.
 * **Status:** Godkänd
 * **Analys**
     - Resultatet blev över förväntan. Hela spelet fungerade.
----
 
 ---
 ### Testfall #7
@@ -127,7 +121,6 @@ Tabell som sammanfattar varje testfall.
 * **Status:** Godkänd
 * **Analys**
     - Resultatet blev som förväntat. Hela sidan fungerade.
----
 
 ---
 ### Testfall #8
@@ -141,7 +134,6 @@ Tabell som sammanfattar varje testfall.
 * **Status:** Godkänd
 * **Analys**
     - Resultatet blev som förväntat.
----
 
 ---
 ### Testfall #9
@@ -154,7 +146,6 @@ Tabell som sammanfattar varje testfall.
     - Webbläsare: Google Chrome v. 66.0.3359.139 x64
 * **Status:** Ej testbar
 * **Analys**
----
 
 ---
 ### Testfall #10
@@ -174,7 +165,6 @@ Tabell som sammanfattar varje testfall.
     - **Kommando 2:** _http://flexboxfroggy.com -* +*.html +*.css +*.js "+*.jpg*[<150]" "+*.png*[<150]"_
         - Schemaläggning: Ingen
         - Resultat: Inställningen sparades men ingen arkiverning skapades och jag fick inte något email.
----
 
 ---
 ### Testfall #11
@@ -188,4 +178,3 @@ Tabell som sammanfattar varje testfall.
 * **Status:** Ej testbar
 * **Analys**
     - Ingen arkivering fanns tillgänglig.
----
