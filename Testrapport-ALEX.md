@@ -77,7 +77,7 @@ Tabell som sammanfattar varje testfall.
         - Schemaläggning: Varje dag
         - Resultat: Arkiverningen fungerade men jag fick inte något email.
 
-            * Inställningar 2:
+    * Inställningar 2:
         - Huvuddomän: _http://flexboxfroggy.com_
         - Subdomän:
         - Sidor att exkludera:
