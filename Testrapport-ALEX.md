@@ -1,3 +1,5 @@
+Tabell som sammanfattar varje testfall.
+
 |          Id          | Datum      | Systemversion | Test                                                                                       | Status     |
 |:--------------------:|------------|---------------|--------------------------------------------------------------------------------------------|------------|
 |  [1.1](#testfall-1)  | 2018-05-16 | Release 1.3   | [Test #1.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)   | Godkänd    |
