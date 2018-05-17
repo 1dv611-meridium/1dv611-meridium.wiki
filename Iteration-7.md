@@ -1,3 +1,7 @@
+## Mål
+Då vi ligger lite efter med testerna för projektet är det i huvudfokus denna veckan. Vi har som mål att alla ska genomföra alla testfall, var och en har en individuell testrapport där man fyller i resultatet. 
+
+## Analys
 Iteration 7 har vi gjort följande:
 
 * Haft handledningsmöte 
@@ -17,3 +21,10 @@ Eftersom nästa iterations mål är rapport ska vi även börja dela upp arbetet
 En sak som lagts mycket fokus på är testningen. Alla i gruppen ska skriva alla tester individuellt ur ett objektivt perspektiv. Det som kan vara jobbigt i den situationen är att alla i gruppen är så bekanta med systemet så testningen måste göras noggrant och ur ett opartiskt och oengagerat öga. 
 
 Trots brist på fysiska träffar och röda dagar har gruppen arbetat effektivt. Då en röd dag inföll på en av arbetsdagarna sades det att det inte var obligatoriskt att delta på gruppmötena eller ens jobba. Men alla var med och är villiga att jobba distans trots röd dag, vilket säger en del om hur seriösa gruppen är med arbetet. 
+
+## Risker
+* Tid
+* Tester
+
+## Tidsrapport
+[Tidsrapport](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE)
