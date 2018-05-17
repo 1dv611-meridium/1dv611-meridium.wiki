@@ -1,3 +1,8 @@
+## Mål
+Då vi suttit och arbetat med olika delar i projektet är det svårt att förstå hela koden, vi ska därför någon gång denna veckan gå igenom alla filer tillsammans. Samtidigt som vi går igenom koden vill vi också skriva om den så vi följer samma kodstandard överallt. Denna veckan ska vi också presentera vår elaborationfas. 
+Vi fortsätter arbeta bort de issues vi har, var och en arbetar med dem de har tilldelade. 
+
+## Analys
 Iteration 6 har vi gjort följande:
 
 * Haft gruppmöten
@@ -28,3 +33,9 @@ Presentation powerpoint https://docs.google.com/presentation/d/1YRsMQko5mlfGLlBE
 
 
 Kommentarer till presentation https://docs.google.com/document/d/12Can39FWibofjwiD8Bmp4dTGe10ZG7XSaxI0MHvLX4U/edit?usp=sharing
+
+## Risker
+* Tid
+
+## Tidsrapport
+[Tidsrapport](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE)
