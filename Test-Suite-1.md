@@ -57,7 +57,7 @@ Uppdaterad: 2018-05-07
 1. [Arkivering Test #1 - Arkivering](#test-1)
 
 ### Instruktion
-1. 1. Ladda ner filen genom att trycka på nedladdningslänken i den mottagna e-posten.
+1. Ladda ner filen genom att trycka på nedladdningslänken i den mottagna e-posten.
 
 ### Förväntat resultat
 * Nedladdning av en komprimerad fil startas.
