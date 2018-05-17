@@ -4,16 +4,16 @@
 * [Visionsdokument](Visionsdokument)
 * [Risklista](Risklista)
 * [Tidsrapport](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE)
-* Analys av iterationer
-    * [Analys av iteration 0](Iteration-0)
-    * [Analys av iteration 1](Iteration-1)
-    * [Analys av iteration 2](Iteration-2)
-    * [Analys av iteration 3](Iteration-3)
-    * [Analys av iteration 4](Iteration-4)
-    * [Analys av iteration 5](Iteration-5)
-    * [Analys av iteration 6](Iteration-6)
-    * [Analys av iteration 7](Iteration-7)
-    * [Analys av iteration 8](Iteration-8)
+* Iterationsplaner
+    * [Iteration 0](Iteration-0)
+    * [Iteration  1](Iteration-1)
+    * [Iteration  2](Iteration-2)
+    * [Iteration  3](Iteration-3)
+    * [Iteration  4](Iteration-4)
+    * [Iteration  5](Iteration-5)
+    * [Iteration  6](Iteration-6)
+    * [Iteration  7](Iteration-7)
+    * [Iteration  8](Iteration-8)
 
 
 
