@@ -1,4 +1,5 @@
 ## Mål
+Få i ordning dokumentationen, vi har fått tillbaka opponering på inceptionsfasen så nu vill vi kolla igenom och rätta till det som inte är bra. Vi vill få igång testningen genom att börja skriva testfall. Vi funderar på att använda Docker, vi vill därför undersöka det och se om det kan passa oss. 
 
 ## Analys av iteration 3
 
