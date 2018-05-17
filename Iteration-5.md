@@ -1,4 +1,6 @@
 ## Mål
+Då vi upptäckte förra veckan att det hade gjorts lite dubbelarbete under helgen vill vi nu strukturera upp det bättre. Vi har även problem med att veta vad vi ska fixa till då vi upptäcker små buggar hela tiden. Det har tidigare blivit att vi släppt det vi hållit på med för att fixa buggarna istället.
+Vårt mål denna veckan är därför att skapa issues för alla buggar som vi sedan tilldelar deltagarna i gruppen. Då undviker vi att två personer sitter och gör samma sak. Vi kan också hålla koll på hur mycket saker vi har kvar att göra. 
 
 ## Analys
 Iteration 5 har vi gjort följande:
@@ -18,6 +20,7 @@ Något som vi implementerat ännu mer är att skapa issues för upptäckta bugga
 
 ## Risker
 * Tiden
+* Docker 
 
 ## Tidsrapport
 [Tidsrapport](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE)
