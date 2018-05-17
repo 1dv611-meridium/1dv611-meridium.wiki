@@ -24,6 +24,6 @@ Mycket tid i denna iteration har varit "småsaker" implementera så alla små fu
 
 ## Risker
 * HTTrack 
-
+* Dubbelarbete
 ## Tidsrapport
 [Tidsrapport](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE)
