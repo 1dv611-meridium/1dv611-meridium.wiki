@@ -1,4 +1,6 @@
-# Analys av iteration 3
+## Mål
+
+## Analys av iteration 3
 
 Iteration 3 har vi gjort följande:
 * Opponerat en grupp 1 på deras inceptionfas (dokumentation)
@@ -23,3 +25,10 @@ Den här iterationen har elaboration-fasen inletts. Gruppen har arbetat på som 
 Som iterationerna innan har vi fortsatt implementera de arbetsuppgifter som inte blev klara föregående iterationen. Har även lagt till nya uppgifter. En annan sak som gruppen gjort är att opponera en annan grupps inceptionfas. På så sätt fick vi inblick i vårat eget, vad vi gjort bra och vad vi missat. Vi har även mottagit en detaljerad opponering av vår egna dokumentation av en annan grupp som gruppen ska gå igenom mer noggrant nästa iteration. 
 
 Iterationen har gått bra, särskilt med kundmötet som var lyckat. Däremot har en av riskerna på risklistan inträffat. Sjukdom kombinerat med bortrest/kan ej närvara vilket innebar att det bara var tre medlemmar i projektet på plats vissa dagar. Blev lite mindre gjort än planerat men tack vare god kommunikation mellan de projektmedlemmar som var på plats och de som inte var närvarande fick gruppen tillsammans mycket gjort ändå. 
+
+## Risker
+* Minskad arbetskraft, två personer i gruppen var borta vilket påverkade planeringen en aning. 
+* HTTrack 
+
+## Tidsrapport 
+[Tidsrapport](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE)
