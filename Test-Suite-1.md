@@ -28,6 +28,9 @@ Skapad: 2018-04-26
 Uppdaterad: 2018-05-14   
 > Tidigare har arkiveringar gjorts manuellt av Meridium via ett vanligt datorprogram, med ett webbgränssnitt så ska Meridiums kunder själv kunna göra egna arkiveringar.
 
+### Postman
+Test 1.1 Create an archive with no settings
+
 ### Förkrav
 1. [Användarhantering Test #3 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-3)
 
@@ -87,6 +90,9 @@ Uppdaterad: 2018-05-07
 Skapad: 2018-04-26  
 Uppdaterad: 2018-05-14  
 > Subdomäner, sidor att exkludera, följa robots.txt, sidstruktur på den färdiga arkiveringen
+
+### Postman
+Test 1.2 - 2.17 
 
 ### Förkrav
 1. [Användarhantering Test #3 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-3)
@@ -216,6 +222,9 @@ Exempel på kommandon:
 Vanligt kommando: `DIN_WEBBADRESS_HÄR -s0 -N0 -A100000000000 -%c10 -C0 -f2 -q`  
 Förhandsgranska:  `DIN_WEBBADRESS_HÄR -* +*.html +*.css +*.js "+*.jpg*[<150]" "+*.png*[<150]"`  
 Mer kommandon och en detaljerad beskrivning finns på [HTTrack User Guide](http://www.httrack.com/html/fcguide.html).
+
+### Postman
+Test 3 Create an advanced archive
 
 ### Förkrav
 1. [Användarhantering Test #3 - Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#Test-3)
