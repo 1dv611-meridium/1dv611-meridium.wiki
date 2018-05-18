@@ -11,7 +11,7 @@
 
 Utöver en körbar version av applikationen behövs
 
-* [Postman](https://www.getpostman.com/) - Smidigt verktyg att göra API frågor med möjligheten att skapa tester.
+* [Postman](https://www.getpostman.com/) - Smidigt verktyg att göra API-frågor med möjligheten att skapa tester.
 * [Skräddarsydd Postman test collection](https://github.com/1dv611-meridium/1dv611-meridium/blob/master/Arkivdium.postman_collection.json) - En kollektion av automatiska tester som kan köras igång snabbt och smidigt.  
     * Minimal konfiguration krävs - Importera, redigera kollektionens variabler och kör igång!  
     * Inbyggd användarhantering - För att göra de "inloggade" delarna krävs det att man kör testet för att logga in först.
