@@ -1,4 +1,5 @@
 
+
 # Arkivering
 Info om kolumnerna i tabellen nedan
 * Id: Testfall
@@ -14,13 +15,15 @@ Info om kolumnerna i tabellen nedan
 | 2  |[Komprimerad fil](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
 | 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
 | 4  |[Ange särskilda inställningar per arkivering](#test-4)|[1.4, 1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
-| 5  |[Lista tidigare arkiveringar](#test-5)|[1.7, 3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
+| 5  |[Lista sparade arkiveringar](#test-5)|[1.7, 3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
 | 6  |[Förhandsgranska arkiveringar](#test-6)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
-| 7 |[Ladda ner tidigare arkiveringar](#test-7)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
-| 8  |[Radera tidigare arkiveringar](#test-8)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
-| 9  |Verifiering av äganderätt av webbplats[](#test-9)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)||||
-| 10 |[Avancerad arkivering](#test-10)|||2018-05-14|Ok|
-| 11 |[Ladda ner tidigare arkivering](#test-11)|||||
+| 7  |[Ladda ner tidigare arkiveringar](#test-7)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
+| 8  |[Ändra inställningar på en sparad arkivering](#test-8)|||||
+| 9  |[Kör en tidigare arkivering](#test-9)|||||
+| 10 |[Radera tidigare specifik arkivering](#test-10)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
+| 11  |Verifiering av äganderätt av webbplats[](#test-11)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)||||
+| 12 |[Avancerad arkivering](#test-12)|||2018-05-14|Ok|
+| 13 |[Ladda ner tidigare arkivering](#test-13)|||||
 ---
 ### Test #1
 **Webbadress för arkivering via ett webbgränssnitt + Notifiering**   
@@ -36,9 +39,9 @@ Test 1.1 Create an archive with no settings
 
 ### Instruktion
 1. Klicka på menyn _Arkivera_.
-2. Konfirmera att fliken _Inställningar_ och inte _Avancerade inställningar_ är vald.
+2. Bekräfta att fliken _Inställningar_ och inte _Avancerade inställningar_ är vald.
 3. Ange en webbadress till en webbplats som skall arkiveras i fältet _Huvuddomän_.
-4. Lämna fälten _Subdomäner_ och _Sidor att exkludera_ tomma, resten av inställningarna kan vara de förinställda värdena.
+4. Lämna fälten _Subdomäner_ och _Sidor att exkludera_ tomma, resten av de _extra inställningarna_ kan vara de förinställda värdena.
 5. Kontrollera att fältet _E-post_ är ifyllt med den e-postadressen du registrerade dig med.
 6. Klicka på knappen _Arkivera_.
 
@@ -110,7 +113,7 @@ Test 1.2 - 2.17
 ---
 
 ### Test #5
-**Lista tidigare arkiveringar**  
+**Lista sparade arkiveringar**  
 Skapad: 2018-05-07  
 Uppdaterad: 2018-05-14  
 > I menyn _Mina arkiveringar_ listas användarens arkiveringar. Där ska man kunna uppdatera, förhandsgranska, ladda ner och radera sina arkiveringar.
@@ -175,28 +178,77 @@ Uppdaterad: 2018-05-07
 * Bilder skall visas som på orginalsidan.
 * Eventuella filer skall gå att laddas ner.
 * Externa länkar skall gå till externa webbsidor (se adressfältet).
+
 ---
+
 ### Test #8
-**Radera tidigare arkiveringar**  
-Skapad: 2018-04-26  
-Uppdaterad: 2018-04-26  
-> I menyn _Mina arkiveringar_ listas innehåller användarens arkiveringar. Där ska man kunna förhandsgranska, ladda ner, och radera sina arkiveringar.
+**Ändra inställningar på en sparad arkivering**  
+Skapad: 2018-05-10   
+Uppdaterad: 2018-05-18  
 
 ### Förkrav
-1. [Arkivering Test #1 - Arkivering](#test-1)
+1. [Arkivering Test #5 - Lista sparade arkiveringar](#Test-5)
 
 ### Instruktion
-1. Klicka på menyn _Mina arkiveringar_, en lista över ens tidigare arkiveringar syns.
-2. Välj en fil genom att klicka på det röda _X:et_.
+1. Klicka på raden högst upp i tabellen _Mina arkiveringar_.
+2. En ny sida laddas. 
+3. Bekräfta att knapparna _Arkivera nu_ och _Radera_ syns. Knappen _Pausa_ skall inte synas.
+4. Bekräfta att rätt inställningar syns i formuläret samt att inga tidigare arkiveringar syns i tabellen _Tidigare arkiveringar_.
+5. Bekräfta att den nya kryssrutan _Skicka notifikationer_ är ikryssad.
+6. Ändra valfri inställning och tryck på _Spara_.
+
+### Förväntat resultat
+- Sidan laddas om.
+- En notifikation som indikerar att en arkivering är **uppdaterad**.
+- Bekräfta att ändringen du gjorde fortfarande syns.
+- Klicka på menyn _Mina arkiveringar_.
+- Bekräfta att kolumnen _Senast uppdaterad_ har nollställts på raden högst upp i tabellen _Mina arkiveringar_.
+
+---
+
+### Test #9
+**Kör en tidigare arkivering**  
+Skapad: 2018-05-10   
+Uppdaterad: 2018-05-18  
+> Utöver att en arkivering automatiskt körs vid den schemalagda tiden så kan man när som helst starta den manuellt.
+
+### Förkrav
+1. [Arkivering Test #5 - Lista sparade arkiveringar](#Test-5)
+
+### Instruktion
+1. Klicka på en rad i tabellen _Mina arkiveringar_.
+2. En ny sida laddas. 
+3. Klicka på knappen _Arkivera nu_.
+
+### Förväntat resultat
+- Sidan laddas om.
+- En notifikation som indikerar att en arkivering är **startad**.
+- Efter en stund (beroende på angiven hemsida) skall en e-post ha skickats med en fungerande nedladdningslänk.
+- När en e-post har mottagits: Ladda om sidan och bekräfta att en ny rad i listan _Tidigare arkiveringar_ har tillkommit.
+
+---
+
+### Test #10
+**Radera tidigare specifika arkiveringar**  
+Skapad: 2018-04-26  
+Uppdaterad: 2018-05-18  
+> I menyn _Mina arkiveringar_ listas innehåller användarens sparade arkiveringar. Därifrån kan man klicka sig in på en specifik sparad arkiveringsinställning för att kunna göra ändringar i inställningen samt kunna förhandsgranska, ladda ner, och radera tidigare arkiveringar gjorde med den specifika inställningen.
+
+### Förkrav
+1. [Arkivering Test #5 - Lista sparade arkiveringar](#Test-5)
+
+### Instruktion
+1. I listan _Tidigare arkiveringar_ visas tidigare arkiveringar gjorda med den valda inställningen.
+2. Radera en fil genom att klicka på det röda _X:et_.
 3. Klicka på knappen _Radera_ i popuprutan.
 
 ### Förväntat resultat
 * Popuprutan stängs ner och filen försvinner från listan.
-* En notifikation om att filen är raderad visas.
+* En notifikation som indikerar att  filen är **raderad**.
 * Ladda om sidan för att bekräfta att filen är raderad.
 
 ---
-### Test #9
+### Test #11
 **Verifiering av äganderätt av webbplats**  
 Skapad: 2018-05-07  
 Uppdaterad: 2018-05-07  
@@ -212,7 +264,7 @@ Uppdaterad: 2018-05-07
 * 
 
 ---
-### Test #10
+### Test #12
 **Avancerad arkivering**  
 Skapad: 2018-05-07  
 Uppdaterad: 2018-05-10  
@@ -244,7 +296,7 @@ Test 3 Create an advanced archive
 
 ---
 
-### Test #11
+### Test #13
 **Ladda ner tidigare arkivering**  
 Skapad: 2018-05-14   
 Uppdaterad: 2018-05-14  
