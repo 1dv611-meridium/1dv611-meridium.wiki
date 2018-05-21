@@ -45,7 +45,7 @@ Plattform för att skapa applikationen.
 _Version: ^4.16.3_  
 Ramverk för att skapa applikationen.
 
-#### MondoDB
+#### MongoDB
 _Version: 3.6_  
 MongoDB kommer att användas som databas för att spara användarinformation, arkiveringsinställningar och schemaläggningar.
 
