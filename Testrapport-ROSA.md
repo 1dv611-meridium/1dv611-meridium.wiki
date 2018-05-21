@@ -30,6 +30,21 @@ Tabell som sammanfattar varje testfall
 |3.4|11 maj 2018|1.2|[Radera användare](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-4)|Finns ej möjlighet att testa|
 |3.5|11 maj 2018|1.2|[Uppdatera kontoinformation](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-5)|Godkänd|
 |3.6|11 maj 2018|1.2|[Glömt lösenord](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-6)|Godkänd|
+||||||
+|1.1|XX maj 2018|1.4|Webbadress för arkivering via ett webbgränssnitt + Notifiering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)|Ej testad|
+|1.2|XX maj 2018|1.4|[Komprimerad fil](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)|Ej testad|
+|1.3|XX maj 2018|1.4|[Surfbar statisk kopia](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)|Ej testad|
+|1.4|XX maj 2018|1.4|[Ange särskilda inställningar per arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)|Inte godkänd|
+|1.5|XX maj 2018|1.4|[Lista sparade arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)|Ej testad|
+|1.6|XX maj 2018|1.4|[Förhandsgranska arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)|Ej testad
+|1.7|XX maj 2018|1.4|[Lista tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-7)|Ej testad|
+|1.8|XX maj 2018|1.4|[Ändra inställningar på en sparad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)|Ej testad|
+|1.9|XX maj 2018|1.4|[Kör en tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)|Ej testad|
+|1.10|XX maj 2018|1.4|[Radera tidigare specifik arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)|Ej testad|
+|1.11|XX maj 2018|1.4|[Verifiering av äganderätt av webbplats](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)|Finns ej möjlighet att testa|
+|1.12|XX maj 2018|1.4|[	Avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-12)|Ej testad|
+|1.13|XX maj 2018|1.4|[Ladda ner tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-13)|Ej testad|
+||||||
 
 
 
