@@ -25,3 +25,4 @@ Buggar som uppstår hamnar i _issues_ här på GitHub och kan de kopplas till te
 
 ## Testanalys
 * [Testanalys #1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Testanalys-omg%C3%A5ng-%231) 2018-05-14
+* [Testanalys #2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Testanalys-omg%C3%A5ng-%232) 2018-05-21
