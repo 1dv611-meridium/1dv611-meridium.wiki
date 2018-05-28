@@ -367,6 +367,21 @@ Förväntat resultat stämde överens med verkligt resultat.  MEN det står inte
 * **Analys:** Testade på https://rjosih.github.io/ och det verkade fungera bra. Ser ingen bugg eller fel med den här delen. Simpel process, hittar inga fel med funktionaliteten. Funkade lika bra med inställningar som avancerade inställningar. 
 ---
 
+### Testfall #2
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Schemalägg en avancerad arkivering #2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-2)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** 
+Jag testade inställningarna 
+* Kommando: https://rjosih.github.io/ -s0 -N0 -A100000000000 -%c10 -C0 -f2 -q
+* Schemaläggning: Dagligen
+* E-post: rjosih@hotmail.com
+
+Förväntat resultat stämde överens med verkligt resultat. 
+
+---
 
 ### Testfall #3
 * **Datum:** 11 maj 2018
@@ -377,6 +392,17 @@ Förväntat resultat stämde överens med verkligt resultat.  MEN det står inte
 * **Analys:**  Förväntat resultat stämde överens med det verkliga resultatet. Hittar ej några buggar.
 ---
 
+### Testfall #3
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Pausa en schemalagd arkivering #3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-3)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:**  Förväntat resultat stämde överens med verkligt resultat. 
+
+---
+
+
 ### Testfall #4
 * **Datum:** 11 maj 2018
 * **Systemversion:** 1.2
@@ -384,6 +410,15 @@ Förväntat resultat stämde överens med verkligt resultat.  MEN det står inte
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** Godkänd
 * **Analys:**  En ny sida laddas om, där hittar jag knapparna arkivera nu, pausa och radera. Rätt inställningar syns. Nya uppdaterade inställningar synd efter att jag sparat dem. Kommer tillbaka till 'mina schemaläggningar'. En notifikation berättar att schemaläggningen är uppdaterad. När jag går in på samma schemaläggning finns de nya uppdaterade inställningarna. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+---
+
+### Testfall #4
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Ändra inställningar på en sparad schemaläggning #4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-4)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:**  Förväntat resultat stämde överens med verkligt resultat. 
 ---
 
 ### Testfall #5
@@ -395,6 +430,15 @@ Förväntat resultat stämde överens med verkligt resultat.  MEN det står inte
 * **Analys:**  Sidan laddas om, en notifikation berättar att arkiveringen är startad. När jag fått mejlet att arkiveringen är klar läggs den till i 'mina tidigare arkiveringar'. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
 ---
 
+### Testfall #5
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Radera sparade schemaläggningar #5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-5)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:**  Förväntat resultat stämde överens med verkligt resultat. 
+---
+
 ### Testfall #6
 * **Datum:** 11 maj 2018
 * **Systemversion:** 1.2
@@ -403,6 +447,14 @@ Förväntat resultat stämde överens med verkligt resultat.  MEN det står inte
 * **Status:** Godkänd
 * **Analys:**  Knappen ändras från gul till grön med ny text och ikon. Knappen är fortfarande grön även fast sidan laddas om. I 'mina schemalagda arkiveringar' är tabellen gul som indikerar pausningen. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
 ---
+
+### Testfall #6
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Lista arkiveringshistorik per schemaläggning #6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-6)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:**  Förväntat resultat stämde överens med verkligt resultat. 
 
 ### Testfall #7
 * **Datum:** 11 maj 2018
