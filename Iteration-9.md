@@ -16,7 +16,7 @@ Denna iteration har målet att bli klar med rapporten och dokumentation. Störst
 
 Då det är näst sista iterationen vill alla gruppmedlemmar få in så mycket timmar som möjligt men då det är slutdatum i den andra kursen måste vi fokusera att klara även den kursen. Därför blev det inte lika många timmar som önskat. Det har även varit en del frånvaro av olika anledningar. Testerna blev uppdaterade ganska sent i iterationen så alla hann inte göra de nya testerna och därför ska de testas i den sista iterationen. 
 
-Överlag så har det varit få arbetstimmar denna iterationen men rapporten är färdigställd så gott det går. Kommande iteration ska gruppen gemensamt göra sammanfattningen. 
+Överlag så har det varit få arbetstimmar denna iterationen men rapporten är färdigställd så gott det går. Kommande iteration ska gruppen gemensamt göra sammanfattningen. Trots ett få arbetstimmar än tänkt på fick gruppen majoriteten av rapporten gjord och hann även med att göra ett par tester. 
 
 
 
