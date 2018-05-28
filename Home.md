@@ -1,5 +1,5 @@
 ## Rapport
-[Slutrapport (pdf)](files/MeridiumGodkant.pdf "Slutrapport PDF")
+[Slutrapport (pdf)](files/Arkivdium.pdf "Slutrapport PDF")
 
 ## Generellt
 * [Home](Home)
