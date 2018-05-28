@@ -1,22 +1,19 @@
-
-
 # Schemaläggning
 Info om kolumnerna i tabellen nedan
 * Id: Testfall
 * Namn: Beskrivande namn
 * Krav: Spårbarhet till vilket krav detta test tillhör
-* Typ: Typ av test t.ex. Negativ/Explorativ/Stresstestning
 * Datum: Datum då senaste testet gjordes
 * Status: Status senaste gången testen kördes
 
-| Id | Namn | Krav | Typ av test | Datum | Status | 
-|:--:|------|------|-------------|-------|--------|
-| 1  |[Schemalägg en arkivering](#test-1)|[2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
-| 2  |[Schemalägg en avancerad arkivering](#test-2)|[2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
-| 3  |[Pausa en schemaläggning](#test-3)|||2018-05-14|Ok|
-| 4  |[Starta en schemaläggning](#test-4)|||2018-05-14|Ok|
-| 5  |[Radera sparade schemaläggningar](#test-5)|||2018-05-14|Ok|
-| 6  |[Lista arkiveringshistorik per schemaläggning](#test-6)|[3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
+|   Id  | Namn                                                    | Krav                                                                                               | Datum      | Status  |
+|:-----:|---------------------------------------------------------|----------------------------------------------------------------------------------------------------|------------|---------|
+|   1   | [Schemalägg en arkivering](#test-1)                     | [2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav) | 2018-05-14 | Godkänd |
+|   2   | [Schemalägg en avancerad arkivering](#test-2)           | [2.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav) | 2018-05-14 | Godkänd |
+|   3   | [Pausa en schemaläggning](#test-3)                      |                                                                                                    | 2018-05-14 | Godkänd |
+|   4   | [Starta en schemaläggning](#test-4)                     |                                                                                                    | 2018-05-14 | Godkänd |
+|   5   | [Radera sparade schemaläggningar](#test-5)              |                                                                                                    | 2018-05-14 | Godkänd |
+|   6   | [Lista arkiveringshistorik per schemaläggning](#test-6) | [3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav) | 2018-05-14 | Godkänd |
 
 ---
 
