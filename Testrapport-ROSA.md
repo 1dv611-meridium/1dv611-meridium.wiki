@@ -28,11 +28,17 @@ Tabell som sammanfattar varje testfall
 |1.13|28 maj 2018|1.4|[Ladda ner tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-13)|Godkänd
 ||||||
 |2.1|11 maj 2018|1.2|[Schemalägg en arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)|Godkänd|
+|2.1|28 maj 2018|1.4|[Schemalägg en arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)|Ej testad|
 |2.2|11 maj 2018|1.2|[Schemalägg en avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-2)|Godkänd|
+|2.2|28 maj 2018|1.4|[Schemalägg en arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)|Ej testad|
 |2.3|11 maj 2018|1.2|[Lista sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-3)|Godkänd|
+|2.3|28 maj 2018|1.4|[Pausa en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-3)|Ej testad|
 |2.4|11 maj 2018|1.2|[Ändra inställningar på en sparad schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-4)|Godkänd|
+|2.4|28 maj 2018|1.4|[Starta en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-4)|Ej testad|
 |2.5|11 maj 2018|1.2|[Kör en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-5)|Godkänd|
+|2.5|28 maj 2018|1.4|[Radera sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-5)|Ej testad|
 |2.6|11 maj 2018|1.2|[Pausa en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-6)|Godkänd|
+|2.6|28 maj 2018|1.4|[Lista arkiveringshistorik per schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-6)|Ej testad|
 |2.7|11 maj 2018|1.2|[Starta en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-7)|Godkänd|
 |2.8|11 maj 2018|1.2|[Radera sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-8)|Godkänd|
 |2.9|11 maj 2018|1.2|[Schemalägg en avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-9)|Godkänd|
@@ -327,12 +333,13 @@ Förväntat resultat stämde överens med verkligt resultat.  MEN det står inte
 * **Test:** [Ladda ner tidigare arkivering #13](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-13)
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** Godkänd
-* **Analys:** Finns inte möjlighet att testa. Förväntat resultat stämde överens med verkligt resultat.
+* **Analys:** Förväntat resultat stämde överens med verkligt resultat.
 ---
 
 
 
 # Test Suite 2 - schemaläggning
+
 ### Testfall #1
 * **Datum:** 11 maj 2018
 * **Systemversion:** 1.2
@@ -342,6 +349,15 @@ Förväntat resultat stämde överens med verkligt resultat.  MEN det står inte
 * **Analys:** Testade på https://rjosih.github.io/ och det verkade fungera bra. Ser ingen bugg eller fel med den här delen. Simpel process, hittar inga fel med funktionaliteten.  
 ---
 
+### Testfall #1
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Schemalägg en arkivering #1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Testade på webbsidan https://rjosih.github.io/ och epost-adressen rjosih@hotmail.com. Förväntat resultat stämde överens med verkligt resultat.
+---
+
 ### Testfall #2
 * **Datum:** 11 maj 2018
 * **Systemversion:** 1.2
@@ -349,6 +365,8 @@ Förväntat resultat stämde överens med verkligt resultat.  MEN det står inte
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** Godkänd
 * **Analys:** Testade på https://rjosih.github.io/ och det verkade fungera bra. Ser ingen bugg eller fel med den här delen. Simpel process, hittar inga fel med funktionaliteten. Funkade lika bra med inställningar som avancerade inställningar. 
+---
+
 
 ### Testfall #3
 * **Datum:** 11 maj 2018
