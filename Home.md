@@ -1,3 +1,6 @@
+## Rapport
+[Slutrapport (pdf)](files/MeridiumGodkant.pdf "Slutrapport PDF")
+
 ## Generellt
 * [Home](Home)
 * [Projektplan](Projektplan)
