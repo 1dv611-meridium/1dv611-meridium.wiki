@@ -17,9 +17,9 @@ Info om kolumnerna i tabellen nedan
 |   7   | [Ladda ner tidigare arkiveringar](#test-7)                                | [1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)           | 2018-05-16 | Godkänd            |
 |   8   | [Ändra inställningar på en sparad arkivering](#test-8)                    |                                                                                                              | 2018-05-16 | Godkänd            |
 |   9   | [Kör en tidigare arkivering](#test-9)                                     |                                                                                                              | 2018-05-16 | Behöver förbättras |
-|   10  | [Radera tidigare specifik arkivering](#test-10)                           | [1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)           | 2018-05-14 | Godkänd            |
+|   10  | [Radera tidigare specifik arkivering](#test-10)                           | [1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)           | 2018-05-16 | Godkänd            |
 |   11  | Verifiering av äganderätt av webbplats[](#test-11)                        | [1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)          |            | Ej testbar         |
-|   12  | [Avancerad arkivering](#test-12)                                          |                                                                                                              | 2018-05-14 | Godkänd            |
+|   12  | [Avancerad arkivering](#test-12)                                          |                                                                                                              | 2018-05-16 | Godkänd            |
 |   13  | [Ladda ner tidigare arkivering](#test-13)                                 |                                                                                                              |            |                    |
 ---
 ### Test #1
