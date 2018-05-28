@@ -28,26 +28,31 @@ Tabell som sammanfattar varje testfall
 |1.13|28 maj 2018|1.4|[Ladda ner tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-13)|Godkänd
 ||||||
 |2.1|11 maj 2018|1.2|[Schemalägg en arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)|Godkänd|
-|2.1|28 maj 2018|1.4|[Schemalägg en arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)|Ej testad|
+|2.1|28 maj 2018|1.4|[Schemalägg en arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)|Godkänd|
 |2.2|11 maj 2018|1.2|[Schemalägg en avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-2)|Godkänd|
-|2.2|28 maj 2018|1.4|[Schemalägg en arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)|Ej testad|
+|2.2|28 maj 2018|1.4|[Schemalägg en arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)|Godkänd|
 |2.3|11 maj 2018|1.2|[Lista sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-3)|Godkänd|
-|2.3|28 maj 2018|1.4|[Pausa en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-3)|Ej testad|
+|2.3|28 maj 2018|1.4|[Pausa en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-3)|Godkänd|
 |2.4|11 maj 2018|1.2|[Ändra inställningar på en sparad schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-4)|Godkänd|
-|2.4|28 maj 2018|1.4|[Starta en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-4)|Ej testad|
+|2.4|28 maj 2018|1.4|[Starta en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-4)|Godkänd|
 |2.5|11 maj 2018|1.2|[Kör en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-5)|Godkänd|
-|2.5|28 maj 2018|1.4|[Radera sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-5)|Ej testad|
+|2.5|28 maj 2018|1.4|[Radera sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-5)|Godkänd|
 |2.6|11 maj 2018|1.2|[Pausa en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-6)|Godkänd|
-|2.6|28 maj 2018|1.4|[Lista arkiveringshistorik per schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-6)|Ej testad|
+|2.6|28 maj 2018|1.4|[Lista arkiveringshistorik per schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-6)|Godkänd|
 |2.7|11 maj 2018|1.2|[Starta en schemaläggning](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-7)|Godkänd|
 |2.8|11 maj 2018|1.2|[Radera sparade schemaläggningar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-8)|Godkänd|
 |2.9|11 maj 2018|1.2|[Schemalägg en avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-9)|Godkänd|
 ||||||
 |3.1|11 maj 2018|1.2|[Registrera en användare](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-1)|Godkänd|
+|3.1|28 maj 2018|1.4|[Registrera en användare](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-1)|Godkänd|
 |3.2|11 maj 2018|1.2|[Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-2)|Godkänd|
+|3.2|28 maj 2018|1.4|[Logga ut](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-2)|Godkänd|
 |3.3|11 maj 2018|1.2|[Logga ut](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-3)|Godkänd|
+|3.3|28 maj 2018|1.4|[Logga in](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-3)|Godkänd|
 |3.4|11 maj 2018|1.2|[Radera användare](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-4)|Finns ej möjlighet att testa|
+|3.4|28 maj 2018|1.4|[Uppdatera kontoinformation](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-4)|Godkänd|
 |3.5|11 maj 2018|1.2|[Uppdatera kontoinformation](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-5)|Godkänd|
+|3.5|28 maj 2018|1.2|[Glömt lösenord funktionalitet](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-5)|Godkänd|
 |3.6|11 maj 2018|1.2|[Glömt lösenord](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-6)|Godkänd|
 ||||||
 
@@ -499,6 +504,15 @@ Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej n�
 * **Analys:** Blir skickad till startsidan, en notifikation om att kontot har skapats kommer upp och en globalmeny har tillkommit som 'arkivera', 'mina schemaläggningar', 'mina arkiveringar', 'min profil' och 'logga ut'. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
 ---
 
+### Testfall #1
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Registrera en användare #1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-1)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:**  Förväntat resultat stämde överens med verkligt resultat. 
+---
+
 ### Testfall #2
 * **Datum:** 11 maj 2018
 * **Systemversion:** 1.2
@@ -506,6 +520,15 @@ Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej n�
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** Godkänd
 * **Analys:** Blir skickad till startsidan, en notifikation som hälsar mig välkommen kommer upp och en globalmeny har tillkommit som 'arkivera', 'mina schemaläggningar', 'mina arkiveringar', 'min profil' och 'logga ut'. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+---
+
+### Testfall #2
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Logga ut #2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-2)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:**  Förväntat resultat stämde överens med verkligt resultat. 
 ---
 
 ### Testfall #3
@@ -517,6 +540,15 @@ Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej n�
 * **Analys:** Blir skickad till startsidan, 'registrera' och 'logga in' synd i menyn. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
 ---
 
+### Testfall #3
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Logga in #3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-3)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:**  Förväntat resultat stämde överens med verkligt resultat. 
+---
+
 ### Testfall #4
 * **Datum:** 11 maj 2018
 * **Systemversion:** 1.2
@@ -526,6 +558,15 @@ Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej n�
 * **Analys:** Finns inte möjlighet att testa då funktionaliteten inte är implementerad. 
 ---
 
+### Testfall #4
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Uppdatera kontoinformation #4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-4)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:**  Förväntat resultat stämde överens med verkligt resultat. 
+---
+
 ### Testfall #5
 * **Datum:** 11 maj 2018
 * **Systemversion:** 1.2
@@ -533,6 +574,15 @@ Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej n�
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** Godkänd
 * **Analys:** Blir skickad till startsidan, en notifikation som säger att mitt lösenord har blivit uppdaterat kommer upp. Förväntat resultat stämde överens med det verkliga resultatet.  Hittar ej några buggar. Stabil funktionalitet.
+---
+
+### Testfall #5
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Glömt lösenord funktionalitet](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-5)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:**  Förväntat resultat stämde överens med verkligt resultat. 
 ---
 
 ### Testfall #6
