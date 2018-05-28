@@ -4,7 +4,8 @@
 * [Visionsdokument](Visionsdokument)
 * [Risklista](Risklista)
 * [Tidsrapport](https://docs.google.com/spreadsheets/d/1H1YKhLxj5XZepDuEH8kkWQ6XMUGZhQgbUEnNjU_mhvE)
-* Iterationsplaner
+
+* __Iterationsplaner__
     * [Iteration 0](Iteration-0)
     * [Iteration 1](Iteration-1)
     * [Iteration 2](Iteration-2)
