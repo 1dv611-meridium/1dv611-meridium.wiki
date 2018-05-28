@@ -95,8 +95,7 @@ När det kommer till kunden ska vi ha fysiskt möte varannan vecka för att visa
 |19|Construction|Construction||
 |20|Construction|Construction|Leverans|
 |21|Transition|Transition||
-|22|Transition|||
-|23|Avslut|||
+|22|Transition|Avslut|Redovisning|
 
 #### Arbetsrutiner
 När vi i gruppen upptäcker buggar eller saker som vi glömt skapar vi en Issue [här](https://github.com/1dv611-meridium/1dv611-meridium/issues). Vill man börja arbeta med en issue tilldelar man den till sig, det eliminerar risken av att två gruppmedlemmar arbetar med samma issue. 
