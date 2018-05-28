@@ -179,8 +179,10 @@ När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställnin
 * **Systemversion:** 1.4
 * **Test:** [Ange särskilda inställningar per arkivering #4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
-* **Status:** - Inte godkänd
-* **Analys** Jag testade på inställningarna 
+* **Status:** Inte godkänd
+* **Analys** 
+
+Jag testade på inställningarna 
 
 * Huvuddomän: http://dv-rpi2.lnu.se:3000/ 
 * Subdomän: /Om
@@ -188,7 +190,8 @@ När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställnin
 * Schemaläggning: Varje vecka
 * Epost: rjosih@hotmail.com 
 
-Och kunde inte extrahera mappen pga att den var tom. 
+..och kunde inte extrahera mappen pga. att den var tom. 
+
 ---
 
 ### Testfall #5 
@@ -324,9 +327,13 @@ Och kunde inte extrahera mappen pga att den var tom.
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** Godkänd
 * **Analys:** 
+
 Jag använde inställningarna 
+
 * Kommando: https://rjosih.github.io/ -s0 -N0 -A100000000000 -%c10 -C0 -f2 -q
-* Schemaläggning
+
+* Schemaläggning: Ingen schemaläggning
+
 * E-post: rjosih@hotmail.com 
 
 Förväntat resultat stämde överens med verkligt resultat.  MEN det står inte på förväntat resultat att sidan laddas om till "inställningar" vilket var lite förvirrande. Borde nämnts i förväntat resultat. 
