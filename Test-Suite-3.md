@@ -3,19 +3,17 @@ Info om kolumnerna i tabellen nedan
 * Id: Testfall
 * Namn: Beskrivande namn
 * Krav: Spårbarhet till vilket krav detta test tillhör
-* Typ: Typ av test t.ex. Negativ/Explorativ/Stresstestning
 * Datum: Datum då senaste testet gjordes
 * Status: Status senaste gången testen kördes
 * Åtgärd: Om testet ej gick igenom så skall en Issue skapas och länkas in här
 
-| Id | Namn | Krav | Typ av test | Datum | Status | Åtgärd |
-|:--:|------|------|-------------|-------|--------|--------|
-| 1  |[Registrera en användare](#test-1)|[3.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 2  |[Logga ut](#test-2)|[3.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 3  |[Logga in](#test-3)|[3.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 4  |Radera anvädare[](#test-4)|[3.4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 5  |[Uppdatera kontoinformation](#test-5)|[3.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)|||||
-| 6  |[Glömt lösenord funktionalitet](#test-6)||||||
+|   Id  | Namn                                     | Krav                                                                                               | Datum | Status | Åtgärd |
+|:-----:|------------------------------------------|----------------------------------------------------------------------------------------------------|-------|--------|--------|
+|   1   | [Registrera en användare](#test-1)       | [3.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav) |       |        |        |
+|   2   | [Logga ut](#test-2)                      | [3.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav) |       |        |        |
+|   3   | [Logga in](#test-3)                      | [3.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav) |       |        |        |
+|   4   | [Uppdatera kontoinformation](#test-5)    | [3.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav) |       |        |        |
+|   5   | [Glömt lösenord funktionalitet](#test-6) |                                                                                                    |       |        |        |
 
 ---
 
@@ -77,22 +75,6 @@ Uppdaterad: 2018-05-11
 ---
 
 ### Test #4
-**Radera användare**  
-Skapad: 2018-05-11  
-Uppdaterad: 2018-05-11  
-
-### Förkrav
-1. 
-
-### Instruktion
-1. 
-
-### Förväntat resultat
-* 
-
----
-
-### Test #5
 **Uppdatera kontoinformation**  
 Skapad: 2018-05-11  
 Uppdaterad: 2018-05-11  
@@ -112,7 +94,7 @@ Uppdaterad: 2018-05-11
 
 ---
 
-### Test #6
+### Test #5
 **Glömt lösenord funktionalitet**  
 Skapad: 2018-05-11  
 Uppdaterad: 2018-05-11  
