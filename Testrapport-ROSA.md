@@ -2,17 +2,30 @@ Tabell som sammanfattar varje testfall
 
 | Id | Datum        | Systemversion | Test | Status |
 |------|--------------|---------------|------|--------|
-|1.1|10 maj 2018|1.2|[Ange en webbadress för arkivering via ett webbgränssnitt + Notifiering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)|Godkänd|
+|1.1|10 maj 2018|1.2|[Ange en webbadress för arkivering via ett webbgränssnitt + Notifiering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1) |Godkänd|
+|1.1|28 maj 2018|1.4|[Webbadress för arkivering via ett webbgränssnitt + Notifiering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)|Godkänd|
 |1.2|10 maj 2018|1.2|[Komprimerad fil](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)|Godkänd|
+|1.2|28 maj 2018|1.4|[Komprimerad fil](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)|Godkänd|
 |1.3|10 maj 2018|1.2|[Surfbar statisk kopia](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)|Godkänd|
+|1.3|28 maj 2018|1.4|[Surfbar statisk kopia](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)|Godkänd|
 |1.4|10 maj 2018|1.2|[Ange särskilda inställningar per arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)|Inte godkänd|
+|1.4|28 maj 2018|1.4|[Ange särskilda inställningar per arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)|Inte godkänd|
 |1.5|10 maj 2018|1.2|[Kunna förhandsgranska en arkivering direkt i tjänsten](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)|Inte godkänd|
+|1.5|28 maj 2018|1.4|[Lista sparade arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)|Godkänd|
 |1.6|10 maj 2018|1.2|[Kunna ange flera webbplatser som skall arkiveras](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)|Godkänd|
+|1.6|28 maj 2018|1.4|[Förhandsgranska arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)|Godkänd|
 |1.7|10 maj 2018|1.2|[Lista tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-7)|Godkänd|
+|1.7|28 maj 2018|1.4|[Lista tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-7)|Ej godkänd|
 |1.8|10 maj 2018|1.2|[Ladda ner tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)|Godkänd|
+|1.8|28 maj 2018|1.4|[Ändra inställningar på en sparad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)|Godkänd|
 |1.9|10 maj 2018|1.2|[Som användare av tjänsten kunna radera sina tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)|Godkänd|
+|1.9|28 maj 2018|1.4|[Kör en tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)|Godkänd|
 |1.10|10 maj 2018|1.2|[Verifiering av äganderätt av webbplats](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)|Finns ej möjlighet att testa|
+|1.10|28 maj 2018|1.4|[Radera tidigare specifik arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)|Godkänd|
 |1.11|10 maj 2018|1.2|[Avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)|Godkänd|
+|1.11|28 maj 2018|1.4|[Verifiering av äganderätt av webbplats](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)|Finns ej möjlighet att testa|
+|1.12|28 maj 2018|1.4|[	Avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-12)|Godkänd|
+|1.13|28 maj 2018|1.4|[Ladda ner tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-13)|Godkänd
 ||||||
 |2.1|11 maj 2018|1.2|[Schemalägg en arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-1)|Godkänd|
 |2.2|11 maj 2018|1.2|[Schemalägg en avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-2#test-2)|Godkänd|
@@ -30,20 +43,6 @@ Tabell som sammanfattar varje testfall
 |3.4|11 maj 2018|1.2|[Radera användare](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-4)|Finns ej möjlighet att testa|
 |3.5|11 maj 2018|1.2|[Uppdatera kontoinformation](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-5)|Godkänd|
 |3.6|11 maj 2018|1.2|[Glömt lösenord](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-6)|Godkänd|
-||||||
-|1.1|28 maj 2018|1.4|Webbadress för arkivering via ett webbgränssnitt + Notifiering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)|Ej testad|
-|1.2|28 maj 2018|1.4|[Komprimerad fil](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)|Ej testad|
-|1.3|28 maj 2018|1.4|[Surfbar statisk kopia](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)|Ej testad|
-|1.4|28 maj 2018|1.4|[Ange särskilda inställningar per arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)|Inte godkänd|
-|1.5|28 maj 2018|1.4|[Lista sparade arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)|Ej testad|
-|1.6|28 maj 2018|1.4|[Förhandsgranska arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)|Ej testad
-|1.7|28 maj 2018|1.4|[Lista tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-7)|Ej testad|
-|1.8|28 maj 2018|1.4|[Ändra inställningar på en sparad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)|Ej testad|
-|1.9|28 maj 2018|1.4|[Kör en tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)|Ej testad|
-|1.10|28 maj 2018|1.4|[Radera tidigare specifik arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)|Ej testad|
-|1.11|28 maj 2018|1.4|[Verifiering av äganderätt av webbplats](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)|Finns ej möjlighet att testa|
-|1.12|28 maj 2018|1.4|[	Avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-12)|Ej testad|
-|1.13|28 maj 2018|1.4|[Ladda ner tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-13)|Ej testad|
 ||||||
 
 
@@ -253,16 +252,6 @@ Och kunde inte extrahera mappen pga att den var tom.
 * **Analys:** Arkiveringen har exakt samma funktionalitet som den ska ha. Alla lokala länkar fungerar inte vilket det inte gör på de andra versionerna heller. Min teori är att om den skulle fungera skulle även de lokala länkarna fungera när man laddar ner manuellt. Samma gäller med bilder och externa länkar. 
 ---
 
-
-### Testfall #9
-* **Datum:** 28 maj 2018
-* **Systemversion:** 1.4
-* **Test:** [Ändra inställningar på en sparad arkivering #8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)
-* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
-* **Status:** Godkänd
-* **Analys:** Förväntat resultat stämde överens med verkligt resultat.  
----
-
 ### Testfall #9
 * **Datum:** 10 maj 2018
 * **Systemversion:** 1.2
@@ -307,6 +296,41 @@ Och kunde inte extrahera mappen pga att den var tom.
 * **Status:** Godkänd
 * **Analys:** Testade på både https://rjosih.github.io/ och https://vecka.nu/ och det verkade fungera för båda hemsidorna. Ser ingen bugg eller fel med den här delen. Det verkar fungera bra. 
 ---
+
+### Testfall #11
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Verifiering av äganderätt av webbplats #11](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Går inte att testa
+* **Analys:** Finns inte möjlighet att testa. 
+---
+
+### Testfall #12
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Avancerad arkivering #12](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-12)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** 
+Jag använde inställningarna 
+* Kommando: https://rjosih.github.io/ -s0 -N0 -A100000000000 -%c10 -C0 -f2 -q
+* Schemaläggning
+* E-post: rjosih@hotmail.com 
+
+Förväntat resultat stämde överens med verkligt resultat.  MEN det står inte på förväntat resultat att sidan laddas om till "inställningar" vilket var lite förvirrande. Borde nämnts i förväntat resultat. 
+---
+
+### Testfall #13
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Ladda ner tidigare arkivering #13](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-13)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Finns inte möjlighet att testa. Förväntat resultat stämde överens med verkligt resultat.
+---
+
+
 
 # Test Suite 2 - schemaläggning
 ### Testfall #1
