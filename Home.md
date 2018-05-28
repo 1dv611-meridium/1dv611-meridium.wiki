@@ -1,5 +1,3 @@
-## Rapport
-[Slutrapport (pdf)](files/Arkivdium.pdf "Slutrapport PDF")
 
 ## Generellt
 * [Home](Home)
