@@ -1,5 +1,3 @@
-
-
 # Arkivering
 Info om kolumnerna i tabellen nedan
 * Id: Testfall
@@ -9,21 +7,21 @@ Info om kolumnerna i tabellen nedan
 * Datum: Datum då senaste testet gjordes
 * Status: Status senaste gången testen kördes
 
-| Id | Namn | Krav | Typ av test | Datum | Status |
-|:--:|------|------|-------------|-------|--------|
-| 1  |[Webbadress för arkivering via ett webbgränssnitt + Notifiering](#test-1)|[1.1, 1.7, 4.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
-| 2  |[Komprimerad fil](#test-2)|[1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
-| 3  |[Surfbar statisk kopia](#test-3)|[1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
-| 4  |[Ange särskilda inställningar per arkivering](#test-4)|[1.4, 1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
-| 5  |[Lista sparade arkiveringar](#test-5)|[1.7, 3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
-| 6  |[Förhandsgranska arkiveringar](#test-6)|[1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Behövs förbättras|
-| 7  |[Ladda ner tidigare arkiveringar](#test-7)|[1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
-| 8  |[Ändra inställningar på en sparad arkivering](#test-8)|||||
-| 9  |[Kör en tidigare arkivering](#test-9)|||||
-| 10 |[Radera tidigare specifik arkivering](#test-10)|[1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)||2018-05-14|Ok|
-| 11  |Verifiering av äganderätt av webbplats[](#test-11)|[1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)||||
-| 12 |[Avancerad arkivering](#test-12)|||2018-05-14|Ok|
-| 13 |[Ladda ner tidigare arkivering](#test-13)|||||
+|   Id  | Namn                                                                      | Krav                                                                                                         | Typ av test | Datum      | Status             |
+|:-----:|---------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|-------------|------------|--------------------|
+|   1   | [Webbadress för arkivering via ett webbgränssnitt + Notifiering](#test-1) | [1.1, 1.7, 4.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav) |             | 2018-05-16 | Godkänd            |
+|   2   | [Komprimerad fil](#test-2)                                                | [1.2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)           |             | 2018-05-16 | Godkänd            |
+|   3   | [Surfbar statisk kopia](#test-3)                                          | [1.3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)           |             | 2018-05-16 | Godkänd            |
+|   4   | [Ange särskilda inställningar per arkivering](#test-4)                    | [1.4, 1.7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)      |             | 2018-05-16 | Behöver förbättras |
+|   5   | [Lista sparade arkiveringar](#test-5)                                     | [1.7, 3.1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)      |             | 2018-05-16 | Godkänd            |
+|   6   | [Förhandsgranska arkiveringar](#test-6)                                   | [1.5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)           |             | 2018-05-16 | Behöver förbättras |
+|   7   | [Ladda ner tidigare arkiveringar](#test-7)                                | [1.6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)           |             | 2018-05-16 | Godkänd            |
+|   8   | [Ändra inställningar på en sparad arkivering](#test-8)                    |                                                                                                              |             |            |                    |
+|   9   | [Kör en tidigare arkivering](#test-9)                                     |                                                                                                              |             |            |                    |
+|   10  | [Radera tidigare specifik arkivering](#test-10)                           | [1.8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#funktionella-krav)           |             | 2018-05-14 | Godkänd            |
+|   11  | Verifiering av äganderätt av webbplats[](#test-11)                        | [1.9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Kravspecifikation#kvalit%C3%A9tskrav)          |             |            |                    |
+|   12  | [Avancerad arkivering](#test-12)                                          |                                                                                                              |             | 2018-05-14 | Godkänd            |
+|   13  | [Ladda ner tidigare arkivering](#test-13)                                 |                                                                                                              |             |            |                    |
 ---
 ### Test #1
 **Webbadress för arkivering via ett webbgränssnitt + Notifiering**   
