@@ -9,6 +9,7 @@ Iteration 10 har vi gjort följande:
 * Testa de uppdaterade testerna
 * Planering + slutpresentation av projektet
 * Opponering på en annan grupps construction-fas
+* Skriva personliga reflektioner
 
 Sista iterationen 
 // Meridium presentation 
