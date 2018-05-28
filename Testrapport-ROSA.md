@@ -31,19 +31,19 @@ Tabell som sammanfattar varje testfall
 |3.5|11 maj 2018|1.2|[Uppdatera kontoinformation](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-5)|Godkänd|
 |3.6|11 maj 2018|1.2|[Glömt lösenord](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-3#test-6)|Godkänd|
 ||||||
-|1.1|XX maj 2018|1.4|Webbadress för arkivering via ett webbgränssnitt + Notifiering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)|Ej testad|
-|1.2|XX maj 2018|1.4|[Komprimerad fil](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)|Ej testad|
-|1.3|XX maj 2018|1.4|[Surfbar statisk kopia](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)|Ej testad|
-|1.4|XX maj 2018|1.4|[Ange särskilda inställningar per arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)|Inte godkänd|
-|1.5|XX maj 2018|1.4|[Lista sparade arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)|Ej testad|
-|1.6|XX maj 2018|1.4|[Förhandsgranska arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)|Ej testad
-|1.7|XX maj 2018|1.4|[Lista tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-7)|Ej testad|
-|1.8|XX maj 2018|1.4|[Ändra inställningar på en sparad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)|Ej testad|
-|1.9|XX maj 2018|1.4|[Kör en tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)|Ej testad|
-|1.10|XX maj 2018|1.4|[Radera tidigare specifik arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)|Ej testad|
-|1.11|XX maj 2018|1.4|[Verifiering av äganderätt av webbplats](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)|Finns ej möjlighet att testa|
-|1.12|XX maj 2018|1.4|[	Avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-12)|Ej testad|
-|1.13|XX maj 2018|1.4|[Ladda ner tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-13)|Ej testad|
+|1.1|28 maj 2018|1.4|Webbadress för arkivering via ett webbgränssnitt + Notifiering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)|Ej testad|
+|1.2|28 maj 2018|1.4|[Komprimerad fil](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)|Ej testad|
+|1.3|28 maj 2018|1.4|[Surfbar statisk kopia](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)|Ej testad|
+|1.4|28 maj 2018|1.4|[Ange särskilda inställningar per arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)|Inte godkänd|
+|1.5|28 maj 2018|1.4|[Lista sparade arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)|Ej testad|
+|1.6|28 maj 2018|1.4|[Förhandsgranska arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)|Ej testad
+|1.7|28 maj 2018|1.4|[Lista tidigare arkiveringar](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-7)|Ej testad|
+|1.8|28 maj 2018|1.4|[Ändra inställningar på en sparad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)|Ej testad|
+|1.9|28 maj 2018|1.4|[Kör en tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)|Ej testad|
+|1.10|28 maj 2018|1.4|[Radera tidigare specifik arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)|Ej testad|
+|1.11|28 maj 2018|1.4|[Verifiering av äganderätt av webbplats](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-11)|Finns ej möjlighet att testa|
+|1.12|28 maj 2018|1.4|[	Avancerad arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-12)|Ej testad|
+|1.13|28 maj 2018|1.4|[Ladda ner tidigare arkivering](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-13)|Ej testad|
 ||||||
 
 
@@ -66,6 +66,15 @@ Utförlig beskrivning av varje testfall
 * **Analys** Systemet hade en enkel design och klara steg hur det gjordes. Systemet laddade om sidan snabbt och funktionen fungera precis som Det var lätt att veta var man skulle fylla i mejladress och URLen till vald hemsida. Förväntat resultat stämde överens med det som hände. 
 ---
 
+### Testfall #1  
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Webbadress för arkivering via ett webbgränssnitt + Notifiering #1](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-1)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys** Förväntat resultat stämde överrens med verkligt resultat. Använde mig utan webbsidan https://rjosih.github.io/  
+---
+
 ### Testfall #2  
 * **Datum:** 10 maj 2018
 * **Systemversion:** 1.2
@@ -75,13 +84,31 @@ Utförlig beskrivning av varje testfall
 * **Analys** Gick enkelt och smidigt och resultatet blev exakt som förväntat resultat. Finns så mycket i mejlet som går att misstolka.
 ---
 
+### Testfall #2  
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Komprimerad fil #2](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-2)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys** Förväntat resultat stämde överens med verkligt resultat. 
+---
+
 ### Testfall #3 
 * **Datum:** 10 maj 2018
 * **Systemversion:** 1.2
 * **Test:** [Arkivering Test #3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
-* **Status:** - Godkänd
-* **Analys** Det förväntade resultatet och resultatet stämde överens och bestämt mappstruktur fungerade och alla lokala länkar fungerar lokalt, bilder som visas finns med på webbsidan fungerar lokalt. De externa länkarna går till externa webbsidor. Jag testade webbsidan https://rjosih.github.io/ och subdomänen https://rjosih.github.io/Om/
+* **Status:** Godkänd
+* **Analys:** Det förväntade resultatet och resultatet stämde överens och bestämt mappstruktur fungerade och alla lokala länkar fungerar lokalt, bilder som visas finns med på webbsidan fungerar lokalt. De externa länkarna går till externa webbsidor. Jag testade webbsidan https://rjosih.github.io/ och subdomänen https://rjosih.github.io/Om/
+---
+
+### Testfall #3 
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Surfbar statisk kopia #3](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-3)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:**  Godkänd
+* **Analys:** Förväntat resultat stämde överrens med verkligt resultat. 
 ---
 
 ### Testfall #4 
@@ -90,9 +117,7 @@ Utförlig beskrivning av varje testfall
 * **Test:** [Arkivering Test #4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** - Inte godkänd
-* **Analys** 
-
-Jag testade på inställningarna 
+* **Analys** Jag testade på inställningarna 
 
 * Huvuddomän: https://rjosih.github.io/ 
 * Subdomän: /Om
@@ -139,6 +164,23 @@ När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställnin
 
 ---
 
+### Testfall #4 
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Ange särskilda inställningar per arkivering #4](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-4)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** - Inte godkänd
+* **Analys** Jag testade på inställningarna 
+
+* Huvuddomän: http://dv-rpi2.lnu.se:3000/ 
+* Subdomän: /Om
+* Sidor att exkludera: 
+* Schemaläggning: Varje vecka
+* Epost: rjosih@hotmail.com 
+
+Och kunde inte extrahera mappen pga att den var tom. 
+---
+
 ### Testfall #5 
 * **Datum:** 10 maj 2018
 * **Systemversion:** 1.2
@@ -146,6 +188,15 @@ När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställnin
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** Inte godkänd
 * **Analys** Jag testade på webbsidan https://rjosih.github.io/ och det gick galant utan problem. Det verkar fungera som det ska. Testade även https://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/ en mer komplex sida och fick tillbaka en 404, trots att nedladdning av .zip fungerade. Kändes ostabilt. 
+---
+
+### Testfall #5 
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Lista sparade arkiveringar #5](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-5)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys** Förväntat resultat stämde överens med verkligt resultat.
 ---
 
 ### Testfall #6
@@ -157,6 +208,15 @@ När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställnin
 * **Analys:** Resultat blev som förväntat resultat, det verkar fungera som det ska och just den här funktionen av systemet verkar stabilt. 
 ---
 
+### Testfall #6
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Förhandsgranska arkiveringar #6](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-6)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Resultat blev som förväntat resultat, det verkar fungera som det ska och just den här funktionen av systemet verkar stabilt. Använde mig av https://rjosih.github.io/
+---
+
 ### Testfall #7
 * **Datum:** 10 maj 2018
 * **Systemversion:** 1.2
@@ -164,6 +224,15 @@ När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställnin
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** Godkänd
 * **Analys:** Resultat blev som förväntat resultat, det verkar fungera som det ska och just den här funktionen av systemet verkar stabilt. Som tidigare nämnt i testfall 4 om inget mejl kommer, läggs heller inte en arkivering till. Vilket verkar vettigt då man inte fått någon arkivering. 
+---
+
+### Testfall #7
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Ladda ner tidigare arkiveringar #7](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-#test-7)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Inte godkänd
+* **Analys:** Fanns ingen CSS med lokala navigeringslänkar fungerar ej, endast förstasidan. Förhandsgranskningen funkade jämfört med denna. Använde mig av sidan https://rjosih.github.io/
 ---
 
 ### Testfall #8
@@ -175,6 +244,25 @@ När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställnin
 * **Analys:** Arkiveringen har exakt samma funktionalitet som den ska ha. Alla lokala länkar fungerar inte vilket det inte gör på de andra versionerna heller. Min teori är att om den skulle fungera skulle även de lokala länkarna fungera när man laddar ner manuellt. Samma gäller med bilder och externa länkar. 
 ---
 
+### Testfall #8
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Ändra inställningar på en sparad arkivering #8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Arkiveringen har exakt samma funktionalitet som den ska ha. Alla lokala länkar fungerar inte vilket det inte gör på de andra versionerna heller. Min teori är att om den skulle fungera skulle även de lokala länkarna fungera när man laddar ner manuellt. Samma gäller med bilder och externa länkar. 
+---
+
+
+### Testfall #9
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Ändra inställningar på en sparad arkivering #8](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-8)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Förväntat resultat stämde överens med verkligt resultat.  
+---
+
 ### Testfall #9
 * **Datum:** 10 maj 2018
 * **Systemversion:** 1.2
@@ -184,6 +272,15 @@ När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställnin
 * **Analys:** Det går att ta bort en arkivering. Förväntat resultat och resultat är likadana. Den här funktionaliteten av systemet verkar ordentligt byggt.  
 ---
 
+### Testfall #9
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Kör en tidigare arkivering #9](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-9)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Förväntat resultat stämde överens med verkligt resultat. Jag testade med webbsidan http://dv-rpi2.lnu.se:3000. 
+---
+
 ### Testfall #10
 * **Datum:** 10 maj 2018
 * **Systemversion:** 1.2
@@ -191,6 +288,15 @@ När jag endast väljer huvuddomänen https://rjosih.github.io/ utan inställnin
 * **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
 * **Status:** Finns inte möjlighet att testa
 * **Analys:** Finns inte möjlighet att testa då funktionaliteten inte är implementerad. 
+---
+
+### Testfall #10
+* **Datum:** 28 maj 2018
+* **Systemversion:** 1.4
+* **Test:** [Radera tidigare specifika arkiveringar #10](https://github.com/1dv611-meridium/1dv611-meridium/wiki/Test-Suite-1#test-10)
+* **Beskrivning av testmiljö:** - Dator Dell XPS 13, Windows 10, Google Chrome
+* **Status:** Godkänd
+* **Analys:** Förväntat resultat stämde överens med verkligt resultat.
 ---
 
 ### Testfall #11
