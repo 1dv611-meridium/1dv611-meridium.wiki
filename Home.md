@@ -1,4 +1,4 @@
-## Slutrapport Arkivdium
+## Slutrapport
 [Slutrapport Arkivdium (pdf)](files/slutrapport-arkivdium.pdf "Slutrapport Arkivdium PDF")
 
 ## Generellt
