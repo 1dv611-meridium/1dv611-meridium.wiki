@@ -1,3 +1,5 @@
+## Slutrapport Arkivdium
+[Slutrapport Arkividium (pdf)](files/slutrapport-arkividum.pdf "Slutrapport Arkivdium PDF")
 
 ## Generellt
 * [Home](Home)
