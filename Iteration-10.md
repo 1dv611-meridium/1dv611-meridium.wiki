@@ -10,9 +10,13 @@ Iteration 10 har vi gjort följande:
 * Planering + slutpresentation av projektet
 * Opponering på en annan grupps construction-fas
 * Skriva personliga reflektioner
+* Göra slutpresentation på Meridium 
+* Buggar
 
-Sista iterationen 
-// Meridium presentation 
+Sista iterationen i projektet. De som ska göras är att slutföra rapporten och presentera produkten av 10 veckor arbete. Slutpresentationen kommer att göras på campus för handledare och andra grupper men även hos Meridium för deras anställda. Så det kommer alltså vara två slutpresentationer. // strul m tid 
+
+Gruppen har även kollat så all dokumentation finns med samt skrivit klart och kollat igenom rapporten tillsammans. Det har även gjorts lite tester för den senaste releasen och åtgärdat några få buggar och kodändringar. Annars har det inte varit någon kodning alls den här iterationen.
+
 
 ## Risker
 * Tester
