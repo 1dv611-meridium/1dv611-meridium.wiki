@@ -1,5 +1,5 @@
 ## Mål
-Målet med den här iterationen är bli färdiga med rapporten samt göra slutredovisning. Eventuellt göra ett slutredovisning på Meridium också.
+Målet med den här iterationen är bli färdiga med rapporten samt göra slutredovisning för Meridium och för campus + handledare. 
 
  
 ## Analys
